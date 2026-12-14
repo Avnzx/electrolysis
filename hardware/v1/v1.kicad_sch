@@ -10774,7 +10774,7 @@
 		(uuid "63fda976-28f7-40f6-b1ff-83b7b1bb0c45")
 	)
 	(label "ANA{CNTL GATE V_{SENSE} I_{SENSE} FOOT}"
-		(at 171.45 86.36 0)
+		(at 172.72 59.69 0)
 		(effects
 			(font
 				(size 0.635 0.635)
