@@ -1,0 +1,616 @@
+*************************************************************************
+*****Jiangsu Changjing Electronics Technology Co., Ltd.***************
+******************** (JSCJ) SPICE Library *******************************
+************************************************************************
+* This model is based on the typical curves in the datasheet. *
+* Models provided by JSCJ are not guaranteed to fully represent all the*
+* specifications and operating characteristics of the product behavior.	 *
+* Model simulation is very useful for circuit design, but models cannot *
+* fully replicate the characteristics of actual products. *					 
+* JSCJ therefore does not assume an responsibility arising from their use. *
+* JSCJ reserves the right to change models without prior notice.*
+*								  *
+* Note: This model doesn't take into account the Parasitic  inductances.*
+* This document cover all trench & SGT-MOS model.*
+* Suitable for use in LTSPICE & QSPICE simulation only.*
+* More about model detial,please contact JSCJ slases *
+*								  *
+*							          *
+* Release Date:2026-11-18*
+*************************************************************************
+*
+*
+**************************************************************************Trench_MOS model list******************************************************************************************************************************************
+*
+*
+*
+*
+*
+***********************************DFN1006-3L*************************************************************************************
+.model CJBA3139KB VDMOS pchan Rs=35.1m Rd=0.105 Rg=1.12K Vto=-0.626 Kp=3.65 lambda=60.2m  Vtotc=2m Is=1.04µ N=1.94001 Rb=0.129 Eg=0.8 XTI=3 Cgs=219p Cgdmin=36.2p  Cgdmax=30.2p Cjo=41.8p tt=1n Tnom=25 mfg="JSCJ" Vds=-20  Ron=0.165 Qg=2.8n
+.model CJBA3144K VDMOS Rs=43.5m Rd=0.131 Rg=2 Vto=1.02 Kp=2.56 lambda=0.121  Vtotc=-2m Is=2.72µ N=2.61754 Rb=80.9m Eg=1.01 XTI=3 Cgs=141p Cgdmin=2.83p  Cgdmax=57.2p Cjo=0 tt=8n Tnom=25 mfg="JSCJ" Vds=30  Ron=0.29 Qg=900p
+.model CJBA7002KL VDMOS Rs=0.351 Rd=2.5 Rg=4.5 Vto=1.91 Kp=0.393 lambda=51.6m  Vtotc=-2m Is=35.5n N=2.19927 Rb=0.548 Eg=1.11 XTI=8.65916 trb1=-437µ Cgs=43.2p Cgdmin=5.41p  Cgdmax=5.51p Cjo=16.3p tt=125n Tnom=25 mfg="JSCJ" Vds=60  Ron=1.65 Qg=600p
+.model CJBA3139K VDMOS pchan Rs=95.6m Rd=0.287 Rg=107 Vto=-0.492 Kp=1.27 lambda=0.292  Vtotc=2m Is=33.3n N=1.76658 Rb=0.188 Eg=1.01 XTI=3 Cgs=193p Cgdmin=1.13p  Cgdmax=65.2p Cjo=0 tt=4n Tnom=25 mfg="JSCJ" Vds=-20  Ron=0.45 Qg=1.2n
+.model CJBA3134K VDMOS Rs=53.1m Rd=0.059 Rg=99 Vto=0.816 Kp=4.06 lambda=0.146  Vtotc=-2m Is=55.3n N=2.0144 Rb=83m Eg=0.98 XTI=3 Cgs=153p Cgdmin=11p  Cgdmax=14.7p Cjo=35.3p tt=4n Tnom=25 mfg="JSCJ" Vds=20  Ron=0.25 Qg=1.1n
+.model CJBA7002K VDMOS Rs=0.155 Rd=0.065 Rg=155 Vto=-2.02 Kp=45.2m lambda=5.4m  Vtotc=-2m Is=387f N=1.31211 Rb=0.115 Eg=1.01 XTI=10.7221 trb1=2.21m Cgs=50.4p Cgdmin=5.08p  Cgdmax=15.08p Cjo=29.9p tt=8n Tnom=25 mfg="JSCJ" Vds=60  Ron=1.2 Qg=900p
+.model CJBA3541K VDMOS Rs=68m Rd=0.644 Rg=25 Vto=0.616 Kp=2.32 lambda=0.18  Vtotc=-2m Is=28.7n N=1.91722 Rb=88.9m Eg=0.99 XTI=3 Cgs=96.3p Cgdmin=4.29p  Cgdmax=24.2p Cjo=26.3p tt=4n Tnom=25 mfg="JSCJ" Vds=30  Ron=0.32 Qg=800p
+
+
+***********************************DFN1006-3L-A***********************************************************************************
+.model CJBB7002K VDMOS Rs=0.155 Rd=0.065 Rg=185 Vto=-2.02 Kp=45.2m lambda=5.4m  Vtotc=-2m Is=387f N=1.31211 Rb=0.115 Eg=1.01 XTI=10.7221 trb1=2.21m Cgs=50.4p Cgdmin=5.08p  Cgdmax=15.08p Cjo=29.9p tt=8n Tnom=25 mfg="JSCJ" Vds=60  Ron=1.2 Qg=900p
+.model CJBB3134K VDMOS Rs=53.1m Rd=0.059 Rg=99 Vto=0.816 Kp=4.06 lambda=0.146  Vtotc=-2m Is=55.3n N=2.0144 Rb=83m Eg=0.98 XTI=3 Cgs=153p Cgdmin=11p  Cgdmax=14.7p Cjo=35.3p tt=4n Tnom=25 mfg="JSCJ" Vds=20  Ron=0.25 Qg=1.1n
+.model CJBB3139K VDMOS pchan Rs=95.6m Rd=0.287 Rg=107 Vto=-0.492 Kp=1.27 lambda=0.292  Vtotc=2m Is=33.3n N=1.76658 Rb=0.188 Eg=1.01 XTI=3 Cgs=193p Cgdmin=1.13p  Cgdmax=65.2p Cjo=0 tt=4n Tnom=25 mfg="JSCJ" Vds=-20  Ron=0.45 Qg=1.2n
+
+
+***********************************DFNWB2X2-6L***********************************************************************************
+.model CJM15P012MJ VDMOS pchan Rs=1.35m Rd=4.05m Rg=12 Vto=-1.1 Kp=33.6 lambda=0.426  Vtotc=2m Is=1.86µ N=1.97302 Rb=7.49m Eg=1.01 XTI=3 Cgs=1.71n Cgdmin=156p  Cgdmax=1.32n Cjo=0 tt=8n Tnom=25 mfg="JSCJ" Vds=-12  Ron=13.5m Qg=15.4n
+.model CJM025P02MR VDMOS pchan Rs=1.7m Rd=5.1m Rg=24 Vto=-0.991 Kp=49.7 lambda=0.229  Vtotc=2m Is=4.7µ N=2.02106 Rb=11m Eg=1.01 XTI=3 Cgs=1.8n Cgdmin=100p  Cgdmax=2.45n Cjo=0 tt=8n Tnom=25 mfg="JSCJ" Vds=-20  Ron=17m Qg=19.2n
+.model CJMP2202 VDMOS pchan Rs=2.17m Rd=6.52m Rg=8 Vto=-0.972 Kp=74.1 lambda=0.163  Vtotc=2m Is=3.99µ N=1.99852 Rb=9.87m Eg=1.01 XTI=3 Cgs=1.97n Cgdmin=128p  Cgdmax=1.8n Cjo=0 tt=8n Tnom=25 mfg="JSCJ" Vds=-20  Ron=14.5m Qg=17.5n
+.model CJMN3010S VDMOS Rs=1.9m Rd=5.7m Rg=3 Vto=1.08 Kp=204 lambda=70.7m  Vtotc=-2m Is=166n N=1.49347 Rb=6.16m Eg=0.95 XTI=3 Cgs=1.44n Cgdmin=132p  Cgdmax=2.18n Cjo=0 tt=8n Tnom=25 mfg="JSCJ" Vds=30  Ron=9.5m Qg=39n
+.model CJMN3010L VDMOS Rs=1.45m Rd=4.36m Rg=3 Vto=1.12 Kp=130 lambda=15.5m  Vtotc=-2m Is=4.33n N=1.24873 Rb=9.07m Eg=1.11 XTI=3 Cgs=1.67n Cgdmin=145p 
++ Cgdmax=2.06n Cjo=0 tt=8n Tnom=25 mfg="JSCJ" Vds=30  Ron=8.3m Qg=40n
+.model CJMPD11 VDMOS pchan Rs=17.4m Rd=52.3m Rg=37 Vto=-0.929 Kp=11 lambda=75.7m  Vtotc=2m Is=85.2µ N=3.16817 Rb=20.3m Eg=0.92 XTI=3 Cgs=560p Cgdmin=81.1p  Cgdmax=474p Cjo=0 tt=2.5n Tnom=25 mfg="JSCJ" Vds=-20  Ron=82m Qg=5.7n
+.model CJMP2011 VDMOS pchan Rs=3.19m Rd=9.56m Rg=8.5 Vto=-1.16 Kp=31.3 lambda=0.175  Vtotc=2m Is=930p N=1.37322 Rb=10.6m Eg=1.11 XTI=3.16243 trb1=-328µ Cgs=1.49n Cgdmin=258p  Cgdmax=2.65n Cjo=0 tt=1.5n Tnom=25 mfg="JSCJ" Vds=-20  Ron=15m Qg=21.2n
+.model CJMP3009G VDMOS pchan Rs=4.04m Rd=20.1m Rg=6.9 Vto=-1.22 Kp=73.6 lambda=35.6m  Vtotc=2m Is=311n N=1.79639 Rb=12m Eg=0.95 XTI=3 Cgs=1.2n Cgdmin=31.4p Cgdmax=804p Cjo=0 tt=1.5n Tnom=25 mfg="JSCJ" Vds=-30  Ron=19m Qg=9.6n
+.model CJMP3009 VDMOS pchan Rs=4.25m Rd=20.8m Rg=6.5 Vto=-1.2 Kp=69.4 lambda=42.7m  Vtotc=2m Is=103n N=1.65528 Rb=13.2m Eg=0.96 XTI=3 Cgs=2.06n Cgdmin=103p  Cgdmax=2.24n Cjo=0 tt=1.5n Tnom=25 mfg="JSCJ" Vds=-30  Ron=20m Qg=20.6n
+.model CJM1216 VDMOS pchan Rs=2.76m Rd=25.29m Rg=19.2 Vto=-0.92 Kp=62.5 lambda=0.102  Vtotc=2m Is=13.7µ N=2.26115 Rb=6.7m Eg=1.01 XTI=3 Cgs=2.81n Cgdmin=601p  Cgdmax=2.68n Cjo=0 tt=1.5n Tnom=25 mfg="JSCJ" Vds=-12  Ron=13m Qg=29.2n
+.model CJMN2012 VDMOS Rs=2.12m Rd=35.38m Rg=4.2 Vto=0.983 Kp=111 lambda=52.7m  Vtotc=-2m Is=44.8n N=1.36436 Rb=15.9m Eg=0.85 XTI=3 Cgs=1.07n Cgdmin=158p  Cgdmax=1.15n Cjo=0 tt=1.4n Tnom=25 mfg="JSCJ" Vds=20  Ron=10m Qg=13.5n
+.model CJM3005 VDMOS Rs=6.8m Rd=40.4m Rg=9.99K Vto=1.13 Kp=38.9 lambda=59.1m  Vtotc=-2m Is=34.3n N=1.51931 Rb=0.127 Eg=0.8 XTI=3 Cgs=589p Cgdmin=78.8p  Cgdmax=647p Cjo=0 tt=2n Tnom=25 mfg="JSCJ" Vds=30  Ron=32m Qg=14.2n
+.model CJMN3010 VDMOS Rs=2m Rd=2.99m Rg=3.2 Vto=2.23 Kp=37 lambda=73.6m  Vtotc=-2m Is=68.9p N=1.21182 Rb=4.68m Eg=0.8 XTI=12.2237 trb1=-10m Cgs=535p Cgdmin=85.4p Cgdmax=644p Cjo=0 tt=2n Tnom=25 mfg="JSCJ" Vds=30  Ron=9.4m Qg=13.5n
+.model CJM2004 VDMOS Rs=1.28m Rd=35.83m Rg=3.9 Vto=0.478 Kp=12.9 lambda=20.9m  Vtotc=-2m Is=20.1n N=1.38435 Rb=80.7m Eg=0.9 XTI=3 Cgs=1.16n Cgdmin=432p  Cgdmax=2.3n Cjo=0 tt=2n Tnom=25 mfg="JSCJ" Vds=20  Ron=6m Qg=20.7n
+.model CJMPD08 VDMOS pchan Rs=7.44m Rd=40.3m Rg=42.7 Vto=-0.863 Kp=18 lambda=58.7m  Vtotc=2m Is=68.1µ N=2.75424 Rb=18.5m Eg=0.85 XTI=3 Cgs=820p Cgdmin=317p  Cgdmax=1.29n Cjo=0 tt=1.67n Tnom=25 mfg="JSCJ" Vds=-12  Ron=35m Qg=11.9n
+
+
+************************************DFNWB2X3-6L**********************************************************************************
+.model CJCD2003 VDMOS Rs=1.32m Rd=50.95m Rg=9.5 Vto=1.04 Kp=62.5 lambda=64.1m  Vtotc=-2m Is=110p N=1.23195 Rb=28.8m Eg=1.11 XTI=9.24327 trb1=2.73m Cgs=1.17n Cgdmin=218p  Cgdmax=1.41n Cjo=0 tt=1.5n Tnom=25 mfg="JSCJ" Vds=18  Ron=6.2m Qg=14.9n
+.model CJCD2004 VDMOS Rs=1.55m Rd=54.65m Rg=11.5 Vto=1.04 Kp=69.5 lambda=43.1m  Vtotc=-2m Is=89p N=1.22115 Rb=28.9m Eg=1.11 XTI=9.95215 trb1=3.3m Cgs=1.18n Cgdmin=145p  Cgdmax=1.31n Cjo=0 tt=1.5n Tnom=25 mfg="JSCJ" Vds=20  Ron=7.3m Qg=13.9n
+.model CJCD2007 VDMOS Rs=5.81m Rd=5.81m Rg=6.76K Vto=0.785 Kp=28.2 lambda=91.4m  Vtotc=-2m Is=862n N=1.7287 Rb=92.8m Eg=0.7 XTI=3 Cgs=735p Cgdmin=269p  Cgdmax=0.874n Cjo=0 tt=1n Tnom=25 mfg="JSCJ" Vds=20  Ron=15.5m Qg=10.2n
+.model CJCD2007A VDMOS Rs=5.4m Rd=5.4m Rg=3.6 Vto=1.17 Kp=92.5 lambda=0.339  Vtotc=-2m Is=3.68µ N=1.99642 Rb=9.06m Eg=1.01 XTI=3 Cgs=717p Cgdmin=121p  Cgdmax=620p Cjo=0 tt=800p Tnom=25 mfg="JSCJ" Vds=20  Ron=12m Qg=7.7n
+.model CJCD2005 VDMOS Rs=2.08m Rd=50.25m Rg=7.49K Vto=0.828 Kp=13.4 lambda=46.1m  Vtotc=-2m Is=147p N=1.25069 Rb=28m Eg=1.11 XTI=9.42415 trb1=2.62m Cgs=853p Cgdmin=261p  Cgdmax=1.22n Cjo=0 tt=1.67n Tnom=25 mfg="JSCJ" Vds=20  Ron=9.8m Qg=12.4n
+
+
+************************************DFNWB3X3-8L**********************************************************************************
+.model CJAE6R8D03A VDMOS Rs=1.05m Rd=3.15m Rg=3.5 Vto=2.87 Kp=89.6 lambda=0.307  Vtotc=-2m Is=2.6n N=1.40162 Rb=1.87m Eg=1.11 XTI=1.50658 trb1=1.15m Cgs=1.1n Cgdmin=266p  Cgdmax=1.07n Cjo=0 tt=550p Tnom=25 mfg="JSCJ" Vds=30  Ron=6m Qg=23.6n
+.model CJBM3020 VDMOS Rs=1.87m Rd=1.61m Rg=4.2 Vto=2.03 Kp=14.1 lambda=0.137  Vtotc=-2m Is=9.389153e-16 N=0.849664 Rb=4.05m Eg=1.11 XTI=4.97029 trb1=2.34m Cgs=801p Cgdmin=157p  Cgdmax=0.94n Cjo=0 tt=1.5n Tnom=25 mfg="JSCJ" Vds=30  Ron=8.8m Qg=20.2n
+.model CJBE5005 VDMOS Rs=1.98m Rd=50.93m Rg=8.6K Vto=1.06 Kp=88.9 lambda=20.8m  Vtotc=-2m Is=91.7p N=1.21819 Rb=29.1m Eg=1.11 XTI=9.8072 trb1=1.21m Cgs=805p Cgdmin=218p  Cgdmax=1.12n Cjo=0 tt=1.6n Tnom=25 mfg="JSCJ" Vds=20  Ron=9.3m Qg=13.1n
+.model CJAE2002 VDMOS Rs=935µ Rd=1.81m Rg=3.2 Vto=1 Kp=161 lambda=1.36  Vtotc=-2m Is=563p N=1.26879 Rb=16.2m Eg=1.11 XTI=2.33882 trb1=-4.74m Cgs=1.68n Cgdmin=388p  Cgdmax=2.88n Cjo=0 tt=1.4n Tnom=25 mfg="JSCJ" Vds=18  Ron=4.4m Qg=26.6n
+.model CJAE35P03 VDMOS pchan Rs=0.12m Rd=0.38m Rg=7.3 Vto=-2.32 Kp=9.71 lambda=0.354  Vtotc=2m Is=2.6p N=1.05407 Rb=3.43m Eg=1.11 XTI=6.05072 trb1=131µ Cgs=2.19n Cgdmin=300p  Cgdmax=2.05n Cjo=0 tt=1.4n Tnom=25 mfg="JSCJ" Vds=-30  Ron=10m Qg=48.2n
+
+
+************************************DFNWB5X2-6L**********************************************************************************
+.model CJND2004S VDMOS Rs=1.7m Rd=5.1m Rg=15 Vto=1.03 Kp=75.1 lambda=25.7m  Vtotc=-2m Is=65.9p N=1.20626 Rb=29.5m Eg=1.11 XTI=10.4519 trb1=1.39m Cgs=1.1n Cgdmin=166p Cgdmax=1.05n Cjo=0 tt=1.43n Tnom=25 mfg="JSCJ" Vds=20  Ron=8m Qg=12.3n
+.model CJND2004 VDMOS Rs=1.7m Rd=5.1m Rg=15 Vto=1.03 Kp=75.1 lambda=25.7m  Vtotc=-2m Is=65.9p N=1.20626 Rb=29.5m Eg=1.11 XTI=10.4519 trb1=1.39m Cgs=1.1n Cgdmin=166p Cgdmax=1.05n Cjo=0 tt=1.43n Tnom=25 mfg="JSCJ" Vds=20  Ron=8m Qg=12.3n
+
+
+***********************************PDFNWB3.3X3.3-8L******************************************************************************
+.model CJAB5R5P02MJ VDMOS pchan Rs=430µ Rd=430µ Rg=5.8 Vto=-1.1 Kp=110 lambda=0.229  Vtotc=2m Is=5.43µ N=2.00254 Rb=1.63m Eg=0.95 XTI=3 Cgs=4.54n Cgdmin=611p  Cgdmax=4.94n Cjo=0 tt=500p Tnom=25 mfg="JSCJ" Vds=-20  Ron=4.3m Qg=46.5n
+.model CJAB5R5N03MJ VDMOS Rs=880µ Rd=880µ Rg=6.1 Vto=2.57 Kp=47.3 lambda=0.186  Vtotc=-2m Is=1.31n N=1.38361 Rb=1.4m Eg=1.11 XTI=2.49428 trb1=3.04m Cgs=1.43n Cgdmin=246p  Cgdmax=2.01n Cjo=0 tt=185p Tnom=25 mfg="JSCJ" Vds=30  Ron=4.4m Qg=37.1n
+.model CJAB5R0N03MR VDMOS Rs=800µ Rd=800µ Rg=6.2 Vto=2.24 Kp=70.7 lambda=0.178  Vtotc=-2m Is=6.12n N=1.47319 Rb=789µ Eg=1.11 XTI=2.1462 trb1=-596µ Cgs=1.43n Cgdmin=227p  Cgdmax=2.08n Cjo=0 tt=185p Tnom=25 mfg="JSCJ" Vds=30  Ron=4m Qg=37.3n
+.model CJAB9R0P02MJ VDMOS pchan Rs=2.25m Rd=2.25m Rg=8 Vto=-1.13 Kp=95 lambda=0.231  Vtotc=2m Is=5.26µ N=2.03731 Rb=2.52m Eg=0.95 XTI=3 Cgs=2.96n Cgdmin=205p  Cgdmax=2.22n Cjo=0 tt=245p Tnom=25 mfg="JSCJ" Vds=-20  Ron=7.5m Qg=23.7n
+.model CJAB4R5P012MJ VDMOS pchan Rs=190µ Rd=570µ Rg=5.2 Vto=-1.01 Kp=98.3 lambda=0.515  Vtotc=2m Is=2.49µ N=1.76879 Rb=2.99m Eg=0.95 XTI=3 Cgs=4.45n Cgdmin=1.34n  Cgdmax=5.89n Cjo=0 tt=950p Tnom=25 mfg="JSCJ" Vds=-12  Ron=3.8m Qg=56n
+.model CJAB55N03A VDMOS Rs=180µ Rd=540µ Rg=5 Vto=2.4 Kp=93.6 lambda=0.526  Vtotc=-2m Is=126p N=1.15286 Rb=1.38m Eg=1.21 XTI=2.39116 trb1=6.51m Cgs=1.98n Cgdmin=218p  Cgdmax=1.33n Cjo=0 tt=600p Tnom=25 mfg="JSCJ" Vds=30  Ron=3.6m Qg=35n
+.model CJAB50N02S VDMOS Rs=525µ Rd=1.57m Rg=1.7 Vto=1.1 Kp=263 lambda=0.727  Vtotc=-2m Is=4.88n N=1.19705 Rb=3.1m Eg=0.9 XTI=3 Cgs=3.06n Cgdmin=538p  Cgdmax=5.17n Cjo=0 tt=600p Tnom=25 mfg="JSCJ" Vds=18  Ron=2.8m Qg=45n
+.model CJAB013P04A VDMOS pchan Rs=1.74m Rd=5.23m Rg=12 Vto=-2.15 Kp=32.5 lambda=0.335  Vtotc=2m Is=53n N=1.48971 Rb=7.78m Eg=0.9 XTI=3 Cgs=3.46n Cgdmin=343p  Cgdmax=3.16n Cjo=0 tt=600p Tnom=25 mfg="JSCJ" Vds=-40  Ron=8.5m Qg=36n
+.model CJAB25P03A VDMOS pchan Rs=2.44m Rd=7.31m Rg=18.6 Vto=-2.06 Kp=17.1 lambda=0.369  Vtotc=2m Is=15.9µ N=2.39476 Rb=2.29m Eg=1.01 XTI=3 Cgs=1.51n Cgdmin=288p  Cgdmax=1.11n Cjo=0 tt=600p Tnom=25 mfg="JSCJ" Vds=-30  Ron=13m Qg=29.4n
+.model CJAB35P03B VDMOS pchan Rs=1.69m Rd=5.06m Rg=12 Vto=-2.47 Kp=57.6 lambda=0.143  Vtotc=2m Is=60.2n N=1.67306 Rb=3m Eg=1.11 XTI=4.13769 trb1=2.8m Cgs=2.54n Cgdmin=235p  Cgdmax=1.44n Cjo=0 tt=600p Tnom=25 mfg="JSCJ" Vds=-30  Ron=9m Qg=39n
+.model CJAB25N04A VDMOS Rs=825µ Rd=2.47m Rg=3 Vto=2.51 Kp=76.8 lambda=53.7m   Vtotc=-2m Is=407p N=1.28714 Rb=1.86m Eg=1.11 XTI=4.287 trb1=4.77m Cgs=2.82n Cgdmin=147p  Cgdmax=2.12n Cjo=1.88n tt=1n Tnom=25 mfg="JSCJ" Vds=40  Ron=6.6m Qg=51n
+.model CJAB65N03L VDMOS Rs=313µ Rd=938µ Rg=6 Vto=2.79 Kp=130 lambda=0.318  Vtotc=-2m Is=6.57n N=1.42579 Rb=891µ Eg=1.27 XTI=2.36127 trb1=5.57m Cgs=2.79n Cgdmin=367p Cgdmax=2.48n Cjo=0 tt=1n Tnom=25 mfg="JSCJ" Vds=30  Ron=2.5m Qg=55n
+.model CJAB25N03 VDMOS Rs=600µ Rd=1.8m Rg=1.8 Vto=1.98 Kp=28.9 lambda=0.179  Vtotc=-2m Is=209p N=1.22715 Rb=3.88m Eg=1.03 XTI=0.407685 trb1=1.33m Cgs=1.66n Cgdmin=340p  Cgdmax=1.97n Cjo=0 tt=1n Tnom=25 mfg="JSCJ" Vds=30  Ron=6m Qg=40n
+.model CJAB35N03 VDMOS Rs=303µ Rd=907µ Rg=1.7 Vto=1.96 Kp=28.5 lambda=0.155  Vtotc=-2m Is=12.1p N=1.08009 Rb=4.51m Eg=1.05 XTI=2.03866 trb1=2.59m Cgs=1.68n Cgdmin=291p  Cgdmax=2.02n Cjo=0 tt=1n Tnom=25 mfg="JSCJ" Vds=30  Ron=5.5m Qg=40n
+.model CJAB55N03 VDMOS Rs=198µ Rd=594µ Rg=3.5 Vto=2.28 Kp=43.5 lambda=0.245  Vtotc=-2m Is=797p N=1.30417 Rb=1.63m Eg=1.05 XTI=3 Cgs=1.33n Cgdmin=442p  Cgdmax=2.4n Cjo=0 tt=1n Tnom=25 mfg="JSCJ" Vds=30  Ron=3.6m Qg=47n
+.model CJAB60N03 VDMOS Rs=507µ Rd=1.52m Rg=2.6 Vto=2.04 Kp=43.4 lambda=0.352  Vtotc=-2m Is=227p N=1.202 Rb=1.67m Eg=1.06 XTI=3 Cgs=1.75n Cgdmin=566p  Cgdmax=3.15n Cjo=0 tt=1n Tnom=25 mfg="JSCJ" Vds=30  Ron=2.9m Qg=61.2n
+.model CJAB55N03S VDMOS Rs=618µ Rd=1.85m Rg=2.7 Vto=2.52 Kp=91.9 lambda=0.185  Vtotc=-2m Is=493p N=1.28369 Rb=1.65m Eg=0.9 XTI=0.466283 trb1=-5.45m Cgs=2.31n Cgdmin=232p  Cgdmax=2.28n Cjo=0 tt=1n Tnom=25 mfg="JSCJ" Vds=30  Ron=3.8m Qg=50n
+.model CJAB50N02 VDMOS Rs=1.05m Rd=1.05m Rg=1.7 Vto=1.3 Kp=542 lambda=0.366  Vtotc=-2m Is=31.4n N=1.37401 Rb=2.53m Eg=0.85 XTI=3 Cgs=2.9n Cgdmin=736p  Cgdmax=5.36n Cjo=0 tt=700p Tnom=25 mfg="JSCJ" Vds=18  Ron=2.8m Qg=45n
+.model CJAB35N03S VDMOS Rs=845µ Rd=2.54m Rg=4.6 Vto=2.34 Kp=55 lambda=0.323  Vtotc=-2m Is=114p N=1.24499 Rb=2.04m Eg=1.21 XTI=1.76559 trb1=4.08m Cgs=955p Cgdmin=218p  Cgdmax=1.14n Cjo=0 tt=700p Tnom=25 mfg="JSCJ" Vds=30  Ron=5.2m Qg=24n
+.model CJAB65N04 VDMOS Rs=840µ Rd=2.52m Rg=1.6 Vto=2.28 Kp=35.9 lambda=0.683  Vtotc=-2m Is=448f N=1.01243 Rb=1.88m Eg=1.21 XTI=4.38453 trb1=7.57m Cgs=2.1n Cgdmin=285p  Cgdmax=1.01n Cjo=0 tt=700p Tnom=25 mfg="JSCJ" Vds=40  Ron=4.8m Qg=25.2n
+.model CJAB75N03U VDMOS Rs=385µ Rd=1.16m Rg=4 Vto=2.71 Kp=158 lambda=0.357  Vtotc=-2m Is=79.7f N=0.946856 Rb=661µ Eg=1.3 XTI=4.06718 trb1=16.6m Cgs=2.42n Cgdmin=429p  Cgdmax=1.82n Cjo=0 tt=700p Tnom=25 mfg="JSCJ" Vds=30  Ron=2.2m Qg=49.7n
+.model CJAB55P03 VDMOS pchan Rs=3m Rd=3m Rg=7.5 Vto=-2.07 Kp=7.85 lambda=0.462  Vtotc=2m Is=5.95p N=1.18779 Rb=3.31m Eg=1.07 XTI=9.79341 trb1=-3.34m Cgs=3.07n Cgdmin=242p  Cgdmax=1.67n Cjo=0 tt=3.5n Tnom=25 mfg="JSCJ" Vds=-30  Ron=8m Qg=26.2n
+.model CJAB14P04 VDMOS pchan Rs=25.5m Rd=25.5m Rg=22 Vto=-2.2 Kp=8.88 lambda=0.154  Vtotc=2m Is=23.1p N=1.23353 Rb=15.5m Eg=1.01 XTI=3 Cgs=476p Cgdmin=35.8p  Cgdmax=260p Cjo=404p tt=2n Tnom=25 mfg="JSCJ" Vds=-40  Ron=68m Qg=7.9n
+.model CJAB06P06 VDMOS pchan Rs=5.8m Rd=3.4m Rg=963 Vto=-1.12 Kp=3.91 lambda=7.78m  Vtotc=2m Is=984f N=1.11302 Rb=7.88m Eg=1.17 XTI=3.94141 trb1=3.45m Cgs=1.16n Cgdmin=48.7p  Cgdmax=665p Cjo=0 tt=2.5n Tnom=25 mfg="JSCJ" Vds=-60  Ron=75m Qg=19.6n
+.model CJAB25P03H VDMOS pchan Rs=3.1m Rd=3.3m Rg=6.3 Vto=-1.59 Kp=23.9 lambda=78.6m  Vtotc=2m Is=8.94f N=0.876827 Rb=7.33m Eg=1.11 XTI=3.89538 trb1=527µ Cgs=1.39n Cgdmin=103p  Cgdmax=1.14n Cjo=0 tt=2n Tnom=25 mfg="JSCJ" Vds=-30  Ron=12m Qg=13.3n
+.model CJAB55P03A VDMOS pchan Rs=1.38m Rd=1.14m Rg=15.4 Vto=-1.84 Kp=39.2 lambda=0.221  Vtotc=2m Is=354p N=1.28812 Rb=2.45m Eg=1.11 XTI=1.22255 trb1=1.46m Cgs=3.51n Cgdmin=199p  Cgdmax=2.11n Cjo=0 tt=1.67n Tnom=25 mfg="JSCJ" Vds=-30  Ron=6.5m Qg=28.5n
+.model CJAB35P03 VDMOS pchan Rs=1.91m Rd=5.74m Rg=6.6 Vto=-2.3 Kp=8.87 lambda=0.41  Vtotc=2m Is=6.77p N=1.10048 Rb=1.92m Eg=1.11 XTI=5.59091 trb1=2.57m Cgs=2.15n Cgdmin=635p  Cgdmax=2.08n Cjo=0 tt=2n Tnom=25 mfg="JSCJ" Vds=-30  Ron=9m Qg=50.2n
+.model CJAB25P03 VDMOS pchan Rs=2.63m Rd=7.88m Rg=2.5 Vto=-2.7 Kp=4.71 lambda=0.523  Vtotc=2m Is=2.8p N=1.05802 Rb=2.28m Eg=1.11 XTI=5.35989 trb1=-3.04m Cgs=1.92n Cgdmin=128p  Cgdmax=1.85n Cjo=0 tt=2n Tnom=25 mfg="JSCJ" Vds=-30  Ron=14m Qg=17.1n
+.model CJAB20N03 VDMOS Rs=1.81m Rd=1.42m Rg=3.5 Vto=1.51 Kp=9.64 lambda=0.125  Vtotc=-2m Is=26.3p N=1.14905 Rb=4.48m Eg=1.11 XTI=3 Cgs=806p Cgdmin=199p  Cgdmax=0.97n Cjo=0 tt=1.2n Tnom=25 mfg="JSCJ" Vds=30  Ron=8.5m Qg=21.5n
+.model CJAB25N04 VDMOS Rs=1.53m Rd=4.59m Rg=3 Vto=2.53 Kp=8.25 lambda=0.12  Vtotc=-2m Is=321p N=1.21381 Rb=2.88m Eg=0.95 XTI=2.56675 trb1=-7.94m Cgs=1.65n Cgdmin=223p  Cgdmax=1.8n Cjo=0 tt=1.4n Tnom=25 mfg="JSCJ" Vds=40  Ron=7.2m Qg=40.7n
+.model CJAB25N04S VDMOS Rs=1.59m Rd=4.78m Rg=4.2 Vto=2.63 Kp=9.73 lambda=0.162  Vtotc=-2m Is=182p N=1.17989 Rb=3.77m Eg=1.11 XTI=2.76906 trb1=-5.85m Cgs=1.35n Cgdmin=152p  Cgdmax=602p Cjo=0 tt=1.4n Tnom=25 mfg="JSCJ" Vds=40  Ron=7.5m Qg=23n
+.model CJAB7R5P012MJ VDMOS pchan Rs=1.34m Rd=4.02m Rg=7.8 Vto=-1.16 Kp=76.6 lambda=0.411  Vtotc=2m Is=2.62µ N=1.92635 Rb=2.53m Eg=0.9 XTI=3 Cgs=2.85n Cgdmin=511p  Cgdmax=1.82n Cjo=0 tt=933p Tnom=25 mfg="JSCJ" Vds=-12  Ron=6.3m Qg=24.7n
+.model CJAB014P04A VDMOS pchan Rs=2.02m Rd=6.06m Rg=12.5 Vto=-2.36 Kp=62.8 lambda=0.187  Vtotc=2m Is=1.39n N=1.33045 Rb=3.01m Eg=1.11 XTI=2.7793 trb1=1.13m Cgs=2.14n Cgdmin=339p  Cgdmax=1.82n Cjo=0 tt=2.1n Tnom=25 mfg="JSCJ" Vds=-40  Ron=9.5m Qg=43.3n
+
+
+***********************************************PDFNWB3.3X3.3-8L-B***************************************************************
+.model CJBD3020 VDMOS Rs=1.81m Rd=1.42m Rg=3.5 Vto=1.51 Kp=9.64 lambda=0.125  Vtotc=-2m Is=26.3p N=1.14905 Rb=4.48m Eg=1.11 XTI=3 Cgs=806p Cgdmin=199p  Cgdmax=0.97n Cjo=0 tt=1.2n Tnom=25 mfg="JSCJ" Vds=30  Ron=8.5m Qg=21.5n
+.model CJAB2003A_P VDMOS pchan Rs=14.4m Rd=14.4m Rg=14 Vto=-2.25 Kp=13.3 lambda=0.426  Vtotc=2m Is=160µ N=3.25872 Rb=13m Eg=0.9 XTI=2.28684 trb1=-4.41m Cgs=751p Cgdmin=79.1p  Cgdmax=289p Cjo=0 tt=1.6n Tnom=25 mfg="JSCJ" Vds=-30  Ron=37m Qg=11.4n
+.model CJAB2003A_N VDMOS Rs=2.2m Rd=40.6m Rg=7.6 Vto=1.76 Kp=25.4 lambda=0.113  Vtotc=-2m Is=64.5p N=1.20276 Rb=8.87m Eg=0.8 XTI=3 Cgs=1.09n Cgdmin=88.9p  Cgdmax=640p Cjo=0 tt=1.6n Tnom=25 mfg="JSCJ" Vds=30  Ron=11m Qg=18.8n
+.model CJAB2003_N VDMOS Rs=1.81m Rd=1.42m Rg=3.5 Vto=1.51 Kp=9.64 lambda=0.125  Vtotc=-2m Is=26.3p N=1.14905 Rb=4.48m Eg=1.11 XTI=3 Cgs=806p Cgdmin=199p  Cgdmax=0.97n Cjo=0 tt=1.2n Tnom=25 mfg="JSCJ" Vds=30  Ron=8.5m Qg=21.5n
+.model CJAB2003_P VDMOS pchan Rs=5.53m Rd=0.6m Rg=22 Vto=-1.6 Kp=4.95 lambda=46.4m  Vtotc=2m Is=508f N=1.11889 Rb=8.15m Eg=1.07 XTI=3.12237 trb1=1.68m Cgs=918p Cgdmin=87.4p  Cgdmax=766p Cjo=0 tt=1.4n Tnom=25 mfg="JSCJ" Vds=-30  Ron=26m Qg=18.5n
+.model CJAB2555M03A_N VDMOS Rs=4.25m Rd=12.8m Rg=4 Vto=1.39 Kp=66.7 lambda=0.112  Vtotc=-2m Is=649n N=1.9424 Rb=7.07m Eg=1.01 XTI=3 Cgs=697p Cgdmin=48.1p  Cgdmax=540p Cjo=0 tt=1.4n Tnom=25 mfg="JSCJ" Vds=30  Ron=20m Qg=13.7n
+.model CJAB2555M03A_P VDMOS pchan Rs=8.29m Rd=24.9m Rg=11 Vto=-1.29 Kp=28.5 lambda=0.188  Vtotc=2m Is=166µ N=2.9407 Rb=14.9m Eg=0.85 XTI=3 Cgs=877p Cgdmin=46.4p  Cgdmax=178p Cjo=91.7p tt=1.4n Tnom=25 mfg="JSCJ" Vds=-30  Ron=39m Qg=11.5n
+
+
+**************************************************PDFNWB5X6-8L******************************************************************
+.model CJAC4R0P04MJ VDMOS pchan Rs=542µ Rd=1.63m Rg=2 Vto=-2.29 Kp=188 lambda=0.216  Vtotc=2m Is=12.7n N=1.36902 Rb=1.01m Eg=1.11 XTI=3 Cgs=9.73n Cgdmin=684p  Cgdmax=7.19n Cjo=0 tt=1.09n Tnom=25 mfg="JSCJ" Vds=-40  Ron=3.1m Qg=198n
+.model CJAC030P10MJ VDMOS pchan Rs=4.99m Rd=15m Rg=2 Vto=-2.51 Kp=673 lambda=0.259  Vtotc=2m Is=24.4n N=1.52973 Rb=1.09m Eg=1.11 XTI=2.31618 trb1=952µ Cgs=12.3n Cgdmin=77.6p  Cgdmax=12.4n Cjo=0 tt=5.7n Tnom=25 mfg="JSCJ" Vds=-100  Ron=21m Qg=269n
+.model CJAC8R5P04A VDMOS pchan Rs=1.32m Rd=3.95m Rg=14 Vto=-2.3 Kp=57.6 lambda=0.547  Vtotc=2m Is=7.11n N=1.39343 Rb=1.66m Eg=1.35 XTI=3.26834 trb1=4.02m Cgs=3.09n Cgdmin=200p  Cgdmax=2.21n Cjo=0 tt=8.4n Tnom=25 mfg="JSCJ" Vds=-40  Ron=6.2m Qg=31.2n
+.model CJAC2R8P02MJ VDMOS pchan Rs=263µ Rd=788µ Rg=3.4 Vto=-1.18 Kp=357 lambda=0.112  Vtotc=2m Is=5.47µ N=1.86279 Rb=1.03m Eg=0.9 XTI=3 Cgs=10.1n Cgdmin=1.35n  Cgdmax=8.5n Cjo=0 tt=1.44n Tnom=25 mfg="JSCJ" Vds=-20  Ron=2.1m Qg=102n
+.model CJAC5R5P04MJ VDMOS pchan Rs=822µ Rd=2.47m Rg=2.4 Vto=-2.32 Kp=153 lambda=0.147  Vtotc=2m Is=1.07n N=1.30338 Rb=1.13m Eg=1.11 XTI=2.79144 trb1=2.82m Cgs=5.83n Cgdmin=374p  Cgdmax=4.81n Cjo=0 tt=665p Tnom=25 mfg="JSCJ" Vds=-40  Ron=4.7m Qg=120n
+.model CJAC3R5P03MJ VDMOS pchan Rs=362µ Rd=1.09m Rg=2.7 Vto=-2.22 Kp=121 lambda=0.186  Vtotc=2m Is=2.29n N=1.35488 Rb=934µ Eg=1.15 XTI=4.20719 trb1=2.87m Cgs=5.8n Cgdmin=822p  Cgdmax=5.8n Cjo=0 tt=775p Tnom=25 mfg="JSCJ" Vds=-30  Ron=2.9m Qg=131n
+.model CJAC055P10A VDMOS pchan Rs=10.7m Rd=32.1m Rg=6.4 Vto=-2.71 Kp=149 lambda=74m  Vtotc=2m Is=10.6n N=1.45783 Rb=2.78m Eg=1.11 XTI=2.71814 trb1=950µ Cgs=3.52n Cgdmin=151p  Cgdmax=2.17n Cjo=0 tt=10.1n Tnom=25 mfg="JSCJ" Vds=-100  Ron=46m Qg=62.8n
+.model CJAC70N03S VDMOS Rs=1.92m Rd=1.92m Rg=4 Vto=2.54 Kp=123 lambda=0.306  Vtotc=-2m Is=4.96n N=1.41382 Rb=1.65m Eg=1.21 XTI=7.77546 trb1=5.13m Cgs=1.93n Cgdmin=249p  Cgdmax=1.68n Cjo=0 tt=1n Tnom=25 mfg="JSCJ" Vds=30  Ron=4.8m Qg=41n
+.model CJAC80N03L VDMOS Rs=1.08m Rd=1.08m Rg=6.5 Vto=2.78 Kp=115 lambda=0.314  Vtotc=-2m Is=384n N=1.74438 Rb=766µ Eg=1.41 XTI=4.98977 trb1=7.7m Cgs=2.9n Cgdmin=418p  Cgdmax=2.0n Cjo=0 tt=1n Tnom=25 mfg="JSCJ" Vds=30  Ron=2.7m Qg=58n
+.model CJAC40N04 VDMOS Rs=2.1m Rd=2.1m Rg=5.4 Vto=2.46 Kp=35.1 lambda=0.265  Vtotc=-2m Is=971f N=1.06979 Rb=1.91m Eg=1.21 XTI=3.47338 trb1=5.71m Cgs=1.48n Cgdmin=262p  Cgdmax=1.68n Cjo=0 tt=1n Tnom=25 mfg="JSCJ" Vds=40  Ron=7m Qg=40n
+.model CJAC80N03 VDMOS Rs=900µ Rd=900µ Rg=3.7 Vto=2.05 Kp=61.8 lambda=0.183  Vtotc=-2m Is=5.5p N=1.10974 Rb=1.36m Eg=1.18 XTI=1.46683 trb1=2.64m Cgs=1.93n Cgdmin=603p  Cgdmax=2.4n Cjo=0 tt=1n Tnom=25 mfg="JSCJ" Vds=30  Ron=3m Qg=62n
+.model CJAC90N04 VDMOS Rs=1.23m Rd=1.23m Rg=2 Vto=2.49 Kp=73.2 lambda=0.372  Vtotc=-2m Is=22.9p N=1.06986 Rb=2.16m Eg=1.11 XTI=2.86376 trb1=-383µ Cgs=2.09n Cgdmin=342p  Cgdmax=0.86n Cjo=170p tt=1n Tnom=25 mfg="JSCJ" Vds=40  Ron=4.1m Qg=25.5n
+.model CJAC35N03S VDMOS Rs=820µ Rd=820µ Rg=2 Vto=2.8 Kp=78.4 lambda=0.175  Vtotc=-2m Is=32f N=0.971754 Rb=2.01m Eg=1.25 XTI=4.10716 trb1=3.54m Cgs=1.24n Cgdmin=163p  Cgdmax=802p Cjo=258p tt=1n Tnom=25 mfg="JSCJ" Vds=30  Ron=4.1m Qg=25.5n
+.model CJAC110N03A VDMOS Rs=360µ Rd=360µ Rg=2 Vto=2.57 Kp=235 lambda=0.396  Vtotc=-2m Is=1.4n N=1.2627 Rb=810µ Eg=0.95 XTI=1.48249 trb1=-1.78m Cgs=4.63n Cgdmin=553p  Cgdmax=4.19n Cjo=0 tt=1n Tnom=25 mfg="JSCJ" Vds=30  Ron=1.8m Qg=100n
+.model CJAC50P03S VDMOS pchan Rs=1.38m Rd=4.14m Rg=16 Vto=-2.07 Kp=68.3 lambda=0.353  Vtotc=2m Is=238p N=1.25404 Rb=2.75m Eg=1.11 XTI=0.20506 trb1=-1.25m Cgs=3.45n Cgdmin=192p  Cgdmax=2.04n Cjo=0 tt=1.4n Tnom=25 mfg="JSCJ" Vds=-30  Ron=6.5m Qg=27.3n
+.model CJAC70P06 VDMOS pchan Rs=1.62m Rd=4.85m Rg=4.3 Vto=-1.88 Kp=121 lambda=0.101  Vtotc=2m Is=756p N=1.29508 Rb=1.32m Eg=1.11 XTI=3 Cgs=7.09n Cgdmin=361p  Cgdmax=5.97n Cjo=0 tt=1.25n Tnom=25 mfg="JSCJ" Vds=-60  Ron=7.6m Qg=155n
+.model CJAC90P02 VDMOS pchan Rs=425µ Rd=1.28m Rg=2.9 Vto=-0.937 Kp=432 lambda=82.9m  Vtotc=2m Is=138n N=1.2115 Rb=3.74m Eg=0.78 XTI=3 Cgs=12.6n Cgdmin=1.75n  Cgdmax=16.6n Cjo=0 tt=1.25n Tnom=25 mfg="JSCJ" Vds=-20  Ron=2m Qg=175n
+.model CJAC30P10 VDMOS pchan Rs=7.44m Rd=22.3m Rg=5.5 Vto=-2.24 Kp=106 lambda=87.1m  Vtotc=2m Is=39.5p N=1.21552 Rb=2.28m Eg=1.13 XTI=4.17846 trb1=2.08m Cgs=6.02n Cgdmin=54.3p  Cgdmax=2.99n Cjo=0 tt=1.25n Tnom=25 mfg="JSCJ" Vds=-100  Ron=35m Qg=92.4n
+.model CJAC50P03 VDMOS pchan Rs=935µ Rd=2.81m Rg=3.6 Vto=-2.2 Kp=121 lambda=49.4m  Vtotc=2m Is=399f N=1.02802 Rb=1.3m Eg=1.13 XTI=2.01917 trb1=2.27m Cgs=5.91n Cgdmin=461p  Cgdmax=4.59n Cjo=0 tt=1.25n Tnom=25 mfg="JSCJ" Vds=-30  Ron=4.4m Qg=116n
+.model CJAC100P03 VDMOS pchan Rs=489µ Rd=1.47m Rg=3.2 Vto=-2.21 Kp=132 lambda=0.118  Vtotc=2m Is=10.4p N=1.03634 Rb=2.07m Eg=1.11 XTI=4.10625 trb1=-1.39m Cgs=8.03n Cgdmin=782p  Cgdmax=5.25n Cjo=0 tt=1.25n Tnom=25 mfg="JSCJ" Vds=-30  Ron=2.3m Qg=155n
+.model CJAC10H02 VDMOS Rs=489µ Rd=1.47m Rg=1.6 Vto=1.06 Kp=59.3 lambda=0.104  Vtotc=-2m Is=1.48n N=1.25145 Rb=1.47m Eg=0.85 XTI=3 Cgs=9.62n Cgdmin=1.08n  Cgdmax=11.8n Cjo=0 tt=1.25n Tnom=25 mfg="JSCJ" Vds=20  Ron=2.3m Qg=117n
+.model CJAC150N03 VDMOS Rs=340µ Rd=1.02m Rg=2.4 Vto=2.27 Kp=96 lambda=1.16  Vtotc=-2m Is=4.1p N=1.00263 Rb=774µ Eg=1.11 XTI=2.84602 trb1=800µ Cgs=5.14n Cgdmin=405p  Cgdmax=2.68n Cjo=0 tt=1.5n Tnom=25 mfg="JSCJ" Vds=30  Ron=1.6m Qg=42.9n
+.model CJAC150N03A VDMOS Rs=298µ Rd=893µ Rg=1.2 Vto=0.996 Kp=6.32 lambda=7.36m  Vtotc=-2m Is=138p N=1.1669 Rb=3.35m Eg=1.2 XTI=8.52555 trb1=8.85m Cgs=7.04n Cgdmin=487p  Cgdmax=5.9n Cjo=0 tt=1.5n Tnom=25 mfg="JSCJ" Vds=30  Ron=1.4m Qg=140n
+.model CJAC70N03 VDMOS Rs=914µ Rd=0.74m Rg=3.3 Vto=2.76 Kp=22.5 lambda=0.215  Vtotc=-2m Is=1.21p N=0.96016 Rb=229µ Eg=1.15 XTI=7.74285 trb1=14.9m Cgs=1.37n Cgdmin=338p  Cgdmax=1.78n Cjo=0 tt=1.5n Tnom=25 mfg="JSCJ" Vds=30  Ron=4.3m Qg=41.8n
+.model CJAC5R5P04A VDMOS pchan Rs=893µ Rd=2.68m Rg=4.3 Vto=-2.45 Kp=187 lambda=0.103  Vtotc=2m Is=26.9n N=1.48364 Rb=931µ Eg=1.11 XTI=1.86751 trb1=1.49m Cgs=5.56n Cgdmin=316p  Cgdmax=3.13n Cjo=0 tt=290p Tnom=25 mfg="JSCJ" Vds=-40  Ron=4.2m Qg=96.8n
+.model CJAC014P04A VDMOS pchan Rs=2.08m Rd=6.25m Rg=12 Vto=-2.38 Kp=77.1 lambda=85.5m  Vtotc=2m Is=9.2n N=1.46515 Rb=2.65m Eg=1.11 XTI=1.92767 trb1=1.59m Cgs=2.34n Cgdmin=153p  Cgdmax=1.55n Cjo=0 tt=1.05n Tnom=25 mfg="JSCJ" Vds=-40  Ron=9.8m Qg=20n
+
+
+*******************************************PDFNWB5X6-8L-A***********************************************************************
+.model CJAC20N06D VDMOS Rs=3.61m Rd=10.8m Rg=2.6 Vto=2.54 Kp=43.5 lambda=66.6m  Vtotc=-2m Is=39p N=1.17325 Rb=5.99m Eg=1.07 XTI=3.96075 trb1=-1.37m Cgs=1.68n Cgdmin=158p  Cgdmax=1.66n Cjo=0 tt=1.5n Tnom=25 mfg="JSCJ" Vds=60  Ron=17m Qg=43.1n
+.model CJAC0410_N VDMOS Rs=34m Rd=0.202 Rg=4.1 Vto=2.56 Kp=39.3 lambda=96.8m  Vtotc=-2m Is=185f N=1.03938 Rb=17.3m Eg=1.11 XTI=0.574535 trb1=-2.93m Cgs=845p Cgdmin=15.6p  Cgdmax=431p Cjo=0 tt=2n Tnom=25 mfg="JSCJ" Vds=100  Ron=0.16 Qg=13.9n
+.model CJAC0410_P VDMOS pchan Rs=50.4m Rd=0.241 Rg=18.5 Vto=-1.78 Kp=9.74 lambda=0.155  Vtotc=2m Is=1.38n N=1.50978 Rb=15.4m Eg=0.97 XTI=3 Cgs=858p Cgdmin=25.6p  Cgdmax=367p Cjo=0 tt=2n Tnom=25 mfg="JSCJ" Vds=-100  Ron=0.237 Qg=13.6n
+.model CJAC0610_N VDMOS Rs=18.1m Rd=50.2m Rg=3.3 Vto=2.81 Kp=9.28 lambda=22.5m  Vtotc=-2m Is=55.1f N=1.03577 Rb=6.7m Eg=1.07 XTI=4.27743 trb1=3.21m Cgs=785p Cgdmin=57.4p  Cgdmax=0.92n Cjo=0 tt=1.6n Tnom=25 mfg="JSCJ" Vds=100  Ron=85m Qg=19.3n
+.model CJAC0610_P VDMOS pchan Rs=31.9m Rd=95.6m Rg=18 Vto=-2.18 Kp=26.6 lambda=94.5m  Vtotc=2m Is=19.2p N=1.26266 Rb=5.63m Eg=1.25 XTI=2.56109 trb1=3.97m Cgs=1.35n Cgdmin=10.9p  Cgdmax=569p Cjo=0 tt=1.5n Tnom=25 mfg="JSCJ" Vds=-100  Ron=0.15 Qg=19.7n
+.model CJAC1214M03_N VDMOS Rs=1.45m Rd=4.33m Rg=4 Vto=2.18 Kp=64 lambda=32.8m  Vtotc=-2m Is=104p N=1.19406 Rb=3.99m Eg=1.25 XTI=3.6732 trb1=4.67m Cgs=817p Cgdmin=183p  Cgdmax=751p Cjo=0 tt=1.8n Tnom=25 mfg="JSCJ" Vds=30  Ron=6.8m Qg=19n
+.model CJAC1214M03_P VDMOS pchan Rs=2.34m Rd=7.01m Rg=5 Vto=-1.8 Kp=41.5 lambda=92.8m  Vtotc=2m Is=8.53p N=1.09505 Rb=6.59m Eg=1.2 XTI=0.340151 trb1=2.12m Cgs=2.06n Cgdmin=360p  Cgdmax=1.87n Cjo=0 tt=1.8n Tnom=25 mfg="JSCJ" Vds=-30  Ron=11m Qg=48n
+
+
+*************************************************SOP8*******************************************************************************
+.model CJQ7R5P03MJ VDMOS pchan Rs=680µ Rd=680µ Rg=6.5 Vto=-2.06 Kp=26.7 lambda=0.4  Vtotc=2m Is=743p N=1.31176 Rb=4.93m Eg=1.01 XTI=3.01416 trb1=1.15m Cgs=2.75n Cgdmin=316p  Cgdmax=2.49n Cjo=0 tt=1.07n Tnom=25 mfg="JSCJ" Vds=-30  Ron=6.8m Qg=59.7n
+.model CJQ035P02MJ VDMOS pchan Rs=7.8m Rd=7.8m Rg=13 Vto=-0.829 Kp=8.29 lambda=0.434  Vtotc=2m Is=7.72µ N=2.2413 Rb=13.8m Eg=0.95 XTI=3 Cgs=724p Cgdmin=36.2p  Cgdmax=500p Cjo=0 tt=400p Tnom=25 mfg="JSCJ" Vds=-20  Ron=26m Qg=6.9n
+.model CJQ015P04A VDMOS pchan Rs=1.09m Rd=1.09m Rg=14 Vto=-2.11 Kp=43.8 lambda=0.231  Vtotc=2m Is=5.32n N=1.34828 Rb=4.58m Eg=1.11 XTI=0.628212 trb1=-1.6m Cgs=3.24n Cgdmin=244p  Cgdmax=2.69n Cjo=0 tt=670p Tnom=25 mfg="JSCJ" Vds=-40  Ron=7.3m Qg=65n
+.model CJQ023E03A VDMOS pchan Rs=5.25m Rd=5.25m Rg=14 Vto=-2.29 Kp=30.6 lambda=0.377  Vtotc=2m Is=8.02n N=1.48527 Rb=9.31m Eg=1.11 XTI=1.97815 trb1=-1.04m Cgs=1.39n Cgdmin=198p  Cgdmax=1.03n Cjo=0 tt=670p Tnom=25 mfg="JSCJ" Vds=-30  Ron=15m Qg=27n
+.model CJQ4407A VDMOS pchan Rs=3.67m Rd=3.67m Rg=11 Vto=-2.14 Kp=19.9 lambda=0.434  Vtotc=2m Is=321p N=1.23304 Rb=7.35m Eg=1.11 XTI=2.3205 trb1=2.54m Cgs=1.92n Cgdmin=201p  Cgdmax=1.53n Cjo=0 tt=670p Tnom=25 mfg="JSCJ" Vds=-30  Ron=10.5m Qg=38n
+.model CJQ4435A VDMOS pchan Rs=5.53m Rd=5.53m Rg=14 Vto=-2.06 Kp=22.6 lambda=0.424  Vtotc=2m Is=33.5n N=1.61111 Rb=4.8m Eg=1.07 XTI=2.07786 trb1=-1.99m Cgs=1.32n Cgdmin=226p  Cgdmax=1.01n Cjo=0 tt=670p Tnom=25 mfg="JSCJ" Vds=-30  Ron=13m Qg=14n
+.model CJQ4459A VDMOS pchan Rs=8.4m Rd=8.4m Rg=12 Vto=-2.03 Kp=9.49 lambda=0.288  Vtotc=2m Is=80.3n N=1.75406 Rb=10.5m Eg=1.02 XTI=0.44414 trb1=-2.82m Cgs=858p Cgdmin=110p  Cgdmax=395p Cjo=0 tt=670p Tnom=25 mfg="JSCJ" Vds=-30  Ron=28m Qg=13.4n
+.model CJQ20N03B VDMOS Rs=700µ Rd=700µ Rg=4 Vto=2.36 Kp=54.2 lambda=0.307  Vtotc=-2m Is=2.56p N=1.00969 Rb=2.04m Eg=1.21 XTI=3.81953 trb1=6.25m Cgs=2.53n Cgdmin=391p  Cgdmax=1.85n Cjo=0 tt=670p Tnom=25 mfg="JSCJ" Vds=30  Ron=3.5m Qg=53n
+.model CJQ4406A VDMOS Rs=1.66m Rd=1.66m Rg=4.9 Vto=2.79 Kp=32 lambda=0.268  Vtotc=-2m Is=9.998318e-25 N=0.515004 Rb=7.62m Eg=1.11 XTI=4.21906 trb1=1.29m Cgs=1.2n Cgdmin=141p  Cgdmax=769p Cjo=0 tt=670p Tnom=25 mfg="JSCJ" Vds=30  Ron=8.3m Qg=21.6n
+.model CJQ05N10 VDMOS Rs=50.2m Rd=50.2m Rg=2.3 Vto=2.17 Kp=64.8 lambda=0.107  Vtotc=-2m Is=297p N=1.29922 Rb=11m Eg=1.11 XTI=3.12839 trb1=1.64m Cgs=683p Cgdmin=52.8p  Cgdmax=839p Cjo=0 tt=670p Tnom=25 mfg="JSCJ" Vds=100  Ron=0.103 Qg=16.2n
+.model CJQ07N10 VDMOS Rs=10.6m Rd=10.6m Rg=2.6 Vto=2.33 Kp=42.1 lambda=39.8m  Vtotc=-2m Is=4.9p N=1.13364 Rb=2.73m Eg=1.11 XTI=1.4401 trb1=-483µ Cgs=2.2n Cgdmin=108p  Cgdmax=2.86n Cjo=0 tt=670p Tnom=25 mfg="JSCJ" Vds=100  Ron=25m Qg=62n
+.model CJQ4410 VDMOS Rs=1.54m Rd=1.54m Rg=4.8 Vto=1.98 Kp=28 lambda=0.347  Vtotc=-2m Is=36.8p N=1.21544 Rb=2.59m Eg=1.11 XTI=1.14622 trb1=-2.72m Cgs=816p Cgdmin=415p  Cgdmax=1.51n Cjo=0 tt=1n Tnom=25 mfg="JSCJ" Vds=30  Ron=5.6m Qg=31n
+.model CJQ20N03 VDMOS Rs=1.37m Rd=1.37m Rg=3.7 Vto=2.03 Kp=62.9 lambda=0.369  Vtotc=-2m Is=1.62p N=1.05816 Rb=1.88m Eg=1.16 XTI=1.14185 trb1=152µ Cgs=1.51n Cgdmin=963p  Cgdmax=2.91n Cjo=0 tt=1n Tnom=25 mfg="JSCJ" Vds=30  Ron=4.2m Qg=60n
+.model CJQ13N04 VDMOS Rs=3.64m Rd=3.64m Rg=4.2 Vto=2.47 Kp=30.4 lambda=0.746  Vtotc=-2m Is=8.581773e-16 N=0.837153 Rb=4.67m Eg=1.21 XTI=4.23988 trb1=3.46m Cgs=843p Cgdmin=193p  Cgdmax=454p Cjo=111p tt=1n Tnom=25 mfg="JSCJ" Vds=40  Ron=9.7m Qg=9.9n
+.model CJQ2040M04_N VDMOS Rs=3m Rd=9m Rg=2 Vto=2.12 Kp=28.3 lambda=87.1m  Vtotc=-2m Is=9.79p N=1.09473 Rb=11.8m Eg=1.11 XTI=2.08872 trb1=3.03m Cgs=958p Cgdmin=153p Cgdmax=674p Cjo=0 tt=1.33n Tnom=25 mfg="JSCJ" Vds=40  Ron=15m Qg=20n
+.model CJQ2040M04_P VDMOS pchan Rs=6m Rd=18m Rg=5.4 Vto=-2.18 Kp=15.6 lambda=0.159  Vtotc=2m Is=26.6f N=0.928247 Rb=18.9m Eg=1.15 XTI=2.07424 trb1=3.3m Cgs=1.37n Cgdmin=151p  Cgdmax=683p Cjo=0 tt=1.5n Tnom=25 mfg="JSCJ" Vds=-40  Ron=30m Qg=24n
+.model CJQ9926 VDMOS Rs=4m Rd=25m Rg=4.5 Vto=1.1 Kp=20.7 lambda=0.158  Vtotc=-2m Is=209p N=1.30455 Rb=12.1m Eg=1.11 XTI=3 Cgs=674p Cgdmin=144p  Cgdmax=0.76n Cjo=0 tt=1.67n Tnom=25 mfg="JSCJ" Vds=20  Ron=20m Qg=9.2n
+.model CJQ4828 VDMOS Rs=8m Rd=24m Rg=3.3 Vto=2.73 Kp=8.17 lambda=88.2m  Vtotc=-2m Is=1.5n N=1.62088 Rb=11.5m Eg=1.01 XTI=3 Cgs=878p Cgdmin=71.8p  Cgdmax=717p Cjo=0 tt=1.67n Tnom=25 mfg="JSCJ" Vds=60  Ron=40m Qg=9.2n
+.model CJQ4822 VDMOS Rs=2.2m Rd=40.6m Rg=7.6 Vto=1.76 Kp=25.4 lambda=0.113  Vtotc=-2m Is=64.5p N=1.20276 Rb=8.87m Eg=0.8 XTI=3 Cgs=1.09n Cgdmin=88.9p  Cgdmax=640p Cjo=0 tt=1.6n Tnom=25 mfg="JSCJ" Vds=30  Ron=11m Qg=18.8n
+.model CJQ6601_N VDMOS Rs=3.8m Rd=40.4m Rg=5.2 Vto=1.15 Kp=20.6 lambda=43.6m  Vtotc=-2m Is=6.58p N=1.16685 Rb=9.43m Eg=1.11 XTI=0.458519 trb1=1.39m Cgs=644p Cgdmin=41.3p  Cgdmax=478p Cjo=0 tt=1.6n Tnom=25 mfg="JSCJ" Vds=30  Ron=19m Qg=7.8n
+.model CJQ6601_P VDMOS pchan Rs=6m Rd=18m Rg=62.9 Vto=-1.12 Kp=7.65 lambda=0.161  Vtotc=2m Is=53.9p N=1.30846 Rb=14.9m Eg=1.01 XTI=3 Cgs=1.03n Cgdmin=48.3p  Cgdmax=575p Cjo=0 tt=1.5n Tnom=25 mfg="JSCJ" Vds=-30  Ron=30m Qg=10.5n
+.model CJQ4953 VDMOS pchan Rs=8.2m Rd=14.6m Rg=47.2 Vto=-1.69 Kp=6.33 lambda=25.6m  Vtotc=2m Is=45p N=1.35966 Rb=31.4m Eg=1.2 XTI=2.26505 trb1=4.05m Cgs=631p Cgdmin=57.3p  Cgdmax=383p Cjo=0 tt=1n Tnom=25 mfg="JSCJ" Vds=-30  Ron=41m Qg=11.3n
+.model CJQ13P04 VDMOS pchan Rs=2.2m Rd=6.6m Rg=46.5 Vto=-2.11 Kp=47.3 lambda=0.131  Vtotc=2m Is=46.8p N=1.23987 Rb=2.67m Eg=1.11 XTI=3.51363 trb1=-954µ Cgs=2.04n Cgdmin=112p  Cgdmax=1.32n Cjo=0 tt=1.2n Tnom=25 mfg="JSCJ" Vds=-40  Ron=11m Qg=38.9n
+.model CJQ16P03 VDMOS pchan Rs=1.02m Rd=1.06m Rg=8 Vto=-2.29 Kp=57.5 lambda=0.175  Vtotc=2m Is=187f N=0.988029 Rb=2.64m Eg=1.18 XTI=2.91453 trb1=4.15m Cgs=4.21n Cgdmin=430p  Cgdmax=2.09n Cjo=0 tt=1.5n Tnom=25 mfg="JSCJ" Vds=-30  Ron=5.1m Qg=74.7n
+.model CJQ9435 VDMOS pchan Rs=8m Rd=24m Rg=55.7 Vto=-1.81 Kp=11.2 lambda=0.173  Vtotc=2m Is=65.5p N=1.34314 Rb=24m Eg=1.01 XTI=1.96865 trb1=-4.19m Cgs=647p Cgdmin=85.3p  Cgdmax=475p Cjo=0 tt=1.25n Tnom=25 mfg="JSCJ" Vds=-30  Ron=40m Qg=12.5n
+.model CJQ60P05 VDMOS pchan Rs=12.2m Rd=16.6m Rg=19.2 Vto=-3.21 Kp=10.4 lambda=37.5m  Vtotc=2m Is=9.827725e-16 N=0.920272 Rb=8.96m Eg=1.25 XTI=3.4918 trb1=3.34m Cgs=2.22n Cgdmin=148p  Cgdmax=2.11n Cjo=0 tt=1.25n Tnom=25 mfg="JSCJ" Vds=-60  Ron=61m Qg=49.6n
+.model CJQ014P04A VDMOS pchan Rs=2.02m Rd=6.06m Rg=12.8 Vto=-2.29 Kp=50.4 lambda=0.143  Vtotc=2m Is=727p N=1.27265 Rb=5.25m Eg=1.11 XTI=2.12797 trb1=91.6µ Cgs=2.37n Cgdmin=171p  Cgdmax=1.71n Cjo=0 tt=661p Tnom=25 mfg="JSCJ" Vds=-40  Ron=9.5m Qg=43.3n
+
+
+*******************************************************SOT-23***********************************************************************
+.model CJ3400MR VDMOS Rs=7.6m Rd=7.6m Rg=3 Vto=1.22 Kp=24.4 lambda=0.119  Vtotc=-2m Is=94.9n N=1.70648 Rb=13.9m Eg=1.05 XTI=3 Cgs=894p Cgdmin=37.5p  Cgdmax=772p Cjo=0 tt=1n Tnom=25 mfg="JSCJ" Vds=30  Ron=19m Qg=9.9n
+.model CJ2202 VDMOS pchan Rs=6.3m Rd=6.3m Rg=3 Vto=-0.991 Kp=72.9 lambda=0.167  Vtotc=2m Is=2.99µ N=1.96351 Rb=13.7m Eg=0.95 XTI=3 Cgs=2.11n Cgdmin=139p  Cgdmax=1.25n Cjo=0 tt=1n Tnom=25 mfg="JSCJ" Vds=-20  Ron=18m Qg=17.5n
+.model 2N7002KA VDMOS Rs=0.329 Rd=0.329 Rg=238 Vto=2.23 Kp=3.06 lambda=0.269  Vtotc=-2m Is=497n N=2.35891 Rb=43.7m Eg=1.18 XTI=4.12566 trb1=2.06m Cgs=59.7p Cgdmin=8.65p  Cgdmax=15.8p Cjo=8.75p tt=1n Tnom=25 mfg="JSCJ" Vds=60  Ron=0.73 Qg=610p
+.model CJ2302B VDMOS Rs=8.7m Rd=8.7m Rg=5.3 Vto=1.34 Kp=32.8 lambda=80.8m  Vtotc=-2m Is=44.7n N=1.73712 Rb=15.7m Eg=1.21 XTI=5.21546 trb1=3.53m Cgs=502p Cgdmin=168p Cgdmax=506p Cjo=0 tt=1n Tnom=25 mfg="JSCJ" Vds=20  Ron=29m Qg=6.42n
+.model CJ8810A VDMOS Rs=4.55m Rd=4.55m Rg=5.9 Vto=1.08 Kp=59 lambda=0.375  Vtotc=-2m Is=106n N=1.52712 Rb=12.3m Eg=0.91 XTI=3 Cgs=651p Cgdmin=176p  Cgdmax=780p Cjo=0 tt=1n Tnom=25 mfg="JSCJ" Vds=20  Ron=13m Qg=7.4n
+.model 2SK3018S VDMOS Rs=28.5m Rd=28.5m Rg=930 Vto=1.48 Kp=0.478 lambda=0.809  Vtotc=-2m Is=2.266737e-19 N=0.705353 Rb=0.187 Eg=1.15 XTI=3.50332 trb1=4.86m Cgs=157p Cgdmin=33.9p  Cgdmax=106p Cjo=0 tt=1n Tnom=25 mfg="JSCJ" Vds=30  Ron=0.19 Qg=1.5n
+.model CJ2301A VDMOS pchan Rs=17.4m Rd=52.3m Rg=37 Vto=-0.929 Kp=11 lambda=75.7m  Vtotc=2m Is=85.2µ N=3.16817 Rb=20.3m Eg=0.92 XTI=3 Cgs=560p Cgdmin=81.1p  Cgdmax=474p Cjo=0 tt=2.5n Tnom=25 mfg="JSCJ" Vds=-20  Ron=82m Qg=5.7n
+.model CJ2204 VDMOS pchan Rs=5.8m Rd=5.8m Rg=31 Vto=-0.636 Kp=4.22 lambda=0.146  Vtotc=2m Is=1.63n N=1.17518 Rb=53m Eg=0.9 XTI=3 Cgs=623p Cgdmin=21.7p  Cgdmax=704p Cjo=0 tt=1.67n Tnom=25 mfg="JSCJ" Vds=-20  Ron=29m Qg=6.9n
+.model CJ4459A VDMOS pchan Rs=14.4m Rd=14.4m Rg=14 Vto=-2.25 Kp=13.3 lambda=0.426  Vtotc=2m Is=160µ N=3.25872 Rb=13m Eg=0.9 XTI=2.28684 trb1=-4.41m Cgs=751p Cgdmin=79.1p  Cgdmax=289p Cjo=0 tt=1.6n Tnom=25 mfg="JSCJ" Vds=-30  Ron=37m Qg=11.4n
+.model CJ2309A VDMOS pchan Rs=52m Rd=52m Rg=17 Vto=-2.44 Kp=7.73 lambda=68.2m  Vtotc=2m Is=621p N=1.46748 Rb=30m Eg=1.11 XTI=2.65598 trb1=1.41m Cgs=693p Cgdmin=129p  Cgdmax=129p Cjo=0 tt=1n Tnom=25 mfg="JSCJ" Vds=-60  Ron=0.13 Qg=12n
+.model CJ3400 VDMOS Rs=11.3m Rd=11.3m Rg=3.6 Vto=1.31 Kp=50.1 lambda=95.2m  Vtotc=-2m Is=9.06p N=1.17324 Rb=24.5m Eg=1.21 XTI=1.30118 trb1=2.52m Cgs=725p Cgdmin=257p  Cgdmax=453p Cjo=0 tt=800p Tnom=25 mfg="JSCJ" Vds=30  Ron=25m Qg=9.5n
+.model BSS84K VDMOS pchan Rs=0.135 Rd=0.135 Rg=196 Vto=-1.5 Kp=72.6m lambda=15.1m  Vtotc=2m Is=2.62n N=1.84282 Rb=0.261 Eg=1.11 XTI=4.39589 trb1=2.41m Cgs=50.1p Cgdmin=9.1p  Cgdmax=13p Cjo=6.96p tt=1n Tnom=25 mfg="JSCJ" Vds=-50  Ron=2.7 Qg=830p
+.model 2N7002A VDMOS Rs=0.175 Rd=0.175 Rg=25.4 Vto=2 Kp=0.584 lambda=0.222  Vtotc=-2m Is=1.04n N=1.57026 Rb=56.6m Eg=0.95 XTI=5.93618 trb1=-1.95m Cgs=49.6p Cgdmin=8.25p  Cgdmax=20.5p Cjo=0 tt=2n Tnom=25 mfg="JSCJ" Vds=60  Ron=0.5 Qg=910p
+.model CJ3139KA VDMOS pchan Rs=99m Rd=99m Rg=499 Vto=-0.904 Kp=2.96 lambda=0.148  Vtotc=2m Is=1.14µ N=2.16848 Rb=0.248 Eg=0.8 XTI=3 Cgs=136p Cgdmin=5.03p  Cgdmax=40.7p Cjo=0 tt=2n Tnom=25 mfg="JSCJ" Vds=-20 Ron=0.33 Qg=830p
+.model CJ3134KA VDMOS Rs=35.8m Rd=35.8m Rg=445 Vto=0.563 Kp=2.43 lambda=0.266  Vtotc=-2m Is=72.9n N=1.7462 Rb=87.7m Eg=0.85 XTI=3 Cgs=143p Cgdmin=10.4p  Cgdmax=12.2p Cjo=13.8p tt=2n Tnom=25 mfg="JSCJ" Vds=20  Ron=0.11 Qg=790p
+.model CJ8820 VDMOS Rs=3.34m Rd=3.34m Rg=7.25K Vto=1.02 Kp=34.8 lambda=0.122  Vtotc=-2m Is=2.75n N=1.53011 Rb=9.37m Eg=0.95 XTI=3 Cgs=1.01n Cgdmin=157p  Cgdmax=181p Cjo=89.4p tt=2n Tnom=25 mfg="JSCJ" Vds=20  Ron=16.7m Qg=6.92n
+.model CJ8810 VDMOS Rs=5.81m Rd=5.81m Rg=6.76K Vto=0.785 Kp=28.2 lambda=91.4m  Vtotc=-2m Is=862n N=1.7287 Rb=92.8m Eg=0.7 XTI=3 Cgs=735p Cgdmin=269p  Cgdmax=0.874n Cjo=0 tt=1n Tnom=25 mfg="JSCJ" Vds=20  Ron=15.5m Qg=10.2n
+.model CJ502K VDMOS pchan Rs=0.825 Rd=0.825 Rg=194 Vto=-1.54 Kp=85.2m lambda=20.4m  Vtotc=2m Is=2.13n N=1.81219 Rb=0.284 Eg=1.11 XTI=4.25203 trb1=1.58m Cgs=58.5p Cgdmin=7.9p  Cgdmax=8.9p Cjo=13.1p tt=1n Tnom=25 mfg="JSCJ" Vds=-50  Ron=5.5 Qg=860p
+.model CJ2305A VDMOS Rs=14m Rd=14m Rg=10.6 Vto=1.2 Kp=28.8 lambda=66.4m  Vtotc=-2m Is=703n N=1.95282 Rb=42.6m Eg=0.78 XTI=3 Cgs=876p Cgdmin=85.9p  Cgdmax=1.01n Cjo=0 tt=1.6n Tnom=25 mfg="JSCJ" Vds=12  Ron=40m Qg=9.36n
+.model CJ3139K VDMOS pchan Rs=38.7m Rd=220.3m Rg=103 Vto=-8.83m Kp=0.569 lambda=0.132  Vtotc=2m Is=114µ N=3.625 Rb=0.196 Eg=0.77 XTI=3 Cgs=171p Cgdmin=22.1p Cgdmax=22.1p Cjo=8.9p tt=3n Tnom=25 mfg="JSCJ" Vds=-20 Ron=0.43 Qg=2.06n
+.model CJ3415 VDMOS pchan Rs=3.33m Rd=27.77m Rg=8.4 Vto=-0.548 Kp=12.3 lambda=0.184  Vtotc=2m Is=1.57n N=1.35667 Rb=48.9m Eg=0.8 XTI=3 Cgs=970p Cgdmin=141p  Cgdmax=754p Cjo=0 tt=2.5n Tnom=25 mfg="JSCJ" Vds=-20  Ron=37m Qg=9.47n
+.model CJ3407 VDMOS pchan Rs=10m Rd=35m Rg=34.8 Vto=-0.948 Kp=4.78 lambda=77.7m  Vtotc=2m Is=1.18p N=1.04143 Rb=38.6m Eg=0.9 XTI=3 Cgs=604p Cgdmin=77.3p  Cgdmax=504p Cjo=0 tt=2n Tnom=25 mfg="JSCJ" Vds=-30  Ron=50m Qg=12.5n
+.model CJ3401A VDMOS pchan Rs=17.4m Rd=33.4m Rg=10.3 Vto=-1.21 Kp=32.6 lambda=90.4m  Vtotc=2m Is=21.8n N=1.76176 Rb=0.103 Eg=1.21 XTI=4.08473 trb1=4.57m Cgs=1.04n Cgdmin=57.5p  Cgdmax=671p Cjo=0 tt=2n Tnom=25 mfg="JSCJ" Vds=-30  Ron=41m Qg=11.8n
+.model CJ3401 VDMOS pchan Rs=20m Rd=45m Rg=46 Vto=-1.23 Kp=11.2 lambda=0.169  Vtotc=2m Is=510p N=1.26159 Rb=33.3m Eg=0.8 XTI=3 Cgs=932p Cgdmin=73p  Cgdmax=565p Cjo=0 tt=2n Tnom=25 mfg="JSCJ" Vds=-30  Ron=50m Qg=10.4n
+.model CJ2333 VDMOS pchan Rs=3.85m Rd=3.85m Rg=10.9 Vto=-0.267 Kp=12.7 lambda=91.6m  Vtotc=2m Is=170n N=1.47111 Rb=0.107 Eg=0.85 XTI=3 Cgs=1.41n Cgdmin=310p  Cgdmax=1.34n Cjo=0 tt=2n Tnom=25 mfg="JSCJ" Vds=-12  Ron=22m Qg=14.9n
+.model CJ2321 VDMOS pchan Rs=6.12m Rd=40m Rg=34.1 Vto=-0.782 Kp=17.3 lambda=67.8m  Vtotc=2m Is=149µ N=3.10587 Rb=9.62m Eg=1.01 XTI=3 Cgs=0.62n Cgdmin=103p  Cgdmax=1.2n Cjo=0 tt=2.5n Tnom=25 mfg="JSCJ" Vds=-20  Ron=35m Qg=14.9n
+.model CJ2307 VDMOS pchan Rs=19.2m Rd=40m Rg=11 Vto=-1.75 Kp=4.72 lambda=0.154  Vtotc=2m Is=1.13n N=1.44203 Rb=28.9m Eg=1.11 XTI=5.14461 trb1=1.2m Cgs=370p Cgdmin=32.4p  Cgdmax=201p Cjo=0 tt=2.5n Tnom=25 mfg="JSCJ" Vds=-30  Ron=0.11 Qg=3.15n
+.model CJ2305 VDMOS pchan Rs=7.5m Rd=70m Rg=40.3 Vto=-0.769 Kp=10.2 lambda=0.148  Vtotc=2m Is=67.5µ N=2.82543 Rb=96.6m Eg=0.8 XTI=3 Cgs=930p Cgdmin=318p  Cgdmax=1.38n Cjo=0 tt=2n Tnom=25 mfg="JSCJ" Vds=-12  Ron=30m Qg=12.5n
+.model CJ2303 VDMOS pchan Rs=18.8m Rd=25m Rg=55.6 Vto=-1.84 Kp=3.13 lambda=0.227  Vtotc=2m Is=82.2p N=1.35083 Rb=57.2m Eg=1.11 XTI=3 Cgs=350p Cgdmin=24.8p  Cgdmax=150p Cjo=0 tt=2.5n Tnom=25 mfg="JSCJ" Vds=-30  Ron=75m Qg=5.4n
+.model CJ2301S VDMOS pchan Rs=37.4m Rd=37.4m Rg=52.7 Vto=-0.981 Kp=21.5 lambda=99.1m  Vtotc=2m Is=19.9n N=1.70678 Rb=18.2m Eg=0.9 XTI=3 Cgs=597p Cgdmin=31.3p  Cgdmax=290p Cjo=0 tt=2.5n Tnom=25 mfg="JSCJ" Vds=-20  Ron=90m Qg=4.68n
+.model CJ2301 VDMOS pchan Rs=27m Rd=35m Rg=64.7 Vto=-0.953 Kp=16.5 lambda=0.118  Vtotc=2m Is=19.2n N=1.70015 Rb=18.8m Eg=0.8 XTI=3 Cgs=754p Cgdmin=44.4p  Cgdmax=395p Cjo=0 tt=2.5n Tnom=25 mfg="JSCJ" Vds=-20  Ron=65m Qg=6.17n
+.model BSS84 VDMOS pchan Rs=1.45 Rd=2.45 Rg=47.6 Vto=-1.7 Kp=0.109 lambda=30.8m  Vtotc=2m Is=3.71n N=1.88145 Rb=0.259 Eg=1.17 XTI=4.45173 trb1=1.98m Cgs=62.4p Cgdmin=7.53p  Cgdmax=16.2p Cjo=14.8p tt=2n Tnom=25 mfg="JSCJ" Vds=-50  Ron=5.8 Qg=940p
+.model 2SK3018 VDMOS Rs=1.25 Rd=1.25 Rg=280 Vto=1.37 Kp=0.167 lambda=44.9m  Vtotc=-2m Is=1.05p N=1.18538 Rb=0.47 Eg=1.01 XTI=3 Cgs=53.7p Cgdmin=3.07p  Cgdmax=3.07p Cjo=23.9p tt=2n Tnom=25 mfg="JSCJ" Vds=30  Ron=5 Qg=600p
+.model 2N7002KL VDMOS Rs=1.35 Rd=1.7 Rg=9.3 Vto=2.06 Kp=0.854 lambda=0.156  Vtotc=-2m Is=713n N=2.7851 Rb=0.45 Eg=1.11 XTI=8.24207 trb1=555µ Cgs=34.7p Cgdmin=7.16p  Cgdmax=8.15p Cjo=62.8p tt=125n Tnom=25 mfg="JSCJ" Vds=60  Ron=3 Qg=630p
+.model BSS123 VDMOS Rs=0.95 Rd=3.95 Rg=12.4 Vto=1.87 Kp=3.17 lambda=0.128  Vtotc=-2m Is=7.3n N=1.86893 Rb=0.13 Eg=1.11 XTI=5.46162 trb1=-2.02m Cgs=65.5p Cgdmin=553f  Cgdmax=32.3p Cjo=0 tt=58.8n Tnom=25 mfg="JSCJ" Vds=100  Ron=3.8 Qg=980p
+.model CJ3434 VDMOS Rs=14.6m Rd=37m Rg=8.86K Vto=1.19 Kp=56.4 lambda=0.113  Vtotc=-2m Is=16.4n N=1.45119 Rb=0.125 Eg=0.85 XTI=3 Cgs=515p Cgdmin=79.9p  Cgdmax=770p Cjo=0 tt=4n Tnom=25 mfg="JSCJ" Vds=30  Ron=32.5m Qg=15n
+.model CJ3420 VDMOS Rs=8.55m Rd=4.55m Rg=5.7 Vto=0.828 Kp=24.2 lambda=0.108  Vtotc=-2m Is=552p N=1.33131 Rb=23.4m Eg=1.01 XTI=3 Cgs=522p Cgdmin=170p  Cgdmax=0.88n Cjo=0 tt=4.17n Tnom=25 mfg="JSCJ" Vds=20  Ron=19m Qg=8.58n
+.model CJ3406 VDMOS Rs=16m Rd=26m Rg=8.5 Vto=2.33 Kp=5.39 lambda=0.113  Vtotc=-2m Is=3.38n N=1.54432 Rb=77.7m Eg=1.17 XTI=0.431465 trb1=2.19m Cgs=214p Cgdmin=44.2p  Cgdmax=131p Cjo=6.21p tt=5n Tnom=25 mfg="JSCJ" Vds=30  Ron=40m Qg=3.9n
+.model CJ3404 VDMOS Rs=9.2m Rd=21.2m Rg=4.9 Vto=1.99 Kp=17.3 lambda=99.8m  Vtotc=-2m Is=6.39n N=1.5221 Rb=11.9m Eg=1.11 XTI=1.50541 trb1=1.13m Cgs=508p Cgdmin=50.5p  Cgdmax=339p Cjo=0 tt=5n Tnom=25 mfg="JSCJ" Vds=30  Ron=23m Qg=9.3n
+.model CJ3402 VDMOS Rs=13.2m Rd=26.2m Rg=4.2 Vto=1.06 Kp=29.6 lambda=28.6m  Vtotc=-2m Is=2.07n N=1.46821 Rb=74.7m Eg=1.2 XTI=2.36584 trb1=2.4m Cgs=550p Cgdmin=38.8p  Cgdmax=474p Cjo=0 tt=1.57n Tnom=25 mfg="JSCJ" Vds=30  Ron=33m Qg=5.5n
+.model CJ3400A VDMOS Rs=10.3m Rd=18.3m Rg=3.3 Vto=1.19 Kp=66.2 lambda=0.119  Vtotc=-2m Is=161p N=1.16423 Rb=29.2m Eg=0.95 XTI=3 Cgs=848p Cgdmin=64.2p  Cgdmax=0.97n Cjo=0 tt=2.66n Tnom=25 mfg="JSCJ" Vds=30  Ron=23m Qg=12.7n
+.model CJ3134K VDMOS Rs=0.108 Rd=0.108 Rg=93.6 Vto=0.438 Kp=2.4 lambda=51.9m  Vtotc=-2m Is=10.6µ N=2.63659 Rb=0.223 Eg=0.85 XTI=3 Cgs=124p Cgdmin=7.95p  Cgdmax=22.6p Cjo=0 tt=2n Tnom=25 mfg="JSCJ" Vds=20  Ron=0.27 Qg=740p
+.model CJ2324 VDMOS Rs=73.1m Rd=203.1m Rg=5.5 Vto=2.52 Kp=25.1 lambda=38.7m  Vtotc=-2m Is=1.18n N=1.45661 Rb=96.1m Eg=1.11 XTI=3.04531 trb1=-138µ Cgs=330p Cgdmin=12.8p  Cgdmax=225p Cjo=0 tt=4n Tnom=25 mfg="JSCJ" Vds=100  Ron=0.195 Qg=3.3n
+.model CJ2312 VDMOS Rs=6.75m Rd=106.75m Rg=5.1 Vto=0.838 Kp=16.5 lambda=36.7m  Vtotc=-2m Is=133n N=1.5333 Rb=0.117 Eg=1.01 XTI=3 Cgs=856p Cgdmin=150p  Cgdmax=522p Cjo=0 tt=3n Tnom=25 mfg="JSCJ" Vds=5  Ron=18m Qg=8n
+.model CJ2310 VDMOS Rs=34.9m Rd=74.9m Rg=4.6 Vto=1.56 Kp=27.2 lambda=0.117  Vtotc=-2m Is=20.8p N=1.19772 Rb=21.6m Eg=0.9 XTI=3 Cgs=502p Cgdmin=17.7p  Cgdmax=384p Cjo=0 tt=4n Tnom=25 mfg="JSCJ" Vds=3  Ron=82m Qg=4.9n
+.model CJ2306 VDMOS Rs=16.2m Rd=65.2m Rg=8.5 Vto=1.97 Kp=4.08 lambda=0.107  Vtotc=-2m Is=246n N=2.03606 Rb=83.1m Eg=1.11 XTI=1.06234 trb1=3.45m Cgs=231p Cgdmin=31.4p  Cgdmax=87p Cjo=57.4p tt=4n Tnom=25 mfg="JSCJ" Vds=3.16  Ron=38m Qg=3.6n
+.model CJ2304 VDMOS Rs=15.7m Rd=65.7m Rg=9.6 Vto=1.98 Kp=4.25 lambda=87.2m  Vtotc=-2m Is=119n N=1.92718 Rb=84.1m Eg=0.9 XTI=3 Cgs=223p Cgdmin=29.3p  Cgdmax=96p Cjo=19p tt=4n Tnom=25 mfg="JSCJ" Vds=30  Ron=37m Qg=3.67n
+.model CJ2302S VDMOS Rs=14.9m Rd=20.9m Rg=9.8 Vto=1.02 Kp=24.1 lambda=0.189  Vtotc=-2m Is=5.09µ N=2.73458 Rb=28.5m Eg=1.11 XTI=7.05522 trb1=1.94m Cgs=464p Cgdmin=19.8p  Cgdmax=205p Cjo=19.6p tt=4n Tnom=25 mfg="JSCJ" Vds=20  Ron=35m Qg=3.32n
+.model CJ2302 VDMOS Rs=14.9m Rd=20.9m Rg=8.3 Vto=1.02 Kp=24.1 lambda=0.189  Vtotc=-2m Is=5.09µ N=2.73458 Rb=28.5m Eg=1.11 XTI=7.05522 trb1=1.94m Cgs=467p Cgdmin=48.1p  Cgdmax=176p Cjo=28.6p tt=4n Tnom=25 mfg="JSCJ" Vds=20  Ron=35m Qg=3.47n
+.model BSS138 VDMOS Rs=0.374 Rd=0.374 Rg=80.8 Vto=1.1 Kp=0.762 lambda=49.9m  Vtotc=-2m Is=9.17n N=1.78817 Rb=0.254 Eg=0.9 XTI=3 Cgs=64.7p Cgdmin=9.68p  Cgdmax=11.8p Cjo=5.15p tt=4n Tnom=25 mfg="JSCJ" Vds=50  Ron=0.88 Qg=1.1n
+.model 2N7002K VDMOS Rs=0.468 Rd=0.468 Rg=169 Vto=1.88 Kp=0.605 lambda=22.3m  Vtotc=-2m Is=8.84n N=1.81957 Rb=0.157 Eg=0.95 XTI=3 Cgs=50.2p Cgdmin=7.05p  Cgdmax=7.15p Cjo=70.7p tt=4n Tnom=25 mfg="JSCJ" Vds=60  Ron=1.1 Qg=770p
+.model 2N7002 VDMOS Rs=0.383 Rd=0.483 Rg=92.2 Vto=2.17 Kp=0.481 lambda=23.1m  Vtotc=-2m Is=16.1n N=1.90967 Rb=0.106 Eg=0.9 XTI=3 Cgs=53.6p Cgdmin=8.27p  Cgdmax=14.9p Cjo=52.1p tt=4n Tnom=25 mfg="JSCJ" Vds=60  Ron=0.9 Qg=920p
+
+
+************************************************************SOT-223*************************************************************
+.model CJT03P10 VDMOS pchan Rs=32.5m Rd=97.5m Rg=16 Vto=-2.15 Kp=17.9 lambda=59.4m  Vtotc=2m Is=613p N=1.40978 Rb=17.9m Eg=1.11 XTI=0.388093 trb1=1.44m Cgs=1.39n Cgdmin=5.85p  Cgdmax=541p Cjo=0 tt=2n Tnom=25 mfg="JSCJ" Vds=-100  Ron=0.153 Qg=9.3n
+.model CJT04N15 VDMOS Rs=27.6m Rd=250.9m Rg=2 Vto=2.75 Kp=113 lambda=61.7m  Vtotc=-2m Is=1.04p N=1.03349 Rb=16.6m Eg=1.11 XTI=3.60577 trb1=2.9m Cgs=1.44n Cgdmin=46.3p  Cgdmax=1.36n Cjo=0 tt=1.67n Tnom=25 mfg="JSCJ" Vds=150  Ron=0.13 Qg=32.9n
+
+
+*********************************************************SOT-23-3L**************************************************************
+.model CJK3401 VDMOS pchan Rs=10.6m Rd=60.9m Rg=30.4 Vto=-1.1 Kp=8.3 lambda=0.127  Vtotc=2m Is=461p N=1.25971 Rb=39.9m Eg=1.01 XTI=3 Cgs=939p Cgdmin=66.9p  Cgdmax=674p Cjo=0 tt=1.67n Tnom=25 mfg="JSCJ" Vds=-30  Ron=50m Qg=10.6n
+.model CJK3407 VDMOS pchan Rs=10.6m Rd=31.9m Rg=8.5 Vto=-1.08 Kp=5.86 lambda=61.3m  Vtotc=2m Is=917f N=1.03217 Rb=33.3m Eg=0.9 XTI=3 Cgs=590p Cgdmin=71p Cgdmax=501p Cjo=0 tt=1.67n Tnom=25 mfg="JSCJ" Vds=-30  Ron=50m Qg=12.2n
+.model CJK2009 VDMOS pchan Rs=3.4m Rd=10.2m Rg=16.9 Vto=-1.21 Kp=25.9 lambda=0.418  Vtotc=2m Is=8.77n N=1.53423 Rb=6.45m Eg=1.11 XTI=2.76346 trb1=1.02m Cgs=2.56n Cgdmin=173p  Cgdmax=2.17n Cjo=0 tt=1.6n Tnom=25 mfg="JSCJ" Vds=-20  Ron=16m Qg=31.2n
+.model CJK3401A VDMOS pchan Rs=8.71m Rd=26.1m Rg=12 Vto=-1.21 Kp=26 lambda=73.1m  Vtotc=2m Is=14.1n N=1.65604 Rb=0.107 Eg=1.2 XTI=4.07799 trb1=3.22m Cgs=1.05n Cgdmin=69.7p  Cgdmax=690p Cjo=0 tt=1.67n Tnom=25 mfg="JSCJ" Vds=-30  Ron=41m Qg=11.9n
+.model CJK2333 VDMOS pchan Rs=4.68m Rd=14m Rg=29.7 Vto=-0.433 Kp=16.7 lambda=0.107  Vtotc=2m Is=258n N=1.52465 Rb=0.104 Eg=0.85 XTI=3 Cgs=1.47n Cgdmin=435p  Cgdmax=2.15n Cjo=0 tt=1.67n Tnom=25 mfg="JSCJ" Vds=-12  Ron=22m Qg=22n
+.model CJK3415 VDMOS pchan Rs=7.86m Rd=23.6m Rg=6.5 Vto=-0.693 Kp=21.2 lambda=0.108  Vtotc=2m Is=1.58n N=1.36596 Rb=36.9m Eg=0.85 XTI=3 Cgs=1.27n Cgdmin=139p  Cgdmax=0.82n Cjo=0 tt=1.67n Tnom=25 mfg="JSCJ" Vds=-20  Ron=37m Qg=10.9n
+.model CJK3401AH VDMOS pchan Rs=8.71m Rd=26.1m Rg=8.5 Vto=-1.2 Kp=28.5 lambda=36m  Vtotc=2m Is=3.36n N=1.52683 Rb=0.109 Eg=1.23 XTI=5.19602 trb1=3.13m Cgs=1.07n Cgdmin=92.5p  Cgdmax=557p Cjo=0 tt=1.67n Tnom=25 mfg="JSCJ" Vds=-30  Ron=41m Qg=11.2n
+.model CJK2305 VDMOS pchan Rs=7.5m Rd=70m Rg=40.3 Vto=-0.769 Kp=10.2 lambda=0.148  Vtotc=2m Is=67.5µ N=2.82543 Rb=96.6m Eg=0.8 XTI=3 Cgs=930p Cgdmin=318p  Cgdmax=1.38n Cjo=0 tt=2n Tnom=25 mfg="JSCJ" Vds=-12  Ron=30m Qg=12.5n
+.model CJK3400A VDMOS Rs=6.16m Rd=100.5m Rg=4.2 Vto=1.13 Kp=19.7 lambda=74.9m  Vtotc=-2m Is=2.86n N=1.50271 Rb=98m Eg=1.25 XTI=5.49793 trb1=4.81m Cgs=778p Cgdmin=82.2p  Cgdmax=0.89n Cjo=0 tt=1.67n Tnom=25 mfg="JSCJ" Vds=30  Ron=29m Qg=11.9n
+.model CJK3400AH VDMOS Rs=4.04m Rd=110.1m Rg=3.8 Vto=1.11 Kp=18.7 lambda=59.4m  Vtotc=-2m Is=6.28n N=1.56737 Rb=95.5m Eg=1.11 XTI=5.32094 trb1=5.31m Cgs=734p Cgdmin=127p  Cgdmax=0.83n Cjo=0 tt=1.67n Tnom=25 mfg="JSCJ" Vds=30  Ron=19m Qg=12.1n
+.model CJK8804 VDMOS Rs=2.08m Rd=50.25m Rg=7.49K Vto=0.828 Kp=13.4 lambda=46.1m  Vtotc=-2m Is=147p N=1.25069 Rb=28m Eg=1.11 XTI=9.42415 trb1=2.62m Cgs=853p Cgdmin=261p  Cgdmax=1.22n Cjo=0 tt=1.67n Tnom=25 mfg="JSCJ" Vds=20  Ron=9.8m Qg=12.4n
+.model CJK3400 VDMOS Rs=11.3m Rd=11.3m Rg=3.6 Vto=1.31 Kp=50.1 lambda=95.2m  Vtotc=-2m Is=9.06p N=1.17324 Rb=24.5m Eg=1.21 XTI=1.30118 trb1=2.52m Cgs=725p Cgdmin=257p  Cgdmax=453p Cjo=0 tt=800p Tnom=25 mfg="JSCJ" Vds=30  Ron=25m Qg=9.5n
+
+
+***********************************************************SOT-23-6L*************************************************************
+.model CJL8810A VDMOS Rs=5.4m Rd=5.4m Rg=3.6 Vto=1.17 Kp=92.5 lambda=0.339  Vtotc=-2m Is=3.68µ N=1.99642 Rb=9.06m Eg=1.01 XTI=3 Cgs=717p Cgdmin=121p  Cgdmax=620p Cjo=0 tt=800p Tnom=25 mfg="JSCJ" Vds=20  Ron=12m Qg=7.7n
+.model CJL3407 VDMOS pchan Rs=10.6m Rd=31.9m Rg=45.3 Vto=-1.06 Kp=5.54 lambda=75.6m  Vtotc=2m Is=1.3p N=1.04745 Rb=31.9m Eg=0.8 XTI=3 Cgs=596p Cgdmin=53.1p  Cgdmax=461p Cjo=0 tt=3n Tnom=25 mfg="JSCJ" Vds=-30  Ron=50m Qg=20n
+.model CJL2019 VDMOS Rs=4.14m Rd=40.4m Rg=5.9 Vto=0.522 Kp=14 lambda=34.7m  Vtotc=-2m Is=21.9n N=1.39934 Rb=74.2m Eg=1.01 XTI=3 Cgs=473p Cgdmin=71.6p  Cgdmax=501p Cjo=0 tt=1.5n Tnom=25 mfg="JSCJ" Vds=20  Ron=19.5m Qg=5.5n
+.model CJL3415 VDMOS pchan Rs=7.86m Rd=23.6m Rg=8.2 Vto=-0.675 Kp=20.3 lambda=0.114  Vtotc=2m Is=3.31n N=1.45015 Rb=38.2m Eg=0.9 XTI=3 Cgs=870p Cgdmin=147p  Cgdmax=0.85n Cjo=0 tt=1.67n Tnom=25 mfg="JSCJ" Vds=-20  Ron=37m Qg=9.8n
+.model CJL2301 VDMOS pchan Rs=12.3m Rd=37m Rg=12 Vto=-0.874 Kp=12.1 lambda=46.4m  Vtotc=2m Is=13.9n N=1.66396 Rb=19m Eg=1.01 XTI=3 Cgs=472p Cgdmin=80.8p  Cgdmax=505p Cjo=0 tt=1.67n Tnom=25 mfg="JSCJ" Vds=-20  Ron=58m Qg=3.5n
+.model CJL2013 VDMOS Rs=2.59m Rd=30.78m Rg=6.9 Vto=0.511 Kp=13.4 lambda=32.8m  Vtotc=-2m Is=6.1n N=1.30667 Rb=77.9m Eg=1.01 XTI=3 Cgs=465p Cgdmin=180p  Cgdmax=0.85n Cjo=0 tt=1.75n Tnom=25 mfg="JSCJ" Vds=20  Ron=12.2m Qg=8.1n
+.model CJL6602A_N VDMOS Rs=6.37m Rd=19.1m Rg=6 Vto=2.6 Kp=21.9 lambda=40.8m  Vtotc=-2m Is=21.6p N=1.23175 Rb=11.8m Eg=1.2 XTI=4.02083 trb1=2.81m Cgs=388p Cgdmin=92.9p  Cgdmax=176p Cjo=0 tt=1.5n Tnom=25 mfg="JSCJ" Vds=30  Ron=30m Qg=4.3n
+.model CJL6602A_P VDMOS pchan Rs=13m Rd=45.9m Rg=10 Vto=-2.02 Kp=10.7 lambda=0  Vtotc=2m Is=3.12n N=1.6157 Rb=17.4m Eg=1.2 XTI=3.8455 trb1=1.98m Cgs=394p Cgdmin=89p  Cgdmax=191p Cjo=0 tt=1.5n Tnom=25 mfg="JSCJ" Vds=-30  Ron=61m Qg=4.5n
+.model CJL2623 VDMOS pchan Rs=15.9m Rd=47.8m Rg=12.6 Vto=-1.78 Kp=3.51 lambda=0.117  Vtotc=2m Is=176p N=1.39616 Rb=51.7m Eg=1.07 XTI=3 Cgs=382p Cgdmin=42.8p  Cgdmax=230p Cjo=0 tt=1.5n Tnom=25 mfg="JSCJ" Vds=-30  Ron=75m Qg=3.9n
+.model CJL2016 VDMOS Rs=15.9m Rd=35.8m Rg=7 Vto=0.644 Kp=22.8 lambda=44.4m  Vtotc=-2m Is=23.7n N=1.41665 Rb=72.9m Eg=1.01 XTI=3 Cgs=357p Cgdmin=113p  Cgdmax=445p Cjo=0 tt=1.5n Tnom=25 mfg="JSCJ" Vds=20  Ron=75m Qg=5n
+.model CJL1216 VDMOS pchan Rs=7.5m Rd=70m Rg=40.3 Vto=-0.769 Kp=10.2 lambda=0.148  Vtotc=2m Is=67.5µ N=2.82543 Rb=96.6m Eg=0.8 XTI=3 Cgs=930p Cgdmin=318p  Cgdmax=1.38n Cjo=0 tt=2n Tnom=25 mfg="JSCJ" Vds=-12  Ron=30m Qg=12.5n
+.model CJL8820 VDMOS Rs=3.34m Rd=3.34m Rg=7.25K Vto=1.02 Kp=34.8 lambda=0.122  Vtotc=-2m Is=2.75n N=1.53011 Rb=9.37m Eg=0.95 XTI=3 Cgs=1.01n Cgdmin=157p  Cgdmax=181p Cjo=89.4p tt=2n Tnom=25 mfg="JSCJ" Vds=20  Ron=16.7m Qg=6.92n
+.model CJL2322 VDMOS Rs=15.9m Rd=35.8m Rg=7 Vto=0.644 Kp=22.8 lambda=44.4m  Vtotc=-2m Is=23.7n N=1.41665 Rb=72.9m Eg=1.01 XTI=3 Cgs=357p Cgdmin=113p  Cgdmax=445p Cjo=0 tt=1.5n Tnom=25 mfg="JSCJ" Vds=20  Ron=75m Qg=5n
+.model CJL8810 VDMOS Rs=5.81m Rd=5.81m Rg=6.76K Vto=0.785 Kp=28.2 lambda=91.4m  Vtotc=-2m Is=862n N=1.7287 Rb=92.8m Eg=0.7 XTI=3 Cgs=735p Cgdmin=269p  Cgdmax=0.874n Cjo=0 tt=1n Tnom=25 mfg="JSCJ" Vds=20  Ron=15.5m Qg=10.2n
+.model CJL2311_N VDMOS Rs=15.9m Rd=35.8m Rg=7 Vto=0.644 Kp=22.8 lambda=44.4m  Vtotc=-2m Is=23.7n N=1.41665 Rb=72.9m Eg=1.01 XTI=3 Cgs=357p Cgdmin=113p  Cgdmax=445p Cjo=0 tt=1.5n Tnom=25 mfg="JSCJ" Vds=20  Ron=75m Qg=5n
+.model CJL2311_P VDMOS pchan Rs=17.4m Rd=52.3m Rg=11.7 Vto=-0.891 Kp=14.4 lambda=71.1m  Vtotc=2m Is=82.2n N=1.88159 Rb=0.103 Eg=0.85 XTI=3 Cgs=379p Cgdmin=99.7p  Cgdmax=538p Cjo=0 tt=2.67n Tnom=25 mfg="JSCJ" Vds=-20  Ron=82m Qg=5.2n
+
+
+**********************************************************SOT-323******************************************************************
+.model CJ3134KWA VDMOS Rs=40m Rd=40m Rg=450 Vto=0.913 Kp=8.11 lambda=0.381  Vtotc=-2m Is=49.7µ N=2.99804 Rb=56.3m Eg=0.95 XTI=3 Cgs=141p Cgdmin=12.5p  Cgdmax=24.3p Cjo=37.7p tt=1n Tnom=25 mfg="JSCJ" Vds=20  Ron=0.111 Qg=830p
+.model CJ3139KWA VDMOS pchan Rs=93.6m Rd=93.6m Rg=469 Vto=-0.935 Kp=3.06 lambda=62.4m  Vtotc=2m Is=1.8m N=5.97062 Rb=100p Eg=1.11 XTI=3 Cgs=143p Cgdmin=3.42p  Cgdmax=52.3p Cjo=8.69p tt=1n Tnom=25 mfg="JSCJ" Vds=-20  Ron=0.312 Qg=920p
+.model 2SK3018S VDMOS pchan Rs=47.5m Rd=47.5m Rg=1.02K Vto=-2.18 Kp=2.08 lambda=0.215  Vtotc=2m Is=1.571515e-17 N=0.751174 Rb=0.158 Eg=1.11 XTI=1.85042 trb1=4.51m Cgs=148p Cgdmin=18.1p  Cgdmax=109p Cjo=0 tt=1n Tnom=25 mfg="JSCJ" Vds=-30  Ron=0.19 Qg=1.5n
+.model CJ502KW VDMOS pchan Rs=1.17 Rd=6.51 Rg=198 Vto=-2.12 Kp=0.292 lambda=0  Vtotc=2m Is=2.78n N=1.83736 Rb=0.255 Eg=1.11 XTI=3.33348 trb1=1.48m Cgs=39.1p Cgdmin=2.13p  Cgdmax=2.23p Cjo=27.4p tt=4n Tnom=25 mfg="JSCJ" Vds=-50  Ron=5.5 Qg=430p
+.model CJ3139KW VDMOS pchan Rs=91.4m Rd=0.374 Rg=110 Vto=-0.282 Kp=1.15 lambda=41.7m  Vtotc=2m Is=137µ N=3.76915 Rb=0.168 Eg=0.85 XTI=3 Cgs=135p Cgdmin=7.08p  Cgdmax=58.4p Cjo=0 tt=3n Tnom=25 mfg="JSCJ" Vds=-20  Ron=0.43 Qg=1.24n
+.model CJ2101 VDMOS pchan Rs=17.4m Rd=52.3m Rg=11.7 Vto=-0.891 Kp=14.4 lambda=71.1m  Vtotc=2m Is=82.2n N=1.88159 Rb=0.103 Eg=0.85 XTI=3 Cgs=379p Cgdmin=99.7p  Cgdmax=538p Cjo=0 tt=2.67n Tnom=25 mfg="JSCJ" Vds=-20  Ron=82m Qg=5.2n
+.model CJW1012 VDMOS Rs=53.1m Rd=0.239 Rg=180 Vto=1.04 Kp=2.75 lambda=20.2m  Vtotc=-2m Is=143f N=1.07497 Rb=0.236 Eg=0.9 XTI=3 Cgs=126p Cgdmin=9.1p  Cgdmax=9.5p Cjo=37.5p tt=6.67n Tnom=25 mfg="JSCJ" Vds=20  Ron=0.25 Qg=680p
+.model 2N7002KLW VDMOS Rs=0.319 Rd=1.356 Rg=50 Vto=1.91 Kp=0.386 lambda=45m  Vtotc=-2m Is=30.4n N=2.18975 Rb=0.468 Eg=1.11 XTI=10.4495 trb1=986µ Cgs=30.5p Cgdmin=7.42p  Cgdmax=7.82p Cjo=22.1p tt=125n Tnom=25 mfg="JSCJ" Vds=60  Ron=1.5 Qg=600p
+.model CJ2102A VDMOS Rs=7.01m Rd=27m Rg=7.9 Vto=0.18 Kp=1.74 lambda=0.362  Vtotc=-2m Is=34.6n N=1.63873 Rb=18.7m Eg=1.01 XTI=3 Cgs=381p Cgdmin=55.5p  Cgdmax=274p Cjo=0 tt=2.5n Tnom=25 mfg="JSCJ" Vds=20  Ron=33m Qg=3.5n
+.model CJ3144KW VDMOS Rs=68m Rd=0.204 Rg=28 Vto=0.763 Kp=1.51 lambda=68m  Vtotc=-2m Is=6.13n N=1.63258 Rb=0.104 Eg=1.11 XTI=3 Cgs=114p Cgdmin=5.29p  Cgdmax=18.7p Cjo=21.3p tt=16.7n Tnom=25 mfg="JSCJ" Vds=30  Ron=0.32 Qg=660p
+.model CJ3134KW VDMOS Rs=55.3m Rd=0.166 Rg=97 Vto=0.431 Kp=2.08 lambda=35.1m  Vtotc=-2m Is=8.91µ N=2.60055 Rb=0.214 Eg=0.95 XTI=3 Cgs=137p Cgdmin=16p  Cgdmax=16.1p Cjo=43.9p tt=10n Tnom=25 mfg="JSCJ" Vds=20  Ron=0.26 Qg=1.04n
+.model BSS138W VDMOS Rs=0.187 Rd=0.761 Rg=82 Vto=1.34 Kp=2.42 lambda=76.9m  Vtotc=-2m Is=8.43n N=1.79032 Rb=0.231 Eg=0.9 XTI=3 Cgs=62.6p Cgdmin=2.52p  Cgdmax=2.52p Cjo=27.1p tt=10n Tnom=25 mfg="JSCJ" Vds=50  Ron=0.88 Qg=1.64n
+.model 2SK3018 VDMOS Rs=1.06 Rd=3.19 Rg=284 Vto=1.39 Kp=0.172 lambda=24.6m  Vtotc=-2m Is=182f N=1.10664 Rb=0.47 Eg=1.01 XTI=3 Cgs=49.3p Cgdmin=4.2p  Cgdmax=4.2p Cjo=27.8p tt=12n Tnom=25 mfg="JSCJ" Vds=30  Ron=5 Qg=570p
+.model 2SK1658 VDMOS Rs=1.06 Rd=3.19 Rg=283 Vto=1.36 Kp=0.149 lambda=55.8m  Vtotc=-2m Is=51.2f N=1.05178 Rb=0.436 Eg=0.9 XTI=3 Cgs=55.5p Cgdmin=3.75p  Cgdmax=6.5p Cjo=25.1p tt=12n Tnom=25 mfg="JSCJ" Vds=30  Ron=5 Qg=320p
+.model 2N7002W VDMOS Rs=0.191 Rd=0.974 Rg=71 Vto=2.15 Kp=0.399 lambda=26m  Vtotc=-2m Is=32n N=2.01115 Rb=0.103 Eg=1.01 XTI=3 Cgs=58.5p Cgdmin=7.65p  Cgdmax=8.2p Cjo=23.8p tt=20n Tnom=25 mfg="JSCJ" Vds=60  Ron=0.9 Qg=920p
+.model 2N7002KW VDMOS Rs=0.234 Rd=0.701 Rg=162 Vto=1.78 Kp=0.447 lambda=13.1m  Vtotc=-2m Is=7.75n N=1.8064 Rb=0.149 Eg=1.01 XTI=3 Cgs=48.1p Cgdmin=5.56p  Cgdmax=5.76p Cjo=34p tt=100n Tnom=25 mfg="JSCJ" Vds=60  Ron=1.1 Qg=680p
+
+
+******************************************************SOT-363*********************************************************************
+.model UM6K1N VDMOS Rs=1.06 Rd=3.19 Rg=284 Vto=1.39 Kp=0.172 lambda=24.6m  Vtotc=-2m Is=182f N=1.10664 Rb=0.47 Eg=1.01 XTI=3 Cgs=49.3p Cgdmin=4.2p  Cgdmax=4.2p Cjo=27.8p tt=12n Tnom=25 mfg="JSCJ" Vds=30  Ron=5 Qg=570p
+.model CJ7252KDW_P VDMOS pchan Rs=0.825 Rd=0.825 Rg=194 Vto=-1.54 Kp=85.2m lambda=20.4m  Vtotc=2m Is=2.13n N=1.81219 Rb=0.284 Eg=1.11 XTI=4.25203 trb1=1.58m Cgs=58.5p Cgdmin=7.9p  Cgdmax=8.9p Cjo=13.1p tt=1n Tnom=25 mfg="JSCJ" Vds=-50  Ron=5.5 Qg=860p
+.model CJ7252KDW_N VDMOS Rs=0.468 Rd=0.468 Rg=169 Vto=1.88 Kp=0.605 lambda=22.3m  Vtotc=-2m Is=8.84n N=1.81957 Rb=0.157 Eg=0.95 XTI=3 Cgs=50.2p Cgdmin=7.05p  Cgdmax=7.15p Cjo=70.7p tt=4n Tnom=25 mfg="JSCJ" Vds=60  Ron=1.1 Qg=770p
+.model CJ3439KDW_N VDMOS Rs=55.3m Rd=0.166 Rg=97 Vto=0.431 Kp=2.08 lambda=35.1m  Vtotc=-2m Is=8.91µ N=2.60055 Rb=0.214 Eg=0.95 XTI=3 Cgs=137p Cgdmin=16p  Cgdmax=16.1p Cjo=43.9p tt=10n Tnom=25 mfg="JSCJ" Vds=20  Ron=0.26 Qg=1.04n
+.model CJ3439KDW_P VDMOS pchan Rs=38.7m Rd=220.3m Rg=103 Vto=-8.83m Kp=0.569 lambda=0.132  Vtotc=2m Is=114µ N=3.625 Rb=0.196 Eg=0.77 XTI=3 Cgs=171p Cgdmin=22.1p Cgdmax=22.1p Cjo=8.9p tt=3n Tnom=25 mfg="JSCJ" Vds=-20 Ron=0.43 Qg=2.06n
+.model CJ3139KDW VDMOS pchan Rs=38.7m Rd=220.3m Rg=103 Vto=-8.83m Kp=0.569 lambda=0.132  Vtotc=2m Is=114µ N=3.625 Rb=0.196 Eg=0.77 XTI=3 Cgs=171p Cgdmin=22.1p Cgdmax=22.1p Cjo=8.9p tt=3n Tnom=25 mfg="JSCJ" Vds=-20 Ron=0.43 Qg=2.06n
+.model CJ3134KDW VDMOS Rs=55.3m Rd=0.166 Rg=97 Vto=0.431 Kp=2.08 lambda=35.1m  Vtotc=-2m Is=8.91µ N=2.60055 Rb=0.214 Eg=0.95 XTI=3 Cgs=137p Cgdmin=16p  Cgdmax=16.1p Cjo=43.9p tt=10n Tnom=25 mfg="JSCJ" Vds=20  Ron=0.26 Qg=1.04n
+.model 2N7002KDW VDMOS Rs=0.468 Rd=0.468 Rg=169 Vto=1.88 Kp=0.605 lambda=22.3m  Vtotc=-2m Is=8.84n N=1.81957 Rb=0.157 Eg=0.95 XTI=3 Cgs=50.2p Cgdmin=7.05p  Cgdmax=7.15p Cjo=70.7p tt=4n Tnom=25 mfg="JSCJ" Vds=60  Ron=1.1 Qg=770p
+.model 2N7002DW VDMOS Rs=0.383 Rd=0.483 Rg=92.2 Vto=2.17 Kp=0.481 lambda=23.1m  Vtotc=-2m Is=16.1n N=1.90967 Rb=0.106 Eg=0.9 XTI=3 Cgs=53.6p Cgdmin=8.27p  Cgdmax=14.9p Cjo=52.1p tt=4n Tnom=25 mfg="JSCJ" Vds=60  Ron=0.9 Qg=920p
+
+
+*****************************************************SOT-523***********************************************************************
+.model CJE3134KA VDMOS Rs=37.8m Rd=37.8m Rg=451 Vto=0.949 Kp=9.06 lambda=0.448  Vtotc=-2m Is=10.1µ N=2.54088 Rb=68.4m Eg=1.01 XTI=3 Cgs=142p Cgdmin=13.3p  Cgdmax=20.8p Cjo=41.2p tt=1n Tnom=25 mfg="JSCJ" Vds=20  Ron=0.108 Qg=830p
+.model CJE3139KA VDMOS pchan Rs=93.6m Rd=93.6m Rg=464 Vto=-0.944 Kp=2.94 lambda=82m  Vtotc=2m Is=1.29m N=5.66289 Rb=100p Eg=1.05 XTI=3 Cgs=146p Cgdmin=4.28p  Cgdmax=48.7p Cjo=10.3p tt=1n Tnom=25 mfg="JSCJ" Vds=-20  Ron=0.312 Qg=920p
+.model 2SK3019S VDMOS Rs=9.5m Rd=9.5m Rg=1.02K Vto=1.36 Kp=0.395 lambda=0.474  Vtotc=-2m Is=1.097869e-17 N=0.749317 Rb=0.145 Eg=1.11 XTI=1.84173 trb1=2.9m Cgs=51.6p Cgdmin=20.5p  Cgdmax=55.9p Cjo=0 tt=1n Tnom=25 mfg="JSCJ" Vds=30  Ron=0.19 Qg=650p
+.model CJE3134K VDMOS Rs=55.3m Rd=0.166 Rg=97 Vto=0.431 Kp=2.08 lambda=35.1m  Vtotc=-2m Is=8.91µ N=2.60055 Rb=0.214 Eg=0.95 XTI=3 Cgs=137p Cgdmin=16p  Cgdmax=16.1p Cjo=43.9p tt=10n Tnom=25 mfg="JSCJ" Vds=20  Ron=0.26 Qg=1.04n
+.model CJ1012 VDMOS Rs=55.3m Rd=0.166 Rg=97 Vto=0.431 Kp=2.08 lambda=35.1m  Vtotc=-2m Is=8.91µ N=2.60055 Rb=0.214 Eg=0.95 XTI=3 Cgs=137p Cgdmin=16p  Cgdmax=16.1p Cjo=43.9p tt=10n Tnom=25 mfg="JSCJ" Vds=20  Ron=0.26 Qg=1.04n
+.model 2N7002T VDMOS Rs=0.383 Rd=0.483 Rg=92.2 Vto=2.17 Kp=0.481 lambda=23.1m  Vtotc=-2m Is=16.1n N=1.90967 Rb=0.106 Eg=0.9 XTI=3 Cgs=53.6p Cgdmin=8.27p  Cgdmax=14.9p Cjo=52.1p tt=4n Tnom=25 mfg="JSCJ" Vds=60  Ron=0.9 Qg=920p
+.model 2SK3019 VDMOS Rs=1.25 Rd=1.25 Rg=280 Vto=1.37 Kp=0.167 lambda=44.9m  Vtotc=-2m Is=1.05p N=1.18538 Rb=0.47 Eg=1.01 XTI=3 Cgs=53.7p Cgdmin=3.07p  Cgdmax=3.07p Cjo=23.9p tt=2n Tnom=25 mfg="JSCJ" Vds=30  Ron=5 Qg=600p
+.model CJE3139K VDMOS pchan Rs=91.4m Rd=0.374 Rg=110 Vto=-0.282 Kp=1.15 lambda=41.7m  Vtotc=2m Is=137µ N=3.76915 Rb=0.168 Eg=0.85 XTI=3 Cgs=135p Cgdmin=7.08p  Cgdmax=58.4p Cjo=0 tt=3n Tnom=25 mfg="JSCJ" Vds=-20  Ron=0.43 Qg=1.24n
+.model CJ4153 VDMOS Rs=63.8m Rd=0.191 Rg=260 Vto=1.03 Kp=2.6 lambda=85.6m  Vtotc=-2m Is=35.3f N=1.00939 Rb=0.301 Eg=1.2 XTI=12.4884 trb1=7.06m Cgs=113p Cgdmin=3.78p  Cgdmax=12.9p Cjo=34.1p tt=8n Tnom=25 mfg="JSCJ" Vds=20  Ron=0.3 Qg=600p
+.model 2SK3019A VDMOS Rs=0.187 Rd=0.561 Rg=194 Vto=1.01 Kp=0.603 lambda=97.3m  Vtotc=-2m Is=2.87p N=1.29394 Rb=0.234 Eg=1.11 XTI=9.26391 trb1=7.61m Cgs=61.7p Cgdmin=2.47p  Cgdmax=2.57p Cjo=37.1p tt=10n Tnom=25 mfg="JSCJ" Vds=30  Ron=0.88 Qg=630p
+
+
+*****************************************************SOT-563*********************************************************************
+.model 2N7002V VDMOS Rs=0.383 Rd=0.483 Rg=92.2 Vto=2.17 Kp=0.481 lambda=23.1m  Vtotc=-2m Is=16.1n N=1.90967 Rb=0.106 Eg=0.9 XTI=3 Cgs=53.6p Cgdmin=8.27p  Cgdmax=14.9p Cjo=52.1p tt=4n Tnom=25 mfg="JSCJ" Vds=60  Ron=0.9 Qg=920p
+.model CJX3139K VDMOS pchan Rs=91.4m Rd=0.374 Rg=110 Vto=-0.282 Kp=1.15 lambda=41.7m  Vtotc=2m Is=137µ N=3.76915 Rb=0.168 Eg=0.85 XTI=3 Cgs=135p Cgdmin=7.08p  Cgdmax=58.4p Cjo=0 tt=3n Tnom=25 mfg="JSCJ" Vds=-20  Ron=0.43 Qg=1.24n
+.model CJX3134K VDMOS Rs=55.3m Rd=0.166 Rg=97 Vto=0.431 Kp=2.08 lambda=35.1m  Vtotc=-2m Is=8.91µ N=2.60055 Rb=0.214 Eg=0.95 XTI=3 Cgs=137p Cgdmin=16p  Cgdmax=16.1p Cjo=43.9p tt=10n Tnom=25 mfg="JSCJ" Vds=20  Ron=0.26 Qg=1.04n
+.model CJX3439K VDMOS Rs=55.3m Rd=0.166 Rg=97 Vto=0.431 Kp=2.08 lambda=35.1m  Vtotc=-2m Is=8.91µ N=2.60055 Rb=0.214 Eg=0.95 XTI=3 Cgs=137p Cgdmin=16p  Cgdmax=16.1p Cjo=43.9p tt=10n Tnom=25 mfg="JSCJ" Vds=20  Ron=0.26 Qg=1.04n
+
+
+*****************************************************SOT-723*********************************************************************
+.model CJ3139KB VDMOS pchan Rs=49.2m Rd=49.2m Rg=1.15K Vto=-0.777 Kp=4.67 lambda=0.113  Vtotc=2m Is=1.68m N=5.10069 Rb=100p Eg=1.01 XTI=3 Cgs=143p Cgdmin=29.3p  Cgdmax=43p Cjo=9.04p tt=1n Tnom=25 mfg="JSCJ" Vds=-20  Ron=0.164 Qg=950p
+.model CJ3134KA VDMOS Rs=28.2m Rd=28.2m Rg=821 Vto=0.897 Kp=8.91 lambda=0.421  Vtotc=-2m Is=50.9µ N=3.02145 Rb=33.7m Eg=0.95 XTI=3 Cgs=144p Cgdmin=12.7p  Cgdmax=20.2p Cjo=41.8p tt=1n Tnom=25 mfg="JSCJ" Vds=20  Ron=83m Qg=830p
+.model CJ3134K VDMOS Rs=55.3m Rd=0.166 Rg=97 Vto=0.431 Kp=2.08 lambda=35.1m  Vtotc=-2m Is=8.91µ N=2.60055 Rb=0.214 Eg=0.95 XTI=3 Cgs=137p Cgdmin=16p  Cgdmax=16.1p Cjo=43.9p tt=10n Tnom=25 mfg="JSCJ" Vds=20  Ron=0.26 Qg=1.04n
+.model 2SK3541 VDMOS Rs=1.25 Rd=1.25 Rg=280 Vto=1.37 Kp=0.167 lambda=44.9m  Vtotc=-2m Is=1.05p N=1.18538 Rb=0.47 Eg=1.01 XTI=3 Cgs=53.7p Cgdmin=3.07p  Cgdmax=3.07p Cjo=23.9p tt=2n Tnom=25 mfg="JSCJ" Vds=30  Ron=5 Qg=600p
+.model CJ3139K VDMOS pchan Rs=38.7m Rd=220.3m Rg=103 Vto=-8.83m Kp=0.569 lambda=0.132  Vtotc=2m Is=114µ N=3.625 Rb=0.196 Eg=0.77 XTI=3 Cgs=171p Cgdmin=22.1p Cgdmax=22.1p Cjo=8.9p tt=3n Tnom=25 mfg="JSCJ" Vds=-20 Ron=0.43 Qg=2.06n
+.model CJ3134KT VDMOS Rs=0.108 Rd=0.108 Rg=93.6 Vto=0.438 Kp=2.4 lambda=51.9m  Vtotc=-2m Is=10.6µ N=2.63659 Rb=0.223 Eg=0.85 XTI=3 Cgs=124p Cgdmin=7.95p  Cgdmax=22.6p Cjo=0 tt=2n Tnom=25 mfg="JSCJ" Vds=20  Ron=0.27 Qg=740p
+
+
+****************************************************SOT-89-3L*********************************************************************
+.model CJA03N06 VDMOS Rs=10.8m Rd=25.3m Rg=4.6 Vto=2.1 Kp=25.1 lambda=0.439  Vtotc=-2m Is=31.1n N=1.59298 Rb=10.5m Eg=1.07 XTI=2.83741 trb1=-1.88m Cgs=858p Cgdmin=75.5p  Cgdmax=682p Cjo=0 tt=1n Tnom=25 mfg="JSCJ" Vds=60  Ron=38m Qg=10n
+.model CJA10P06MX VDMOS pchan Rs=13.9m Rd=32.5m Rg=4.6 Vto=-2.23 Kp=14.9 lambda=0.112  Vtotc=2m Is=117n N=1.90471 Rb=9.13m Eg=1.11 XTI=2.32973 trb1=-1.85m Cgs=560p Cgdmin=27.4p  Cgdmax=175p Cjo=175p tt=1n Tnom=25 mfg="JSCJ" Vds=-60  Ron=58m Qg=10n
+.model CJA05N06 VDMOS Rs=15.3m Rd=100.9m Rg=4.3 Vto=1.48 Kp=15.7 lambda=80.2m  Vtotc=-2m Is=16.2p N=1.18668 Rb=19.9m Eg=0.9 XTI=3 Cgs=486p Cgdmin=18.9p  Cgdmax=306p Cjo=0 tt=3.33n Tnom=25 mfg="JSCJ" Vds=60  Ron=72m Qg=4.5n
+.model CJA01N65MX VDMOS Rs=5.52 Rd=26.6 Rg=50 Vto=1.2 Kp=11 lambda=0.105  Vtotc=-2m Is=3µ N=2.74576 Rb=100p Eg=1.11 XTI=3.09865 Cgs=322p Cgdmin=5.26p  Cgdmax=70p Cjo=0 tt=6n Tnom=25 mfg="JSCJ" Vds=650  Ron=26 Qg=4.8n
+.model CJA9451 VDMOS pchan Rs=12.3m Rd=37m Rg=64.3 Vto=-0.883 Kp=11.9 lambda=63.6m  Vtotc=2m Is=14.4n N=1.66345 Rb=19.6m Eg=0.9 XTI=3 Cgs=776p Cgdmin=67.5p  Cgdmax=364p Cjo=0 tt=2.5n Tnom=25 mfg="JSCJ" Vds=-20  Ron=58m Qg=6.6n
+.model CJA9452 VDMOS Rs=3.83m Rd=80.5m Rg=8.1 Vto=0.925 Kp=15.9 lambda=36.6m  Vtotc=-2m Is=202p N=1.11107 Rb=61m Eg=0.8 XTI=3 Cgs=442p Cgdmin=37.1p  Cgdmax=185p Cjo=0 tt=2.5n Tnom=25 mfg="JSCJ" Vds=20  Ron=18m Qg=6.8n
+.model CJA03N10S VDMOS Rs=24m Rd=112m Rg=3.1 Vto=2.28 Kp=34.8 lambda=35.6m  Vtotc=-2m Is=2.19p N=1.09145 Rb=16.5m Eg=0.9 XTI=3 Cgs=950p Cgdmin=66p  Cgdmax=1.15n Cjo=0 tt=2.5n Tnom=25 mfg="JSCJ" Vds=100  Ron=0.113 Qg=24.6n
+
+
+****************************************************TO-220-3L-C*******************************************************************
+.model CJP50P06S VDMOS pchan Rs=5.31m Rd=15.9m Rg=5.1 Vto=-2.57 Kp=36 lambda=48.4m  Vtotc=2m Is=26.9n N=1.6657 Rb=3.52m Eg=1.11 XTI=3.51442 trb1=467µ Cgs=2.64n Cgdmin=185p  Cgdmax=2.1n Cjo=0 tt=2.5n Tnom=25 mfg="JSCJ" Vds=-60  Ron=25m Qg=54.6n
+
+
+****************************************************TO-252-2L**********************************************************************
+.model CJU5R0N03MJ VDMOS Rs=900µ Rd=900µ Rg=7 Vto=2.31 Kp=55.1 lambda=0.186  Vtotc=-2m Is=4.14n N=1.4414 Rb=1.12m Eg=1.11 XTI=3 Cgs=1.38n Cgdmin=217p  Cgdmax=1.72n Cjo=0 tt=353p Tnom=25 mfg="JSCJ" Vds=30  Ron=4m Qg=36.1n
+.model CJU110P10MJ VDMOS pchan Rs=19m Rd=57m Rg=6 Vto=-2.41 Kp=241 lambda=84.2m  Vtotc=2m Is=21.5µ N=2.68504 Rb=100p Eg=1.11 XTI=3 Cgs=3.07n Cgdmin=31.4p  Cgdmax=3.78n Cjo=0 tt=7.7n Tnom=25 mfg="JSCJ" Vds=-100  Ron=80m Qg=70n
+.model CJU150P06MJ VDMOS pchan Rs=50.1m Rd=50.1m Rg=13 Vto=-2.29 Kp=57.9 lambda=0.617  Vtotc=2m Is=879n N=2.17528 Rb=3.16m Eg=0.92 XTI=2.35066 trb1=-7.01m Cgs=890p Cgdmin=15p  Cgdmax=840p Cjo=0 tt=2.68n Tnom=25 mfg="JSCJ" Vds=-60  Ron=0.109 Qg=18.1n
+.model CJU80N03 VDMOS Rs=1.05m Rd=1.05m Rg=2.4 Vto=2.14 Kp=52.7 lambda=64.9m  Vtotc=-2m Is=8.01n N=1.46946 Rb=2.21m Eg=1.11 XTI=2.96896 trb1=1.98m Cgs=1.98n Cgdmin=359p  Cgdmax=2.13n Cjo=0 tt=350p Tnom=25 mfg="JSCJ" Vds=30  Ron=4.2m Qg=45.6n
+.model CJU55N02 VDMOS Rs=2.64m Rd=2.64m Rg=3.9 Vto=0.979 Kp=129 lambda=0.22  Vtotc=-2m Is=14.8n N=1.46241 Rb=3.52m Eg=0.98 XTI=3 Cgs=863p Cgdmin=269p  Cgdmax=1.74n Cjo=0 tt=525p Tnom=25 mfg="JSCJ" Vds=20  Ron=5.8m Qg=35n
+.model CJU30N10 VDMOS Rs=10.8m Rd=10.8m Rg=2.3 Vto=1.93 Kp=17.7 lambda=0.106  Vtotc=-2m Is=624f N=1.07958 Rb=1.78m Eg=1.16 XTI=1.88157 trb1=3.02m Cgs=2.26n Cgdmin=108p  Cgdmax=2.98n Cjo=0 tt=1.75n Tnom=25 mfg="JSCJ" Vds=100  Ron=24m Qg=62n
+.model CJU15N10 VDMOS Rs=28m Rd=28m Rg=1.5 Vto=3.41 Kp=4.78 lambda=49.7m  Vtotc=-2m Is=3.64p N=1.22445 Rb=3.27m Eg=1.01 XTI=3 Cgs=564p Cgdmin=62.1p  Cgdmax=850p Cjo=0 tt=2.1n Tnom=25 mfg="JSCJ" Vds=100  Ron=70m Qg=18n
+.model CJU110N03 VDMOS Rs=1.5m Rd=1.5m Rg=4.5 Vto=2.04 Kp=29.2 lambda=0.386  Vtotc=-2m Is=44.1p N=1.13863 Rb=2.4m Eg=1.28 XTI=4.21925 trb1=1.04m Cgs=1.95n Cgdmin=538p  Cgdmax=1.21n Cjo=88p tt=525p Tnom=25 mfg="JSCJ" Vds=30  Ron=4m Qg=46n
+.model CJU68N06 VDMOS Rs=2.4m Rd=2.4m Rg=1.6 Vto=4.16 Kp=30.2 lambda=95.8m  Vtotc=-2m Is=113p N=1.2494 Rb=2.18m Eg=1.07 XTI=4.15201 trb1=-2.84m Cgs=2.27n Cgdmin=686p  Cgdmax=3.04n Cjo=0 tt=525p Tnom=25 mfg="JSCJ" Vds=65  Ron=8m Qg=70.9n
+.model CJU20N06A VDMOS Rs=11.1m Rd=11.1m Rg=2 Vto=2.37 Kp=36 lambda=0.129  Vtotc=-2m Is=70.4p N=1.28184 Rb=3.94m Eg=1.14 XTI=1.36772 trb1=1.29m Cgs=744p Cgdmin=83.7p  Cgdmax=769p Cjo=0 tt=1.3n Tnom=25 mfg="JSCJ" Vds=20  Ron=26m Qg=18n
+.model CJU100N03 VDMOS Rs=1.62m Rd=1.62m Rg=2 Vto=2.63 Kp=97.4 lambda=0.108  Vtotc=-2m Is=1.47p N=1.07555 Rb=1.3m Eg=1.14 XTI=2.86095 trb1=3.19m Cgs=2.51n Cgdmin=285p  Cgdmax=1.83n Cjo=0 tt=650p Tnom=25 mfg="JSCJ" Vds=30  Ron=4.5m Qg=49n
+.model CJU30P10A VDMOS pchan Rs=10.7m Rd=8.1m Rg=6 Vto=-2.1 Kp=13.1 lambda=60.1m  Vtotc=2m Is=1.41n N=1.31735 Rb=3.54m Eg=1.11 XTI=3.50661 trb1=2.88m Cgs=4.38n Cgdmin=30p  Cgdmax=3.06n Cjo=0 tt=1.4n Tnom=25 mfg="JSCJ" Vds=-100  Ron=45m Qg=76.7n
+.model CJU30P10 VDMOS pchan Rs=9.02m Rd=17.1m Rg=5.7 Vto=-1.69 Kp=35.6 lambda=65.3m  Vtotc=2m Is=5.8n N=1.39689 Rb=4.85m Eg=1.07 XTI=2.39273 trb1=43µ Cgs=6.28n Cgdmin=54.3p  Cgdmax=2.86n Cjo=0 tt=1.4n Tnom=25 mfg="JSCJ" Vds=-100  Ron=38m Qg=94.1n
+.model CJU40P03 VDMOS pchan Rs=2.38m Rd=7.13m Rg=6.8 Vto=-1.97 Kp=46.4 lambda=0.17  Vtotc=2m Is=221p N=1.266 Rb=5.1m Eg=1.11 XTI=2.39883 trb1=2.22m Cgs=2.37n Cgdmin=268p  Cgdmax=1.93n Cjo=0 tt=1.5n Tnom=25 mfg="JSCJ" Vds=-30  Ron=10m Qg=50.4n
+.model CJU50P06 VDMOS pchan Rs=5.94m Rd=17.8m Rg=5.3 Vto=-3.07 Kp=36.9 lambda=59.1m  Vtotc=2m Is=643p N=1.37192 Rb=3.94m Eg=1.11 XTI=4.72539 trb1=2.19m Cgs=2.8n Cgdmin=210p  Cgdmax=1.91n Cjo=20.8p tt=1.4n Tnom=25 mfg="JSCJ" Vds=-60  Ron=25m Qg=54.4n
+.model CJU65P06 VDMOS pchan Rs=3.09m Rd=9.26m Rg=2.8 Vto=-3.05 Kp=55.1 lambda=56.6m  Vtotc=2m Is=245p N=1.28814 Rb=5.34m Eg=1.07 XTI=4.2967 trb1=-1.4m Cgs=5.46n Cgdmin=408p  Cgdmax=4.08n Cjo=0 tt=1.35n Tnom=25 mfg="JSCJ" Vds=-60  Ron=13m Qg=112n
+.model CJU40P04A VDMOS pchan Rs=2.49m Rd=7.48m Rg=8.2 Vto=-2.08 Kp=52.1 lambda=0.151  Vtotc=2m Is=3.24n N=1.40689 Rb=3.3m Eg=1.01 XTI=3.84729 trb1=-2.85m Cgs=2.9n Cgdmin=178p  Cgdmax=1.35n Cjo=0 tt=1.4n Tnom=25 mfg="JSCJ" Vds=-40  Ron=10.5m Qg=26.2n
+.model CJU55P30 VDMOS pchan Rs=7.84m Rd=3.5m Rg=4.1 Vto=-3.11 Kp=6.28 lambda=36.1m  Vtotc=2m Is=1.38p N=1.05715 Rb=5.87m Eg=1.11 XTI=2.75964 trb1=-993µ Cgs=4.55n Cgdmin=82.5p  Cgdmax=4.16n Cjo=0 tt=1.33n Tnom=25 mfg="JSCJ" Vds=-55  Ron=33m Qg=92n
+.model CJU12P10 VDMOS pchan Rs=43.9m Rd=0.182 Rg=6.8 Vto=-2.78 Kp=69.4 lambda=31.4m  Vtotc=2m Is=802p N=1.44124 Rb=9m Eg=1.11 XTI=2.86548 trb1=301µ Cgs=1.61n Cgdmin=33.5p  Cgdmax=1.35n Cjo=0 tt=1.2n Tnom=25 mfg="JSCJ" Vds=-100  Ron=0.195 Qg=31.6n
+.model CJU12P06 VDMOS pchan Rs=16.9m Rd=40.6m Rg=2.23K Vto=-2.05 Kp=11.6 lambda=24.3m  Vtotc=2m Is=15.4p N=1.25123 Rb=6.37m Eg=1.15 XTI=2.11956 trb1=632µ Cgs=1.22n Cgdmin=57.3p  Cgdmax=616p Cjo=0 tt=1.5n Tnom=25 mfg="JSCJ" Vds=-60  Ron=75m Qg=20.1n
+.model CJU10N10 VDMOS Rs=24.7m Rd=74.3m Rg=3.9 Vto=2.27 Kp=14.7 lambda=0  Vtotc=-2m Is=64.6µ N=2.56233 Rb=9.83m Eg=1.01 XTI=1.1827 trb1=-1.76m Cgs=702p Cgdmin=40.9p  Cgdmax=608p Cjo=0 tt=1.6n Tnom=25 mfg="JSCJ" Vds=100  Ron=0.11 Qg=14.9n
+.model CJU07N06 VDMOS Rs=17.3m Rd=35m Rg=4.4 Vto=1.67 Kp=10.3 lambda=59.9m  Vtotc=-2m Is=3.88µ N=2.37054 Rb=10m Eg=0.85 XTI=3 Cgs=489p Cgdmin=14.6p  Cgdmax=242p Cjo=0 tt=1.6n Tnom=25 mfg="JSCJ" Vds=60  Ron=77m Qg=4.5n
+.model CJU70N06 VDMOS Rs=1.43m Rd=1.27m Rg=2.7 Vto=2.71 Kp=4.29 lambda=0.137  Vtotc=-2m Is=1.27p N=1.02129 Rb=2.21m Eg=1.01 XTI=3 Cgs=2.18n Cgdmin=117p  Cgdmax=1.07n Cjo=0 tt=1.5n Tnom=25 mfg="JSCJ" Vds=60  Ron=9.5m Qg=37n
+.model CJU50N06A VDMOS Rs=2.76m Rd=8.29m Rg=2.2 Vto=2.24 Kp=23.2 lambda=55.3m  Vtotc=-2m Is=31.5p N=1.2403 Rb=3.95m Eg=1.17 XTI=1.48847 trb1=2.45m Cgs=1.64n Cgdmin=139p  Cgdmax=1.43n Cjo=0 tt=1.4n Tnom=25 mfg="JSCJ" Vds=60  Ron=13m Qg=36.8n
+.model CJU014P04A VDMOS pchan Rs=2m Rd=5.99m Rg=13 Vto=-2.38 Kp=63.7 lambda=0.139  Vtotc=2m Is=3.72n N=1.38803 Rb=3.2m Eg=1.11 XTI=1.61698 trb1=678µ Cgs=2.33n Cgdmin=169p  Cgdmax=1.52n Cjo=0 tt=1.05n Tnom=25 mfg="JSCJ" Vds=-40  Ron=9.4m Qg=43.2n
+
+
+****************************************************TO-263-2L-B********************************************************************
+.model CJB03N150M1 VDMOS Rs=1.32 Rd=4.95 Rg=2.5 Vto=4.55 Kp=9.05 lambda=0  Vtotc=-2m Is=109n N=1.80523 Rb=100p Eg=1.11 XTI=2.8517 Cgs=1.03n Cgdmin=22.8p  Cgdmax=1.17n Cjo=0 tt=1.73µ Tnom=25 mfg="JSCJ" Vds=1.5K  Ron=6.2 Qg=38.7n
+
+
+****************************************************TO-3PN*************************************************************************
+.model CJR03N150M1 VDMOS Rs=1.28 Rd=4.33 Rg=2.5 Vto=4.17 Kp=7.25 lambda=13m  Vtotc=-2m Is=585n N=2.04305 Rb=100p Eg=1.11 XTI=2.80791 Cgs=1.04n Cgdmin=22.7p Cgdmax=1.18n Cjo=0 tt=1.73µ Tnom=25 mfg="JSCJ" Vds=1.5K  Ron=6 Qg=38.7n
+
+
+****************************************************TO-92***************************************************************************
+.model 2N7000 VDMOS Rs=1.06 Rd=3.19 Rg=70 Vto=2.31 Kp=2.12 lambda=51.9m  Vtotc=-2m Is=560f N=1.1873 Rb=0.216 Eg=0.9 XTI=3 Cgs=51.3p Cgdmin=6.39p  Cgdmax=6.39p Cjo=63.6p tt=10n Tnom=25 mfg="JSCJ" Vds=60  Ron=5 Qg=730p
+
+
+****************************************************TSSOP8*************************************************************************
+.model CJS8810A VDMOS Rs=5.64m Rd=5.64m Rg=2.5 Vto=0.242 Kp=7.56 lambda=72.3m  Vtotc=-2m Is=44.2n N=1.4749 Rb=14.8m Eg=0.88 XTI=3 Cgs=553p Cgdmin=162p  Cgdmax=699p Cjo=0 tt=3.33n Tnom=25 mfg="JSCJ" Vds=20  Ron=13.6m Qg=7.4n
+.model CJS8804 VDMOS Rs=2.08m Rd=50.25m Rg=7.49K Vto=0.828 Kp=13.4 lambda=46.1m  Vtotc=-2m Is=147p N=1.25069 Rb=28m Eg=1.11 XTI=9.42415 trb1=2.62m Cgs=853p Cgdmin=261p  Cgdmax=1.22n Cjo=0 tt=1.67n Tnom=25 mfg="JSCJ" Vds=20  Ron=9.8m Qg=12.4n
+.model CJS8820 VDMOS Rs=3.34m Rd=3.34m Rg=7.25K Vto=1.02 Kp=34.8 lambda=0.122  Vtotc=-2m Is=2.75n N=1.53011 Rb=9.37m Eg=0.95 XTI=3 Cgs=1.01n Cgdmin=157p  Cgdmax=181p Cjo=89.4p tt=2n Tnom=25 mfg="JSCJ" Vds=20  Ron=16.7m Qg=6.92n
+.model CJS8810 VDMOS Rs=5.81m Rd=5.81m Rg=6.76K Vto=0.785 Kp=28.2 lambda=91.4m  Vtotc=-2m Is=862n N=1.7287 Rb=92.8m Eg=0.7 XTI=3 Cgs=735p Cgdmin=269p  Cgdmax=0.874n Cjo=0 tt=1n Tnom=25 mfg="JSCJ" Vds=20  Ron=15.5m Qg=10.2n
+.model CJS9004 VDMOS Rs=1.7m Rd=5.1m Rg=15 Vto=1.03 Kp=75.1 lambda=25.7m  Vtotc=-2m Is=65.9p N=1.20626 Rb=29.5m Eg=1.11 XTI=10.4519 trb1=1.39m Cgs=1.1n Cgdmin=166p Cgdmax=1.05n Cjo=0 tt=1.43n Tnom=25 mfg="JSCJ" Vds=20  Ron=8m Qg=12.3n
+
+
+****************************************************WBFBP-03E*********************************************************************
+.model CJAA3134K VDMOS Rs=55.3m Rd=0.166 Rg=97 Vto=0.431 Kp=2.08 lambda=35.1m  Vtotc=-2m Is=8.91µ N=2.60055 Rb=0.214 Eg=0.95 XTI=3 Cgs=137p Cgdmin=16p  Cgdmax=16.1p Cjo=43.9p tt=10n Tnom=25 mfg="JSCJ" Vds=20  Ron=0.26 Qg=1.04n
+.model CJAA3139K VDMOS pchan Rs=38.7m Rd=220.3m Rg=103 Vto=-8.83m Kp=0.569 lambda=0.132  Vtotc=2m Is=114µ N=3.625 Rb=0.196 Eg=0.77 XTI=3 Cgs=171p Cgdmin=22.1p Cgdmax=22.1p Cjo=8.9p tt=3n Tnom=25 mfg="JSCJ" Vds=-20 Ron=0.43 Qg=2.06n
+*
+*
+*
+*
+*
+*
+***********************************************************************************SGT_MOS model list**********************************************************************************************************************************************
+*
+*
+*
+*
+****************************************************DFN3.3x3.3A1-8L***************************************************************
+.model CJAB2R0SN03C2 VDMOS Rs=319µ Rd=956µ Rg=3 Vto=2.2 Kp=159 lambda=0.435  Vtotc=-2m Is=227p N=1.1792 Rb=545µ Eg=1.15 XTI=2.93618 trb1=3.96m Cgs=3.3n Cgdmin=276p  Cgdmax=1.48n Cjo=1.52n tt=3.65n Tnom=25 mfg="JSCJ" Vds=30  Ron=1.5m Qg=52.2n
+
+
+****************************************************DFNWB2x2-6L******************************************************************
+.model CJM5R7SN03B VDMOS Rs=786µ Rd=2.36m Rg=3.5 Vto=2.42 Kp=7.89 lambda=1.81  Vtotc=-2m Is=9.7p N=1.12491 Rb=1.19m Eg=1.11 XTI=5.68783 trb1=9.56m Cgs=559p Cgdmin=233p  Cgdmax=0.90n Cjo=696p tt=800p Tnom=25 mfg="JSCJ" Vds=30  Ron=3.7m Qg=18.5n
+
+
+****************************************************DFNWB3x3-8L******************************************************************
+.model CJAE9R0SN06AL VDMOS Rs=1.49m Rd=1.46m Rg=2.5 Vto=2.8 Kp=64.9 lambda=0.132  Vtotc=-2m Is=1.33n N=1.34911 Rb=2.71m Eg=1.01 XTI=4.59858 trb1=5.51m Cgs=1.55n Cgdmin=151p  Cgdmax=0.87n Cjo=0 tt=2.15n Tnom=25 mfg="JSCJ" Vds=60  Ron=7m Qg=29.8n
+.model CJAE35SN06 VDMOS Rs=1.59m Rd=1.78m Rg=3 Vto=2.04 Kp=35.8 lambda=0.27  Vtotc=-2m Is=25.1p N=1.10812 Rb=5.14m Eg=1.15 XTI=1.77583 trb1=2.52m Cgs=1.18n Cgdmin=183p  Cgdmax=0.90n Cjo=0 tt=3.3n Tnom=25 mfg="JSCJ" Vds=60  Ron=7.5m Qg=28n
+.model CJAE28SN06 VDMOS Rs=2.44m Rd=7.33m Rg=3.6 Vto=2.17 Kp=50.2 lambda=0.178  Vtotc=-2m Is=313p N=1.31101 Rb=5.56m Eg=1.11 XTI=1.28963 trb1=-1.71m Cgs=1.04n Cgdmin=89.4p  Cgdmax=753p Cjo=297p tt=2.92n Tnom=25 mfg="JSCJ" Vds=60  Ron=11.5m Qg=21.4n
+
+
+****************************************************PDFNWB3.3x3.3-8L*************************************************************
+.model CJAB3R8SN03A VDMOS Rs=701µ Rd=2.1m Rg=3.8 Vto=2.38 Kp=20.6 lambda=2.01  Vtotc=-2m Is=2.18n N=1.37529 Rb=806µ Eg=1.25 XTI=4.29541 trb1=7.42m Cgs=870p Cgdmin=34.7p  Cgdmax=303p Cjo=1.36n tt=390p Tnom=25 mfg="JSCJ" Vds=30  Ron=3.3m Qg=12.2n
+.model CJAB010SN03A VDMOS Rs=1.59m Rd=4.78m Rg=2 Vto=2.44 Kp=19.5 lambda=0.327  Vtotc=-2m Is=46.2p N=1.20858 Rb=2.21m Eg=1.15 XTI=2.75345 trb1=3.81m Cgs=385p Cgdmin=21.4p  Cgdmax=129p Cjo=431p tt=450p Tnom=25 mfg="JSCJ" Vds=30  Ron=7.5m Qg=5.6n
+.model CJAB5R0SN03A VDMOS Rs=765µ Rd=2.3m Rg=2 Vto=2.39 Kp=14.5 lambda=2.62  Vtotc=-2m Is=525p N=1.28335 Rb=1.05m Eg=1.15 XTI=2.06978 trb1=6.08m Cgs=821p Cgdmin=34.3p  Cgdmax=234p Cjo=826p tt=810p Tnom=25 mfg="JSCJ" Vds=30  Ron=3.6m Qg=11n
+.model CJAB2R8SN03AL VDMOS Rs=510µ Rd=1.53m Rg=1.7 Vto=1.9 Kp=216 lambda=0.338  Vtotc=-2m Is=1.54n N=1.26965 Rb=1.01m Eg=1.01 XTI=3 Cgs=2.32n Cgdmin=23.7p  Cgdmax=889p Cjo=1.12n tt=4.7n Tnom=25 mfg="JSCJ" Vds=30  Ron=2.4m Qg=32.9n
+.model CJAB30SN10L VDMOS Rs=2.76m Rd=8.29m Rg=1.3 Vto=2.37 Kp=32.8 lambda=0.124  Vtotc=-2m Is=2.62n N=1.41906 Rb=3.02m Eg=1.11 XTI=3.30166 trb1=3.17m Cgs=979p Cgdmin=72.7p  Cgdmax=692p Cjo=328p tt=1.78n Tnom=25 mfg="JSCJ" Vds=100  Ron=13m Qg=20.8n
+.model CJAB6R0SN04AL VDMOS Rs=871µ Rd=2.61m Rg=2.1 Vto=2.95 Kp=33 lambda=0.44  Vtotc=-2m Is=43.7p N=1.1475 Rb=1.9m Eg=1.15 XTI=3.47068 trb1=4.34m Cgs=1.3n Cgdmin=94.8p  Cgdmax=680p Cjo=850p tt=1.45n Tnom=25 mfg="JSCJ" Vds=40  Ron=4.1m Qg=21.7n
+.model CJAB30SN10H VDMOS Rs=2.98m Rd=2.93m Rg=2.3 Vto=3.7 Kp=18 lambda=0.145  Vtotc=-2m Is=21.6n N=1.5969 Rb=2.76m Eg=1.01 XTI=0.770807 trb1=-2.31m Cgs=841p Cgdmin=69.9p  Cgdmax=506p Cjo=484p tt=4.4n Tnom=25 mfg="JSCJ" Vds=100  Ron=14m Qg=17.3n
+.model CJAB3R9SN04C VDMOS Rs=638µ Rd=1.91m Rg=5.2 Vto=2.49 Kp=60.6 lambda=0.482  Vtotc=-2m Is=84.6p N=1.16364 Rb=925µ Eg=1.01 XTI=3 Cgs=1.13n Cgdmin=142p  Cgdmax=565p Cjo=1.33n tt=1.4n Tnom=25 mfg="JSCJ" Vds=40  Ron=3m Qg=20n
+.model CJAB35SN03 VDMOS Rs=1.28m Rd=3.83m Rg=1.5 Vto=1.82 Kp=29.7 lambda=0.667  Vtotc=-2m Is=221f N=0.98922 Rb=3.33m Eg=1.15 XTI=0.916783 trb1=3.25m Cgs=499p Cgdmin=130p  Cgdmax=488p Cjo=972p tt=3.5n Tnom=25 mfg="JSCJ" Vds=30  Ron=6m Qg=18n
+.model CJAB18SN03 VDMOS Rs=2.23m Rd=6.69m Rg=10 Vto=2.47 Kp=11.2 lambda=1.35  Vtotc=-2m Is=7.28f N=0.926095 Rb=5.93m Eg=1.18 XTI=2.355 trb1=3.48m Cgs=255p Cgdmin=58.3p  Cgdmax=191p Cjo=189p tt=1.2n Tnom=25 mfg="JSCJ" Vds=30  Ron=10.5m Qg=6n
+
+
+****************************************************PDFNWB5x6-8L*****************************************************************
+.model CJAC3R8SN03A VDMOS Rs=701µ Rd=2.1m Rg=2.2 Vto=2.11 Kp=40.4 lambda=0.518  Vtotc=-2m Is=4.59n N=1.38332 Rb=1.26m Eg=1.11 XTI=0.384315 trb1=2.14m Cgs=881p Cgdmin=35.4p  Cgdmax=300p Cjo=1.37n tt=390p Tnom=25 mfg="JSCJ" Vds=30  Ron=3.3m Qg=12.2n
+.model CJAC1R1SN04A VDMOS Rs=170µ Rd=510µ Rg=2 Vto=2.58 Kp=298 lambda=0.445  Vtotc=-2m Is=66.1n N=1.47197 Rb=222µ Eg=1.11 XTI=1.6858 trb1=2.06m Cgs=4.45n Cgdmin=180p  Cgdmax=1.09n Cjo=3.81n tt=1.15n Tnom=25 mfg="JSCJ" Vds=40  Ron=800µ Qg=59.9n
+.model CJAC2R5SN04A VDMOS Rs=404µ Rd=1.21m Rg=3.3 Vto=2.55 Kp=33.1 lambda=2.13  Vtotc=-2m Is=82.5f N=0.908454 Rb=925µ Eg=1.25 XTI=1.85991 trb1=3.03m Cgs=2.28n Cgdmin=99.3p  Cgdmax=623p Cjo=2.16n tt=2.25n Tnom=25 mfg="JSCJ" Vds=40  Ron=1.9m Qg=31n
+.model CJAC1R3SN04A VDMOS Rs=213µ Rd=138µ Rg=2 Vto=2.62 Kp=234 lambda=0.397  Vtotc=-2m Is=59.4n N=1.49656 Rb=190µ Eg=1.07 XTI=2.60195 trb1=-2.77m Cgs=3.4n Cgdmin=134p  Cgdmax=848p Cjo=3.25n tt=800p Tnom=25 mfg="JSCJ" Vds=40  Ron=1m Qg=44.9n
+.model CJAC2R8SN04MZ VDMOS Rs=552µ Rd=1.66m Rg=2.3 Vto=3.2 Kp=98.4 lambda=0.418  Vtotc=-2m Is=45p N=1.15243 Rb=1.06m Eg=1.17 XTI=1.51669 trb1=3.43m Cgs=2.08n Cgdmin=119p  Cgdmax=847p Cjo=1.91n tt=1.8n Tnom=25 mfg="JSCJ" Vds=40  Ron=2.6m Qg=32n
+.model CJAC021S15MK VDMOS Rs=3.4m Rd=10.2m Rg=2.3 Vto=4.06 Kp=102 lambda=85m  Vtotc=-2m Is=202p N=1.24053 Rb=1.83m Eg=1.17 XTI=3.77776 trb1=2.18m Cgs=2.04n Cgdmin=12.6p  Cgdmax=590p Cjo=1.03n tt=13.7n Tnom=25 mfg="JSCJ" Vds=150  Ron=16m Qg=27.2n
+.model CJAC2R5SN085AH VDMOS Rs=365µ Rd=1.1m Rg=1.3 Vto=4.05 Kp=110 lambda=0.224  Vtotc=-2m Is=2.27n N=1.27785 Rb=393µ Eg=1.11 XTI=1.5081 trb1=2.97m Cgs=4.11n Cgdmin=208p  Cgdmax=646p Cjo=4.9n tt=3.94n Tnom=25 mfg="JSCJ" Vds=85  Ron=1.72m Qg=58n
+.model CJAC6R3SN065AL VDMOS Rs=1.02m Rd=3.06m Rg=2 Vto=2.63 Kp=59.6 lambda=0.421  Vtotc=-2m Is=10.9n N=1.5022 Rb=1.34m Eg=1.17 XTI=2.54992 trb1=1.51m Cgs=1.26n Cgdmin=70.2p  Cgdmax=450p Cjo=1.03n tt=2.7n Tnom=25 mfg="JSCJ" Vds=65  Ron=4.8m Qg=19.8n
+.model CJAC5R5SN10MS VDMOS Rs=850µ Rd=2.55m Rg=1.9 Vto=2.17 Kp=113 lambda=19m  Vtotc=-2m Is=55.6n N=1.55757 Rb=872µ Eg=1.11 XTI=1.39423 trb1=1.09m Cgs=4.35n Cgdmin=74.8p  Cgdmax=1.85n Cjo=200p tt=6.35n Tnom=25 mfg="JSCJ" Vds=100  Ron=4m Qg=68.8n
+.model CJAC9R5SN12MK VDMOS Rs=1.59m Rd=2.78m Rg=0.6 Vto=3.84 Kp=86.6 lambda=95.1m Vtotc=-2m  Is=24.8n N=1.52239 Rb=867µ Eg=1.18 XTI=1.96534 trb1=2.86m Cgs=2.41n Cgdmin=25.9p  Cgdmax=577p Cjo=1.33n tt=11n Tnom=25 mfg="JSCJ" Vds=120  Ron=7.5m Qg=31.9n
+.model CJAC4R6SN10MS VDMOS Rs=744µ Rd=2.23m Rg=1.7 Vto=2.22 Kp=124 lambda=28.5m  Vtotc=-2m Is=22.1n N=1.47576 Rb=887µ Eg=1.11 XTI=1.26987 trb1=1.74m Cgs=4.82n Cgdmin=141p  Cgdmax=2.17n Cjo=211p tt=7.35n Tnom=25 mfg="JSCJ" Vds=100  Ron=3.5m Qg=79.7n
+.model CJAC6R2SN10AL VDMOS Rs=1.04m Rd=3.12m Rg=2.6 Vto=2.7 Kp=146 lambda=28.9m  Vtotc=-2m Is=4.48n N=1.40172 Rb=1.14m Eg=1.17 XTI=2.6609 trb1=2.49m Cgs=3.4n Cgdmin=114p  Cgdmax=0.92n Cjo=1.81n tt=2.73n Tnom=25 mfg="JSCJ" Vds=100  Ron=4.9m Qg=49.8n
+.model CJACR80SN03A VDMOS Rs=119µ Rd=357µ Rg=2.3 Vto=2.34 Kp=127 lambda=1.28  Vtotc=-2m Is=211p N=1.12991 Rb=224µ Eg=1.13 XTI=1.1826 trb1=2.57m Cgs=5.15n Cgdmin=301p  Cgdmax=2.03n Cjo=6.48n tt=3.15n Tnom=25 mfg="JSCJ" Vds=30  Ron=560µ Qg=78n
+.model CJAC6R8SN03AL VDMOS Rs=1.15m Rd=3.44m Rg=2 Vto=2.12 Kp=9.55 lambda=0.847  Vtotc=-2m Is=3.61n N=1.41449 Rb=1.92m Eg=1.21 XTI=2.88613 trb1=4.35m Cgs=585p Cgdmin=35.6p  Cgdmax=127p Cjo=853p tt=735p Tnom=25 mfg="JSCJ" Vds=30  Ron=5.4m Qg=7.8n
+.model CJAC5R9SN10MS VDMOS Rs=956µ Rd=2.87m Rg=1.7 Vto=2.45 Kp=88.3 lambda=72.7m  Vtotc=-2m Is=241n N=1.69962 Rb=877µ Eg=1.15 XTI=2.17354 trb1=2.06m Cgs=2.46n Cgdmin=258p  Cgdmax=2.15n Cjo=382p tt=6.95n Tnom=25 mfg="JSCJ" Vds=100  Ron=4.5m Qg=61.7n
+.model CJAC010SN10MS VDMOS Rs=1.87m Rd=5.61m Rg=2.1 Vto=1.94 Kp=32.1 lambda=0.102  Vtotc=-2m Is=86.9n N=1.63745 Rb=1.93m Eg=1.17 XTI=2.2007 trb1=1.67m Cgs=1.49n Cgdmin=136p  Cgdmax=0.98n Cjo=620p tt=2.5n Tnom=25 mfg="JSCJ" Vds=100  Ron=8.8m Qg=32.5n
+.model CJAC5R0SN03A VDMOS Rs=786µ Rd=2.36m Rg=2 Vto=2.13 Kp=25.4 lambda=0.573  Vtotc=-2m Is=110p N=1.21592 Rb=1.31m Eg=1.2 XTI=3.47201 trb1=4.64m Cgs=808p Cgdmin=37.5p  Cgdmax=216p Cjo=824p tt=1.62n Tnom=25 mfg="JSCJ" Vds=30  Ron=3.7m Qg=11n
+.model CJAC2R8SN06AL VDMOS Rs=446µ Rd=1.34m Rg=1 Vto=2.57 Kp=105 lambda=0.367  Vtotc=-2m Is=243p N=1.20491 Rb=687µ Eg=1.21 XTI=3.01776 trb1=3.75m Cgs=2.44n Cgdmin=176p  Cgdmax=1.14n Cjo=2.46n tt=4.25n Tnom=25 mfg="JSCJ" Vds=60  Ron=2.1m Qg=41.5n
+.model CJAC6R2SN10AH VDMOS Rs=1.04m Rd=3.12m Rg=2 Vto=3.3 Kp=110 lambda=67.4m  Vtotc=-2m Is=124p N=1.21123 Rb=1.12m Eg=1.25 XTI=2.95678 trb1=3.69m Cgs=3.35n Cgdmin=112p  Cgdmax=1.31n Cjo=1.25n tt=3.15n Tnom=25 mfg="JSCJ" Vds=100  Ron=4.9m Qg=53.9n
+.model CJAC012SN06AL VDMOS Rs=1.83m Rd=5.48m Rg=1.8 Vto=2.06 Kp=15.9 lambda=0.12  Vtotc=-2m Is=9.25n N=1.48111 Rb=2.58m Eg=1.15 XTI=1.40872 trb1=1.31m Cgs=951p Cgdmin=82.3p  Cgdmax=488p Cjo=492p tt=3.33n Tnom=25 mfg="JSCJ" Vds=60  Ron=8.6m Qg=17.1n
+.model CJACR95SN04AL VDMOS Rs=149µ Rd=446µ Rg=2.2 Vto=2.36 Kp=126 lambda=1.37  Vtotc=-2m Is=96.4p N=1.09564 Rb=315µ Eg=1.15 XTI=1.26966 trb1=1.89m Cgs=4.85n Cgdmin=388p  Cgdmax=1.21n Cjo=6.4n tt=925p Tnom=25 mfg="JSCJ" Vds=40  Ron=700µ Qg=69n
+.model CJAC2R8SN03AL VDMOS Rs=468µ Rd=0.4m Rg=1.7 Vto=1.79 Kp=239 lambda=0.334  Vtotc=-2m Is=6.86n N=1.38681 Rb=982µ Eg=1.11 XTI=0.197034 trb1=2.03m Cgs=2.34n Cgdmin=30.7p  Cgdmax=808p Cjo=1.35n tt=4.7n Tnom=25 mfg="JSCJ" Vds=30  Ron=2.2m Qg=32.9n
+.model CJAC1R3SN06A VDMOS Rs=191µ Rd=574µ Rg=3 Vto=3.66 Kp=301 lambda=0.269  Vtotc=-2m Is=12.5p N=1.05169 Rb=365µ Eg=1.18 XTI=3.88453 trb1=3.75m Cgs=5.66n Cgdmin=410p  Cgdmax=2.76n Cjo=4.24n tt=4.11n Tnom=25 mfg="JSCJ" Vds=60  Ron=900µ Qg=99.4n
+.model CJAC2R0SN06AL VDMOS Rs=319µ Rd=956µ Rg=2 Vto=2.75 Kp=150 lambda=0.258  Vtotc=-2m Is=1.04n N=1.22053 Rb=523µ Eg=1.21 XTI=1.49034 trb1=2.18m Cgs=3.45n Cgdmin=209p  Cgdmax=1.32n Cjo=3.08n tt=6.3n Tnom=25 mfg="JSCJ" Vds=60  Ron=1.5m Qg=56n
+.model CJAC75SN10AL VDMOS Rs=1.59m Rd=4.78m Rg=2.4 Vto=2.4 Kp=82.7 lambda=59.4m  Vtotc=-2m Is=191n N=1.7218 Rb=2.03m Eg=1.14 XTI=3 Cgs=2.02n Cgdmin=77.1p  Cgdmax=789p Cjo=871p tt=6.85n Tnom=25 mfg="JSCJ" Vds=100  Ron=7.5m Qg=32.4n
+.model CJAC1R3SN06AL VDMOS Rs=191µ Rd=574µ Rg=1.1 Vto=2.88 Kp=218 lambda=0.472  Vtotc=-2m Is=76.1p N=1.09875 Rb=401µ Eg=1.14 XTI=2.98281 trb1=4.56m Cgs=5.46n Cgdmin=405p  Cgdmax=2.29n Cjo=4.51n tt=4.11n Tnom=25 mfg="JSCJ" Vds=60  Ron=900µ Qg=92n
+.model CJAC012SN15BH VDMOS Rs=1.93m Rd=5.8m Rg=2.1 Vto=3.72 Kp=26.9 lambda=0.124  Vtotc=-2m Is=2.68n N=1.3391 Rb=1.26m Eg=1.17 XTI=2.60389 trb1=2.77m Cgs=1.8n Cgdmin=46.9p  Cgdmax=174p Cjo=2.64n tt=25.1n Tnom=25 mfg="JSCJ" Vds=150  Ron=9.1m Qg=23.3n
+.model CJAC1R9SN04AL VDMOS Rs=319µ Rd=956µ Rg=2.1 Vto=2.74 Kp=57.3 lambda=0.729  Vtotc=-2m Is=415p N=1.20261 Rb=520µ Eg=1.21 XTI=2.10552 trb1=3.38m Cgs=3.72n Cgdmin=86.3p  Cgdmax=1.53n Cjo=2.51n tt=1.83n Tnom=25 mfg="JSCJ" Vds=40  Ron=1.5m Qg=55n
+.model CJAC6R0SN04AL VDMOS Rs=893µ Rd=0.68m Rg=1.7 Vto=2.74 Kp=34.7 lambda=0.481  Vtotc=-2m Is=361p N=1.26598 Rb=1.59m Eg=1.21 XTI=3.40718 trb1=4.42m Cgs=1.42n Cgdmin=80.4p  Cgdmax=624p Cjo=716p tt=3.75n Tnom=25 mfg="JSCJ" Vds=40   Ron=4.2m Qg=22.4n
+.model CJAC1R6SN03A VDMOS Rs=298µ Rd=893µ Rg=1.6 Vto=2.74 Kp=79.7 lambda=0.506  Vtotc=-2m Is=173p N=1.17014 Rb=604µ Eg=1.25 XTI=2.10313 trb1=5.15m Cgs=2.3n Cgdmin=219p  Cgdmax=0.96n Cjo=3.64n tt=3.7n Tnom=25 mfg="JSCJ" Vds=30  Ron=1.4m Qg=36.9n
+.model CJAC40SN10H VDMOS Rs=2.98m Rd=8.93m Rg=2 Vto=3.75 Kp=19.6 lambda=0.122  Vtotc=-2m Is=221p N=1.28996 Rb=3.15m Eg=1.11 XTI=4.17021 trb1=4.28m Cgs=1.03n Cgdmin=75.5p  Cgdmax=487p Cjo=613p tt=8.8n Tnom=25 mfg="JSCJ" Vds=100  Ron=14m Qg=18.2n
+.model CJAC1R2SN03A VDMOS Rs=191µ Rd=574µ Rg=1.9 Vto=2.43 Kp=108 lambda=1.01  Vtotc=-2m Is=833p N=1.20793 Rb=379µ Eg=1.18 XTI=1.89297 trb1=2.96m Cgs=2.41n Cgdmin=292p  Cgdmax=1.06n Cjo=3.74n tt=3.43n Tnom=25 mfg="JSCJ" Vds=30   Ron=900µ Qg=40n
+.model CJAC5R6SN03AL VDMOS Rs=999µ Rd=3m Rg=1.8 Vto=2.48 Kp=27.3 lambda=0.645  Vtotc=-2m Is=23p N=1.12568 Rb=2.45m Eg=1.21 XTI=3.84156 trb1=5.03m Cgs=664p Cgdmin=109p  Cgdmax=217p Cjo=763p tt=4.45n Tnom=25 mfg="JSCJ" Vds=30  Ron=4.7m Qg=10.5n
+.model CJAC5R0SN06AL VDMOS Rs=808µ Rd=2.42m Rg=2.4 Vto=2.37 Kp=115 lambda=0.14  Vtotc=-2m Is=241p N=1.19984 Rb=1.6m Eg=1.18 XTI=2.92369 trb1=2.91m Cgs=2.22n Cgdmin=210p  Cgdmax=1.56n Cjo=1.36n tt=2.46n Tnom=25 mfg="JSCJ" Vds=60  Ron=3.8m Qg=45n
+.model CJAC6R0SN10AL VDMOS Rs=978µ Rd=2.93m Rg=2 Vto=3 Kp=182 lambda=74.1m  Vtotc=-2m Is=7.51n N=1.44377 Rb=888µ Eg=1.18 XTI=4.69107 trb1=7.47m Cgs=3.04n Cgdmin=112p  Cgdmax=0.91n Cjo=1.53n tt=2.73n Tnom=25 mfg="JSCJ" Vds=100  Ron=4.6m Qg=45n
+.model CJAC75SN10L VDMOS Rs=2m Rd=5.99m Rg=1.6 Vto=1.93 Kp=26.3 lambda=97.6m  Vtotc=-2m Is=244p N=1.22106 Rb=2.54m Eg=1.15 XTI=0.569461 trb1=1.78m Cgs=1.25n Cgdmin=285p  Cgdmax=0.92n Cjo=377p tt=3.9n Tnom=25 mfg="JSCJ" Vds=100  Ron=9.4m Qg=28n
+.model CJAC50SN03 VDMOS Rs=808µ Rd=2.42m Rg=2 Vto=2 Kp=45.7 lambda=1.74  Vtotc=-2m Is=24p N=1.15295 Rb=2.04m Eg=1.11 XTI=0.877977 trb1=3.18m Cgs=1.09n Cgdmin=230p  Cgdmax=805p Cjo=1.62n tt=2n Tnom=25 mfg="JSCJ" Vds=30  Ron=3.8m Qg=24n
+.model CJAC40SN10L VDMOS Rs=2.76m Rd=8.29m Rg=3 Vto=2.31 Kp=28.7 lambda=0.139  Vtotc=-2m Is=1.26n N=1.36936 Rb=2.68m Eg=1.21 XTI=0.963161 trb1=1.85m Cgs=972p Cgdmin=72.5p  Cgdmax=555p Cjo=405p tt=5.75n Tnom=25 mfg="JSCJ" Vds=100  Ron=13m Qg=20.4n
+.model CJAC2R5SN04C VDMOS Rs=425µ Rd=1.28m Rg=4.8 Vto=1.96 Kp=22.6 lambda=0.306  Vtotc=-2m Is=90.6p N=1.1441 Rb=900µ Eg=1.01 XTI=3 Cgs=1.56n Cgdmin=166p  Cgdmax=720p Cjo=1.88n tt=2.37n Tnom=25 mfg="JSCJ" Vds=40  Ron=2m Qg=26.2n
+.model CJAC1R3SN04C VDMOS Rs=213µ Rd=638µ Rg=6.2 Vto=1.95 Kp=39.4 lambda=0.201  Vtotc=-2m Is=95.2p N=1.10794 Rb=481µ Eg=0.9 XTI=3 Cgs=4.85n Cgdmin=496p  Cgdmax=1.92n Cjo=5.78n tt=14.6n Tnom=25 mfg="JSCJ" Vds=40  Ron=1m Qg=78.5n
+.model CJAC200SN04U VDMOS Rs=142µ Rd=427µ Rg=6 Vto=2.25 Kp=220 lambda=0.443  Vtotc=-2m Is=134p N=1.11365 Rb=388µ Eg=1.14 XTI=3.26162 trb1=3.72m Cgs=8.74n Cgdmin=529p  Cgdmax=3.1n Cjo=5.6n tt=4.43n Tnom=25 mfg="JSCJ" Vds=40  Ron=670µ Qg=124n
+.model CJAC13TH06 VDMOS Rs=468µ Rd=1.4m Rg=3 Vto=2.12 Kp=190 lambda=1.73m  Vtotc=-2m Is=4.08p N=1.19604 Rb=3.24m Eg=1.15 XTI=10.1416 trb1=6.7m Cgs=4.55n Cgdmin=170p Cgdmax=2.86n Cjo=1.64n tt=6.83n Tnom=25 mfg="JSCJ" Vds=60  Ron=2.2m Qg=63.7n
+.model CJAC90SN12 VDMOS Rs=1.21m Rd=3.63m Rg=2.5 Vto=3.92 Kp=133 lambda=98.1m  Vtotc=-2m Is=42.6f N=0.937151 Rb=1.09m Eg=1.21 XTI=1.647 trb1=3.2m Cgs=3.52n Cgdmin=45.8p  Cgdmax=781p Cjo=2.31n tt=6.27n Tnom=25 mfg="JSCJ" Vds=120  Ron=5.7m Qg=49n
+.model CJAC70SN15 VDMOS Rs=2.12m Rd=2.38m Rg=3.5 Vto=3.12 Kp=21.3 lambda=0.108  Vtotc=-2m Is=12.3p N=1.11339 Rb=4.03m Eg=1.01 XTI=3 Cgs=3.64n Cgdmin=36.9p  Cgdmax=0.82n Cjo=0 tt=8.25n Tnom=25 mfg="JSCJ" Vds=150  Ron=10m Qg=48.2n
+.model CJAC80SN10 VDMOS Rs=1.32m Rd=1.95m Rg=2.9 Vto=2.39 Kp=41.2 lambda=0.148  Vtotc=-2m Is=223f N=0.983339 Rb=1.9m Eg=1.01 XTI=3 Cgs=1.65n Cgdmin=233p  Cgdmax=1.65n Cjo=1n tt=4.4n Tnom=25 mfg="JSCJ" Vds=100  Ron=6.2m Qg=46n
+.model CJAC110SN10A VDMOS Rs=722µ Rd=2.17m Rg=1.2 Vto=1.05 Kp=5.14 lambda=0  Vtotc=-2m Is=71.5p N=1.12908 Rb=4.26m Eg=1.07 XTI=4.21001 trb1=1.59m Cgs=4.19n Cgdmin=327p  Cgdmax=2.61n Cjo=0 tt=8.8n Tnom=25 mfg="JSCJ" Vds=100  Ron=3.4m Qg=86n
+.model CJAC75SN10 VDMOS Rs=1.7m Rd=5.1m Rg=2.1 Vto=2.26 Kp=55.6 lambda=0.131  Vtotc=-2m Is=190f N=0.989512 Rb=2.68m Eg=1.21 XTI=1.1837 trb1=1.98m Cgs=1.76n Cgdmin=105p  Cgdmax=455p Cjo=1.16n tt=4.25n Tnom=25 mfg="JSCJ" Vds=100  Ron=8m Qg=28n
+.model CJAC40SN03 VDMOS Rs=1.28m Rd=3.83m Rg=1.5 Vto=1.9 Kp=28 lambda=0.844  Vtotc=-2m Is=21.1p N=1.16775 Rb=2.99m Eg=1.18 XTI=2.04257 trb1=3.03m Cgs=466p Cgdmin=181p  Cgdmax=611p Cjo=369p tt=600p Tnom=25 mfg="JSCJ" Vds=30  Ron=6m Qg=13.7n
+.model CJAC18SN03 VDMOS Rs=2.23m Rd=6.69m Rg=10 Vto=2.46 Kp=11.7 lambda=1.2  Vtotc=-2m Is=4.633148e-17 N=0.798311 Rb=6.71m Eg=1.21 XTI=1.9366 trb1=3.18m Cgs=245p Cgdmin=57.2p  Cgdmax=205p Cjo=185p tt=540p Tnom=25 mfg="JSCJ" Vds=30  Ron=10.5m Qg=6n
+.model CJAC130SN04 VDMOS Rs=446µ Rd=1.34m Rg=3 Vto=2.81 Kp=19.1 lambda=0.173  Vtotc=-2m Is=642f N=0.976912 Rb=420µ Eg=1.11 XTI=3 Cgs=4.32n Cgdmin=647p  Cgdmax=647p Cjo=1.35n tt=2.6n Tnom=25 mfg="JSCJ" Vds=40  Ron=2.1m Qg=61n
+.model CJAC110SN10L VDMOS Rs=914µ Rd=2.74m Rg=3 Vto=2.54 Kp=70.8 lambda=0.176  Vtotc=-2m Is=276f N=0.974516 Rb=1.44m Eg=1.11 XTI=3 Cgs=2.8n Cgdmin=731p  Cgdmax=1.65n Cjo=1.65n tt=5.96n Tnom=25 mfg="JSCJ" Vds=100  Ron=4.3m Qg=78n
+.model CJAC110SN10H VDMOS Rs=956µ Rd=2.87m Rg=3 Vto=3.98 Kp=51.7 lambda=0.215  Vtotc=-2m Is=71.6f N=0.953596 Rb=1.31m Eg=1.21 XTI=1.55606 trb1=2.32m Cgs=2.91n Cgdmin=249p  Cgdmax=1.04n Cjo=2.76n tt=7.5n Tnom=25 mfg="JSCJ" Vds=100  Ron=4.5m Qg=71n
+.model CJAC65SN10L VDMOS Rs=2.34m Rd=7.01m Rg=3.6 Vto=2.23 Kp=21.5 lambda=72.8m  Vtotc=-2m Is=409p N=1.44192 Rb=6.19m Eg=1.25 XTI=3.02265 trb1=1.16m Cgs=1.72n Cgdmin=275p  Cgdmax=1.89n Cjo=0 tt=5.47n Tnom=25 mfg="JSCJ" Vds=100  Ron=11m Qg=23n
+.model CJAC130SN04L VDMOS Rs=425µ Rd=1.28m Rg=3 Vto=1.91 Kp=35.7 lambda=0.761  Vtotc=-2m Is=117f N=0.952839 Rb=992µ Eg=1.21 XTI=2.71198 trb1=2.78m Cgs=2.25n Cgdmin=374p  Cgdmax=1.60n Cjo=1.08n tt=1.17n Tnom=25 mfg="JSCJ" Vds=40  Ron=2m Qg=47.7n
+.model CJAC130SN06L VDMOS Rs=552µ Rd=1.66m Rg=1.5 Vto=2.28 Kp=164 lambda=0.188  Vtotc=-2m Is=8.1p N=1.07757 Rb=1.01m Eg=1.11 XTI=3 Cgs=3.25n Cgdmin=377p  Cgdmax=1.91n Cjo=2.22n tt=4.95n Tnom=25 mfg="JSCJ" Vds=60  Ron=2.6m Qg=66.4n
+.model CJAC80SN10H VDMOS Rs=1.42m Rd=1.27m Rg=2.2 Vto=4.13 Kp=33.5 lambda=96.6m  Vtotc=-2m Is=65.6f N=0.968335 Rb=1.41m Eg=1.19 XTI=2.49148  Cgs=1.88n Cgdmin=153p  Cgdmax=577p Cjo=1.52n tt=4.75n Tnom=25 mfg="JSCJ" Vds=100  Ron=6.7m Qg=48n
+.model CJAC100SN08U VDMOS Rs=638µ Rd=1.91m Rg=2.5 Vto=3.55 Kp=107 lambda=0.219  Vtotc=-2m Is=138p N=1.23548 Rb=742µ Eg=1.18 XTI=4.35325 trb1=6.02m Cgs=3.49n Cgdmin=388p  Cgdmax=1.63n Cjo=2.45n tt=6.7n Tnom=25 mfg="JSCJ" Vds=80  Ron=3m Qg=60n
+.model CJAC65SN10 VDMOS Rs=1.91m Rd=5.74m Rg=2.2 Vto=2.63 Kp=61.5 lambda=93.7m  Vtotc=-2m Is=134f N=0.995914 Rb=2.77m Eg=1.23 XTI=0.65842 trb1=1.31m Cgs=1.62n Cgdmin=77.2p  Cgdmax=672p Cjo=728p tt=5.87n Tnom=25 mfg="JSCJ" Vds=100  Ron=9m Qg=27n
+
+
+****************************************************PDFNWB5x6-8L-A**************************************************************
+.model CJAC020SD10BH VDMOS Rs=1.74m Rd=9.88m Rg=2 Vto=3.83 Kp=13.4 lambda=0.153  Vtotc=-2m Is=350f N=0.996377 Rb=7.17m Eg=1.25 XTI=2.2341 trb1=2.54m Cgs=750p Cgdmin=203p  Cgdmax=522p Cjo=468p tt=5n Tnom=25 mfg="JSCJ" Vds=100  Ron=15.5m Qg=16n
+
+
+****************************************************PDFNWB5x6-8L-F**************************************************************
+.model CJAC3R6SN10AH VDMOS Rs=337µ Rd=1.91m Rg=2.3 Vto=4.25 Kp=114 lambda=61m  Vtotc=-2m Is=98.7p N=1.18833 Rb=651µ Eg=1.11 XTI=2.9107 trb1=2.08m Cgs=4.49n Cgdmin=260p  Cgdmax=1.43n Cjo=2.07n tt=3n Tnom=25 mfg="JSCJ" Vds=100  Ron=3m Qg=74n
+
+
+****************************************************SOP8****************************************************************************
+.model CJQ6R5SN06MS VDMOS Rs=484µ Rd=2.74m Rg=1.5 Vto=2.45 Kp=65.3 lambda=0.217  Vtotc=-2m Is=40.2p N=1.13297 Rb=3.53m Eg=1.11 XTI=1.82482 trb1=2.39m Cgs=2.15n Cgdmin=95.4p  Cgdmax=0.85n Cjo=948p tt=1.54n Tnom=25 mfg="JSCJ" Vds=60  Ron=4.3m Qg=34n
+.model CJQ013SN065MS VDMOS Rs=1.16m Rd=6.57m Rg=2 Vto=2.68 Kp=16.7 lambda=0.288  Vtotc=-2m Is=5.01n N=1.48015 Rb=3.98m Eg=1.15 XTI=3 Cgs=705p Cgdmin=93.4p  Cgdmax=372p Cjo=528p tt=2.2n Tnom=25 mfg="JSCJ" Vds=65  Ron=10.3m Qg=14n
+.model CJQ6R8SN065AL VDMOS Rs=562µ Rd=3.19m Rg=1.8 Vto=2.33 Kp=25.9 lambda=1.04  Vtotc=-2m Is=189p N=1.20833 Rb=2.53m Eg=1.11 XTI=2.36478 trb1=2.16m Cgs=1.3n Cgdmin=82.8p  Cgdmax=421p Cjo=1.2n tt=2.55n Tnom=25 mfg="JSCJ" Vds=65  Ron=5m Qg=20.2n
+.model CJQ011SN065MS VDMOS Rs=956µ Rd=5.42m Rg=1.5 Vto=2.37 Kp=21 lambda=0.276  Vtotc=-2m Is=2.57n N=1.40613 Rb=4.07m Eg=1.11 XTI=4.20732 trb1=4.76m Cgs=921p Cgdmin=102p  Cgdmax=449p Cjo=501p tt=3.65n Tnom=25 mfg="JSCJ" Vds=65  Ron=8.5m Qg=18.3n
+.model CJQ075SD10M6 VDMOS Rs=5.4m Rd=30.6m Rg=2 Vto=1.89 Kp=7.71 lambda=0.148  Vtotc=-2m Is=813n N=2.01515 Rb=9.88m Eg=1.11 XTI=0.695506 trb1=-240µ Cgs=367p Cgdmin=26.3p  Cgdmax=126p Cjo=254p tt=5.33n Tnom=25 mfg="JSCJ" Vds=100  Ron=48m Qg=6.3n
+.model CJQ014SN06AL VDMOS Rs=1.06m Rd=1.99m Rg=1.2 Vto=2.22 Kp=28.1 lambda=0.164  Vtotc=-2m Is=19.1p N=1.12004 Rb=3.28m Eg=1.11 XTI=2.05683 trb1=1.82m Cgs=1.06n Cgdmin=97.1p  Cgdmax=448p Cjo=602p tt=1.43n Tnom=25 mfg="JSCJ" Vds=60  Ron=9.4m Qg=18.2n
+.model CJQ9R9SN065AL VDMOS Rs=844µ Rd=4.78m Rg=2 Vto=2.16 Kp=31.8 lambda=0.244  Vtotc=-2m Is=15.8n N=1.47445 Rb=3.97m Eg=1.11 XTI=1.37607 trb1=733µ Cgs=1.04n Cgdmin=111p  Cgdmax=742p Cjo=858p tt=3.7n Tnom=25 mfg="JSCJ" Vds=65  Ron=7.5m Qg=23n
+.model CJQ10SN15S VDMOS Rs=4.5m Rd=25.5m Rg=4 Vto=3.6 Kp=22.7 lambda=58.1m  Vtotc=-2m Is=91.1f N=1.00643 Rb=7.49m Eg=1.17 XTI=2.43968 trb1=107µ Cgs=1.17n Cgdmin=39p  Cgdmax=442p Cjo=508p tt=30.4n Tnom=25 mfg="JSCJ" Vds=150  Ron=40m Qg=20n
+.model CJQ14SN06 VDMOS Rs=1.09m Rd=6.18m Rg=3.7 Vto=2.6 Kp=32.6 lambda=0.152  Vtotc=-2m Is=767f N=1.06865 Rb=3.42m Eg=1.17 XTI=3.62215 trb1=4.77m Cgs=1.08n Cgdmin=90.1p  Cgdmax=582p Cjo=458p tt=780p Tnom=25 mfg="JSCJ" Vds=60  Ron=9.7m Qg=19.9n
+
+
+****************************************************TO-220-3L-C********************************************************************
+.model CJP180SN10 VDMOS Rs=281µ Rd=0.19m Rg=1.5 Vto=3.39 Kp=88.6 lambda=0.183  Vtotc=-2m Is=159p N=1.22356 Rb=989µ Eg=1.11 XTI=3.52444 trb1=1.63m Cgs=5.43n Cgdmin=531p  Cgdmax=2.01n Cjo=4.03n tt=4.09n Tnom=25 mfg="JSCJ" Vds=100  Ron=2.5m Qg=110n
+.model CJP150SN10 VDMOS Rs=360µ Rd=2.04m Rg=2.5 Vto=2.68 Kp=130 lambda=91.8m  Vtotc=-2m Is=87.1n N=1.67605 Rb=529µ Eg=1.11 XTI=3.41798 trb1=4.03m Cgs=4.98n Cgdmin=302p  Cgdmax=1.92n Cjo=2.49n tt=11.9n Tnom=25 mfg="JSCJ" Vds=100  Ron=3.2m Qg=88n
+.model CJP130SN10 VDMOS Rs=484µ Rd=0.74m Rg=3.2 Vto=3.78 Kp=103 lambda=24.4m  Vtotc=-2m Is=776f N=1.0129 Rb=1.76m Eg=1.11 XTI=2.29392 trb1=-1.38m Cgs=6.67n Cgdmin=152p  Cgdmax=1.6n Cjo=4.4n tt=11.9n Tnom=25 mfg="JSCJ" Vds=100  Ron=4.3m Qg=91n
+
+
+****************************************************TO-220-3L-CB******************************************************************
+.model CJP9R5SN15MK VDMOS Rs=832µ Rd=4.72m Rg=1.3 Vto=4.11 Kp=150 lambda=52.7m  Vtotc=-2m Is=3.44n N=1.35724 Rb=1.41m Eg=1.09 XTI=2.99027 trb1=4.55m Cgs=4.85n Cgdmin=36.2p  Cgdmax=1.01n Cjo=2.77n tt=17n Tnom=25 mfg="JSCJ" Vds=150  Ron=7.4m Qg=61n
+.model CJP035SN20MK VDMOS Rs=3.21m Rd=18.2m Rg=4.2 Vto=4.01 Kp=55.8 lambda=39m  Vtotc=-2m Is=358p N=1.25509 Rb=2.25m Eg=1.21 XTI=3.70404 trb1=4.83m Cgs=1.47n Cgdmin=9.14p  Cgdmax=312p Cjo=2.64n tt=19.5n Tnom=25 mfg="JSCJ" Vds=200  Ron=28.5m Qg=18.7n
+.model CJP016SN15MK VDMOS Rs=1.46m Rd=8.29m Rg=0.6 Vto=3.79 Kp=81.2 lambda=92.7m  Vtotc=-2m Is=290p N=1.24735 Rb=2.13m Eg=1.13 XTI=2.6382 trb1=3.94m Cgs=2.33n Cgdmin=11.1p  Cgdmax=745p Cjo=1.25n tt=8.5n Tnom=25 mfg="JSCJ" Vds=150  Ron=13m Qg=31.4n
+.model CJP039SN25MK VDMOS Rs=3.71m Rd=21m Rg=4.6 Vto=3.78 Kp=81.3 lambda=56.5m  Vtotc=-2m Is=380p N=1.21735 Rb=2.01m Eg=1.21 XTI=1.8252 trb1=3.23m Cgs=2.57n Cgdmin=16.6p  Cgdmax=512p Cjo=4.34n tt=37.5n Tnom=25 mfg="JSCJ" Vds=250  Ron=33m Qg=33.3n
+.model CJP021SN20MK VDMOS Rs=1.91m Rd=10.8m Rg=4.2 Vto=3.89 Kp=93.2 lambda=48.5m  Vtotc=-2m Is=299p N=1.20793 Rb=1.43m Eg=1.19 XTI=3.33682 trb1=2.99m Cgs=2.45n Cgdmin=9.37p  Cgdmax=7Q2p Cjo=4.59n tt=22.9n Tnom=25 mfg="JSCJ" Vds=200  Ron=17m Qg=32.5n
+.model CJP021SN15MK VDMOS Rs=1.91m Rd=10.8m Rg=2.6 Vto=3.97 Kp=75 lambda=43.1m  Vtotc=-2m Is=3 N=1.40026 Rb=2.23m Eg=1.11 XTI=3.86748 trb1=1.84m Cgs=1.86n Cgdmin=12.8p  Cgdmax=451p Cjo=819p tt=6.45n Tnom=25 mfg="JSCJ" Vds=150  Ron=17m Qg=24.7n
+
+
+****************************************************TO-220F************************************************************************
+.model CJPF130SN10 VDMOS Rs=562µ Rd=3.19m Rg=3.2 Vto=3.76 Kp=100 lambda=24.9m  Vtotc=-2m Is=3.14p N=1.06742 Rb=1.61m Eg=1.13 XTI=0.197149 trb1=1.05m Cgs=6.5n Cgdmin=139p  Cgdmax=1.85n Cjo=4.09n tt=21.6n Tnom=25 mfg="JSCJ" Vds=100  Ron=5m Qg=91n
+
+
+****************************************************TO-247-A***********************************************************************
+.model CJWT5R5SN15MK VDMOS Rs=450µ Rd=2.55m Rg=3.3 Vto=3.96 Kp=151 lambda=31.7m  Vtotc=-2m Is=695p N=1.22057 Rb=897µ Eg=1.11 XTI=2.95997 trb1=3.15m Cgs=5.33n Cgdmin=28.5p  Cgdmax=1.25n Cjo=7.45n tt=19.5n Tnom=25 mfg="JSCJ" Vds=150  Ron=4m Qg=70n
+.model CJWT022SN25MK VDMOS Rs=1.91m Rd=10.8m Rg=3.1 Vto=4.1 Kp=214 lambda=36.8m  Vtotc=-2m Is=504p N=1.22576 Rb=959µ Eg=1.14 XTI=4.52295 trb1=3.67m Cgs=5n Cgdmin=26.2p  Cgdmax=1.22n Cjo=8.58n tt=64.3n Tnom=25 mfg="JSCJ" Vds=250  Ron=17m Qg=66.5n
+.model CJWT011SN20MK VDMOS Rs=967µ Rd=5.48m Rg=2.6 Vto=3.95 Kp=168 lambda=38m  Vtotc=-2m Is=82.7p N=1.10179 Rb=1.23m Eg=1.11 XTI=1.56722 trb1=2.48m Cgs=5.25n Cgdmin=27.6p  Cgdmax=1.52n Cjo=8.2n tt=34.9n Tnom=25 mfg="JSCJ" Vds=200  Ron=8.6m Qg=72.2n
+.model CJWT039SN25MK VDMOS Rs=3.6m Rd=20.4m Rg=4 Vto=3.83 Kp=84.4 lambda=15.7m  Vtotc=-2m Is=561p N=1.24701 Rb=1.82m Eg=1.15 XTI=3.55054 trb1=2.41m Cgs=2.53n Cgdmin=14.5p  Cgdmax=516p Cjo=4.28n tt=37.5n Tnom=25 mfg="JSCJ" Vds=250  Ron=32m Qg=33.3n
+.model CJWT021SN20MK VDMOS Rs=1.91m Rd=10.8m Rg=4.6 Vto=3.85 Kp=91.4 lambda=48.1m  Vtotc=-2m Is=10.3n N=1.43285 Rb=1.21m Eg=1.11 XTI=3.56437 trb1=2.96m Cgs=2.54n Cgdmin=19.8p  Cgdmax=608p Cjo=4.32n tt=24.6n Tnom=25 mfg="JSCJ" Vds=200  Ron=17m Qg=34.4n
+.model CJWT035SN20MK VDMOS Rs=3.26m Rd=18.5m Rg=4.6 Vto=4.04 Kp=47.1 lambda=49.7m  Vtotc=-2m Is=357p N=1.25886 Rb=2.17m Eg=1.18 XTI=4.77555 trb1=2.59m Cgs=1.44n Cgdmin=9.34p  Cgdmax=290p Cjo=2.61n tt=19.7n Tnom=25 mfg="JSCJ" Vds=200  Ron=29m Qg=18.7n
+
+
+****************************************************TO-251S************************************************************************
+.model CJD65SN10H VDMOS Rs=1.24m Rd=7.01m Rg=2.5 Vto=3.62 Kp=32.6 lambda=63.5m  Vtotc=-2m Is=32.4p N=1.25207 Rb=1.91m Eg=1.23 XTI=3.72984 trb1=1.97m Cgs=1.54n Cgdmin=58p  Cgdmax=323p Cjo=527p tt=8.25n Tnom=25 mfg="JSCJ" Vds=100  Ron=11m Qg=23n
+
+
+****************************************************TO-252-2L**********************************************************************
+.model CJU6R8SN065AL VDMOS Rs=619µ Rd=3.51m Rg=2 Vto=2.51 Kp=47.8 lambda=0.259  Vtotc=-2m Is=3.06n N=1.39319 Rb=2.3m Eg=1.19 XTI=2.45749 trb1=1.31m Cgs=1.3n Cgdmin=67.3p  Cgdmax=443p Cjo=1.25n tt=2.65n Tnom=25 mfg="JSCJ" Vds=65  Ron=5.5m Qg=20n
+.model CJU5R0SN03A VDMOS Rs=472µ Rd=2.68m Rg=2 Vto=2.38 Kp=31.9 lambda=0.754  Vtotc=-2m Is=2.83p N=1.04568 Rb=2.33m Eg=1.11 XTI=1.92048 trb1=1.37m Cgs=822p Cgdmin=39.2p  Cgdmax=206p Cjo=844p tt=810p Tnom=25 mfg="JSCJ" Vds=30  Ron=4.2m Qg=11n
+.model CJU6R0SN04AL VDMOS Rs=427µ Rd=2.42m Rg=1.7 Vto=2.9 Kp=37.9 lambda=0.335  Vtotc=-2m Is=30.3p N=1.14763 Rb=1.75m Eg=1.11 XTI=3.83124 trb1=2.42m Cgs=1.44n Cgdmin=71p  Cgdmax=574p Cjo=906p tt=340p Tnom=25 mfg="JSCJ" Vds=40  Ron=3.8m Qg=21.8n
+.model CJU50SN10 VDMOS Rs=1.86m Rd=10.5m Rg=2.5 Vto=0.594 Kp=9.33 lambda=0  Vtotc=-2m Is=1.32p N=1.16661 Rb=3.51m Eg=1.14 XTI=21.7207 trb1=-3.8m Cgs=879p Cgdmin=61.8p  Cgdmax=483p Cjo=277p tt=6n Tnom=25 mfg="JSCJ" Vds=100  Ron=16.5m Qg=16.5n
+.model CJU60SN08 VDMOS Rs=709µ Rd=4.02m Rg=3 Vto=4 Kp=39.7 lambda=0.122  Vtotc=-2m Is=9.85f N=0.860998 Rb=4.51m Eg=1.11 XTI=3.33598 trb1=1.68m Cgs=2.9n Cgdmin=345p Cgdmax=1.14n Cjo=1.46n tt=6.35n Tnom=25 mfg="JSCJ" Vds=80  Ron=6.3m Qg=47.8n
+.model CJU80SN10 VDMOS Rs=697µ Rd=3.45m Rg=3 Vto=2.35 Kp=36.9 lambda=0.139  Vtotc=-2m Is=62.5f N=0.931956 Rb=2.01m Eg=1.05 XTI=3 Cgs=1.99n Cgdmin=142p  Cgdmax=893p Cjo=1.41n tt=9.15n Tnom=25 mfg="JSCJ" Vds=100  Ron=6.2m Qg=50n
+.model CJU65SN10L VDMOS Rs=1.24m Rd=7.01m Rg=3 Vto=2.65 Kp=33.9 lambda=90.4m  Vtotc=-2m Is=370p N=1.36007 Rb=1.7m Eg=1.11 XTI=2.10991 trb1=2.7m Cgs=1.31n Cgdmin=77.5p  Cgdmax=542p Cjo=548p tt=4.17n Tnom=25 mfg="JSCJ" Vds=100  Ron=11m Qg=23.4n
+.model CJU15SN10 VDMOS Rs=5.69m Rd=32.3m Rg=30 Vto=1.89 Kp=8.85 lambda=87.9m  Vtotc=-2m Is=5.92n N=1.6212 Rb=7.85m Eg=1.18 XTI=1.76853 trb1=733µ Cgs=287p Cgdmin=44.5p  Cgdmax=157p Cjo=213p tt=10.4n Tnom=25 mfg="JSCJ" Vds=100  Ron=50.6m Qg=5.9n
+
+
+****************************************************TO-263-2L**********************************************************************
+.model CJB120SN08H VDMOS Rs=574µ Rd=3.25m Rg=3 Vto=3.53 Kp=55.6 lambda=0.175  Vtotc=-2m Is=2.73n N=1.36474 Rb=1.46m Eg=1.21 XTI=4.14402 trb1=2.95m Cgs=2.31n Cgdmin=129p  Cgdmax=0.90n Cjo=1.9n tt=19n Tnom=25 mfg="JSCJ" Vds=85  Ron=5.1m Qg=38.6n
+.model CJB3R0SN10B VDMOS Rs=281µ Rd=1.59m Rg=1.5 Vto=3.73 Kp=98.4 lambda=0.104  Vtotc=-2m Is=295p N=1.1693 Rb=1.08m Eg=1.18 XTI=1.06204 trb1=1.75m Cgs=5.9n Cgdmin=427p  Cgdmax=3.1n Cjo=3.9n tt=10.9n Tnom=25 mfg="JSCJ" Vds=100  Ron=2.5m Qg=116n
+.model CJB110S10 VDMOS Rs=956µ Rd=5.42m Rg=2 Vto=1.02 Kp=10.1 lambda=8.99m  Vtotc=-2m Is=353f N=1.11001 Rb=4.39m Eg=1.15 XTI=22.9405 trb1=-2.09m Cgs=2.35n Cgdmin=137p  Cgdmax=1.23n Cjo=0 tt=11.2n Tnom=25 mfg="JSCJ" Vds=100  Ron=8.5m Qg=46.5n
+.model CJB130S10 VDMOS Rs=484µ Rd=2.74m Rg=3.2 Vto=3.76 Kp=100 lambda=22.7m  Vtotc=-2m Is=940f N=1.01976 Rb=1.74m Eg=1.12 XTI=7.2365 trb1=-719µ Cgs=6.58n Cgdmin=144p  Cgdmax=1.72n Cjo=4.22n tt=20.7n Tnom=25 mfg="JSCJ" Vds=100  Ron=4.3m Qg=91n
+.model CJB85SN08C VDMOS Rs=675µ Rd=3.83m Rg=3.2 Vto=3.83 Kp=40.4 lambda=0.122  Vtotc=-2m Is=4.24n N=1.41325 Rb=1.71m Eg=1.11 XTI=2.72687 trb1=1.66m Cgs=2.35n Cgdmin=306p  Cgdmax=1.31n Cjo=389p tt=7.65n Tnom=25 mfg="JSCJ" Vds=80  Ron=6m Qg=42n
+
+
+****************************************************TO-263-2L-A********************************************************************
+.model CJB045SN15MK VDMOS Rs=4.72m Rd=26.8m Rg=4 Vto=3.93 Kp=13.6 lambda=50.2m  Vtotc=-2m Is=215p N=1.28592 Rb=3.93m Eg=1.11 XTI=2.79938 trb1=1.65m Cgs=489p Cgdmin=40.6p  Cgdmax=136p Cjo=705p tt=12.2n Tnom=25 mfg="JSCJ" Vds=150  Ron=42m Qg=9.4n
+.model CJB3R9SN10B VDMOS Rs=371µ Rd=2.1m Rg=2.5 Vto=2.74 Kp=135 lambda=0.109  Vtotc=-2m Is=12.6n N=1.40714 Rb=1.31m Eg=1.11 XTI=2.86685 trb1=1.32m Cgs=4.93n Cgdmin=315p  Cgdmax=2.69n Cjo=2.01n tt=8.25n Tnom=25 mfg="JSCJ" Vds=100  Ron=3.3m Qg=95n
+
+
+****************************************************TO-263-2L-B********************************************************************
+.model CJB6R5SN10MS VDMOS Rs=619µ Rd=3.51m Rg=1.5 Vto=4.01 Kp=52.7 lambda=39.8m  Vtotc=-2m Is=3.11n N=1.4213 Rb=1.27m Eg=1.11 XTI=4.16164 trb1=2.23m Cgs=3.72n Cgdmin=163p  Cgdmax=1.55n Cjo=1.05n tt=4.86n Tnom=25 mfg="JSCJ" Vds=100  Ron=5.5m Qg=62n
+.model CJB4R5SN12MS VDMOS Rs=416µ Rd=2.36m Rg=1 Vto=4.47 Kp=182 lambda=75.9m  Vtotc=-2m Is=257p N=1.22657 Rb=1.08m Eg=1.11 XTI=2.99602 trb1=2.28m Cgs=5.54n Cgdmin=215p  Cgdmax=2.3n Cjo=3n tt=13.2n Tnom=25 mfg="JSCJ" Vds=120  Ron=3.7m Qg=95n
+.model CJB4R9SN10MS VDMOS Rs=506µ Rd=2.87m Rg=1.5 Vto=4.05 Kp=68.8 lambda=25.5m  Vtotc=-2m Is=81.7p N=1.20872 Rb=1.25m Eg=1.11 XTI=4.14557 trb1=1.59m Cgs=3.94n Cgdmin=201p  Cgdmax=1.92n Cjo=882p tt=2.96n Tnom=25 mfg="JSCJ" Vds=100  Ron=4.5m Qg=69.7n
+.model CJB3R5SN10MS VDMOS Rs=326µ Rd=1.85m Rg=1 Vto=3.93 Kp=121 lambda=19.7m  Vtotc=-2m Is=1.24p N=0.996767 Rb=1.1m Eg=1.11 XTI=3.02111 trb1=1.51m Cgs=6.96n Cgdmin=377p  Cgdmax=3.13n Cjo=2.27n tt=9.56n Tnom=25 mfg="JSCJ" Vds=100  Ron=2.9m Qg=122n
+.model CJB2R7SN10MS VDMOS Rs=270µ Rd=1.53m Rg=1 Vto=3.83 Kp=143 lambda=34.1m  Vtotc=-2m Is=13.7p N=1.06918 Rb=872µ Eg=1.11 XTI=2.84478 trb1=1.25m Cgs=8.22n Cgdmin=418p  Cgdmax=3.19n Cjo=2.81n tt=8.78n Tnom=25 mfg="JSCJ" Vds=100  Ron=2.4m Qg=140n
+
+
+****************************************************TOLL-8L*************************************************************************
+.model CJTL1R5SN09MS VDMOS Rs=135µ Rd=765µ Rg=2 Vto=4.33 Kp=413 lambda=87m  Vtotc=-2m Is=151p N=1.16822 Rb=414µ Eg=1.11 XTI=3.10013 trb1=2.48m Cgs=12.7n Cgdmin=317p  Cgdmax=2.53n Cjo=7.27n tt=10.8n Tnom=25 mfg="JSCJ" Vds=90  Ron=1.2m Qg=170n
+.model CJTL1R5SN11MS VDMOS Rs=135µ Rd=765µ Rg=1 Vto=4.46 Kp=433 lambda=90.5m  Vtotc=-2m Is=105p N=1.14742 Rb=395µ Eg=1.11 XTI=3.43456 trb1=1.87m Cgs=13.3n Cgdmin=741p  Cgdmax=3.85n Cjo=6.05n tt=12.5n Tnom=25 mfg="JSCJ" Vds=110  Ron=1.2m Qg=213n
+.model CJTL2R0SN11MS VDMOS Rs=180µ Rd=1.02m Rg=1.9 Vto=4.55 Kp=218 lambda=96m  Vtotc=-2m Is=22.6p N=1.10135 Rb=545µ Eg=1.11 XTI=2.8041 trb1=1.35m Cgs=8.48n Cgdmin=431p  Cgdmax=3.47n Cjo=5.43n tt=10n Tnom=25 mfg="JSCJ" Vds=110  Ron=1.6m Qg=148n
+.model CJTL6R0SN15MK VDMOS Rs=540µ Rd=3.06m Rg=2.7 Vto=3.98 Kp=237 lambda=63.2m  Vtotc=-2m Is=3.1n N=1.3213 Rb=589µ Eg=1.11 XTI=2.55121 trb1=1.99m Cgs=6.73n Cgdmin=41.8p  Cgdmax=1.54n Cjo=3.96n tt=26.1n Tnom=25 mfg="JSCJ" Vds=150  Ron=4.8m Qg=89n
+.model CJTL2R0SN10MS VDMOS Rs=180µ Rd=1.02m Rg=1.9 Vto=3.88 Kp=178 lambda=33.4m  Vtotc=-2m Is=204n N=1.64081 Rb=303µ Eg=1.11 XTI=3.03906 trb1=2.04m Cgs=10.4n Cgdmin=503p  Cgdmax=4.17n Cjo=3.43n tt=11.7n Tnom=25 mfg="JSCJ" Vds=100  Ron=1.6m Qg=178n
+.model CJTL1R5SN10MS VDMOS Rs=135µ Rd=765µ Rg=1 Vto=3.89 Kp=269 lambda=34.5m  Vtotc=-2m Is=2.77p N=0.990079 Rb=332µ Eg=1.11 XTI=3.33481 trb1=951µ Cgs=13.9n Cgdmin=680p  Cgdmax=6.37n Cjo=2.33n tt=12.7n Tnom=25 mfg="JSCJ" Vds=100  Ron=1.2m Qg=246n
+.model CJTLR60SN04AL VDMOS Rs=49.5µ Rd=281µ Rg=1.9 Vto=2.29 Kp=69.1 lambda=3.07  Vtotc=-2m Is=1.14n N=1.1259 Rb=324µ Eg=1.11 XTI=0.959769 trb1=2.22m Cgs=14.1n Cgdmin=554p  Cgdmax=7.83n Cjo=5.97n tt=4.27n Tnom=25 mfg="JSCJ" Vds=40  Ron=440µ Qg=247n
+
+
+
+
+
+
+

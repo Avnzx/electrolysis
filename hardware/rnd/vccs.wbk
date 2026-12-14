@@ -1,0 +1,76 @@
+{
+  "custom_cursors": 3,
+  "last_sch_text_sim_command": ".tran 10n 1m\n.options method=gear chgtol=1e-11 reltol=0.01 rshunt=1G rseries=0.05 cshunt=1p trtol=1",
+  "tabs": [
+    {
+      "analysis": "TRAN",
+      "commands": [
+        ".tran 10n 1m\n.options method=gear chgtol=1e-11 reltol=0.01 rshunt=1G rseries=0.05 cshunt=1p trtol=1",
+        ".kicad adjustpaths",
+        ".save all",
+        ".probe alli",
+        ".probe allp"
+      ],
+      "dottedSecondary": false,
+      "margins": {
+        "bottom": 45,
+        "left": 70,
+        "right": 160,
+        "top": 30
+      },
+      "measurements": [
+        {
+          "expr": "AVG I(D1)",
+          "format": "3~A"
+        },
+        {
+          "expr": "AVG I(R5)",
+          "format": "3~A"
+        },
+        {
+          "expr": "AVG I(R3)",
+          "format": "3~A"
+        }
+      ],
+      "showGrid": true,
+      "traces": [
+        {
+          "color": "rgb(255, 0, 255)",
+          "signal": "I(D1)",
+          "trace_type": 258
+        },
+        {
+          "color": "rgb(255, 127, 0)",
+          "cursor1": {
+            "position": 0.0004361064070798922,
+            "x_format": "3~s",
+            "y_format": "3~A"
+          },
+          "cursorD": {
+            "x_format": "3~s",
+            "y_format": "3~A"
+          },
+          "signal": "I(L1)",
+          "trace_type": 258
+        },
+        {
+          "color": "rgb(228, 26, 28)",
+          "signal": "V(/CNTL1)",
+          "trace_type": 257
+        },
+        {
+          "color": "rgb(77, 175, 74)",
+          "signal": "V(/OUT)",
+          "trace_type": 257
+        },
+        {
+          "color": "rgb(152, 78, 163)",
+          "signal": "V(/SW)",
+          "trace_type": 257
+        }
+      ]
+    }
+  ],
+  "user_defined_signals": [],
+  "version": 7
+}
