@@ -5537,16 +5537,16 @@
 		(uuid "8b1237e1-0881-4594-a010-82299a6ddf12")
 	)
 	(junction
-		(at 172.72 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "98a3d617-0a36-442a-a742-6b53d4f75632")
-	)
-	(junction
 		(at 238.76 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9bcf37c9-ace2-4d1b-958a-542c4dae56ec")
+	)
+	(junction
+		(at 179.07 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a1f880ba-9152-4336-a7a5-19f099f5a798")
 	)
 	(junction
 		(at 233.68 80.01)
@@ -6028,6 +6028,16 @@
 		)
 		(uuid "03ec57e2-6aab-400c-b440-c57bd14fac6d")
 	)
+	(wire
+		(pts
+			(xy 185.42 99.06) (xy 179.07 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09c5f021-da5a-4f39-b6d9-dd072a32ec89")
+	)
 	(bus
 		(pts
 			(xy 171.45 111.76) (xy 171.45 116.84)
@@ -6050,7 +6060,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 99.06) (xy 165.1 99.06)
+			(xy 163.83 99.06) (xy 171.45 99.06)
 		)
 		(stroke
 			(width 0)
@@ -6620,16 +6630,6 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 101.6) (xy 185.42 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f0e5f17-8fd9-4897-a338-20550d2a3d12")
-	)
-	(wire
-		(pts
 			(xy 148.59 162.56) (xy 153.67 162.56)
 		)
 		(stroke
@@ -7020,6 +7020,16 @@
 	)
 	(wire
 		(pts
+			(xy 179.07 104.14) (xy 163.83 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c09a18df-2c05-47b6-b48b-b55a7b7034a2")
+	)
+	(wire
+		(pts
 			(xy 80.01 166.37) (xy 76.2 166.37)
 		)
 		(stroke
@@ -7087,16 +7097,6 @@
 			(type default)
 		)
 		(uuid "d642dfab-cf2e-4499-a216-b7eeac430d95")
-	)
-	(wire
-		(pts
-			(xy 172.72 99.06) (xy 172.72 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d69b47b1-77f8-4730-b318-886b94844665")
 	)
 	(wire
 		(pts
@@ -7240,6 +7240,16 @@
 	)
 	(wire
 		(pts
+			(xy 185.42 99.06) (xy 185.42 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea01a5ef-3710-4611-adeb-63a6fef7490a")
+	)
+	(wire
+		(pts
 			(xy 233.68 80.01) (xy 238.76 80.01)
 		)
 		(stroke
@@ -7260,13 +7270,13 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 104.14) (xy 172.72 104.14)
+			(xy 179.07 99.06) (xy 179.07 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ed9f1e62-af8e-4eee-8b6f-a378044e71ce")
+		(uuid "eeb7a1e0-49a2-4205-a54d-04489b80b8eb")
 	)
 	(wire
 		(pts
@@ -10804,12 +10814,12 @@
 		(uuid "7aedf4e7-f5f9-4a4e-bc71-851cdc08bb49")
 	)
 	(label "V_{TRIG}"
-		(at 172.72 101.6 0)
+		(at 185.42 99.06 180)
 		(effects
 			(font
 				(size 0.635 0.635)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "7f75a2ac-df61-4075-ba42-263d09160508")
 	)
@@ -11082,6 +11092,26 @@
 			(justify left bottom)
 		)
 		(uuid "f2ebedcb-a507-45fd-a891-0bd52a6d8d41")
+	)
+	(label "TRIG_{BLANKING}"
+		(at 163.83 106.68 0)
+		(effects
+			(font
+				(size 0.635 0.635)
+			)
+			(justify left bottom)
+		)
+		(uuid "f3d907bc-21d7-490f-8738-db6be317dcc6")
+	)
+	(label "TRIG_{NOBLANK}"
+		(at 163.83 99.06 0)
+		(effects
+			(font
+				(size 0.635 0.635)
+			)
+			(justify left bottom)
+		)
+		(uuid "ff7f6542-74d9-4fd1-8429-8cbb4a3bc342")
 	)
 	(symbol
 		(lib_id "power:+3V3")
@@ -11703,7 +11733,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 168.91 99.06 90)
+		(at 175.26 99.06 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11713,7 +11743,7 @@
 		(dnp no)
 		(uuid "29fa60da-6272-462b-88eb-4f784a14d15f")
 		(property "Reference" "R14"
-			(at 168.91 97.028 90)
+			(at 175.26 97.028 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11723,7 +11753,7 @@
 			)
 		)
 		(property "Value" "68k"
-			(at 168.91 99.06 90)
+			(at 175.26 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11733,7 +11763,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 168.91 100.838 90)
+			(at 175.26 100.838 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11744,7 +11774,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 99.06 0)
+			(at 175.26 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11755,7 +11785,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 168.91 99.06 0)
+			(at 175.26 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
