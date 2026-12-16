@@ -10727,7 +10727,7 @@
 	)
 	(via
 		(at 131 117)
-		(size 0.6)
+		(size 0.45)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
