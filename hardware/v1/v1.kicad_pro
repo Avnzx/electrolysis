@@ -76,7 +76,24 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "silk_over_copper|122067132|117349454|12f3252b-c3d0-4e49-b955-2aa968868426|bcb56a3a-56ec-4abb-a114-0743305ab6e7",
+          ""
+        ],
+        [
+          "silk_over_copper|122430599|117295157|00b418df-c2d7-4a50-90de-9ba37c8f33d8|bcb56a3a-56ec-4abb-a114-0743305ab6e7",
+          ""
+        ],
+        [
+          "silk_over_copper|123177242|117658399|af1d0615-81ac-4bf6-969e-337d09d07c6b|bcb56a3a-56ec-4abb-a114-0743305ab6e7",
+          ""
+        ],
+        [
+          "silk_over_copper|123386325|117354613|60eb6166-a550-405d-9f50-5e90f7c9ec39|bcb56a3a-56ec-4abb-a114-0743305ab6e7",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
